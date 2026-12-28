@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script>try{var q=new URLSearchParams(location.search).get("view");var m=q||localStorage.getItem("hs-view");if(m==="a4")document.documentElement.classList.add("a4")}catch(e){}</script>
+<title>菏泽一中 · 高一下学期数学自学课件（音乐班 · 目标 120/150）</title>
+<style>
+  :root {
+    --ink: #1a2332;
+    --muted: #5a6577;
+    --line: #d5dce6;
+    --bg: #f0f3f7;
+    --card: #ffffff;
+    --accent: #0d6e6e;
+    --accent-soft: #e6f3f3;
+    --warn: #b45309;
+    --warn-soft: #fef3e6;
+    --good: #166534;
+    --good-soft: #e8f5ec;
+    --bad: #9f1239;
+    --bad-soft: #fce8ee;
+    --mid: #1d4ed8;
+    --mid-soft: #e8eefc;
+    --music: #7a5a10;
+    --music-soft: #f7ecd3;
+    --font-display: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "SimSun", serif;
+    --font-body: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-body);
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.72;
+    font-size: 15.5px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .topbar {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(26, 35, 50, 0.96);
+    color: #e8eef5;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #2a3548;
+  }
+  .topbar-inner {
+    max-width: 1440px; margin: 0 auto;
+    padding: 0.65rem 1.2rem;
+    display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;
+  }
+  .brand { font-weight: 700; letter-spacing: 0.02em; white-space: nowrap; }
+  .brand span { color: #7ec8c8; font-weight: 500; font-size: 0.84em; margin-left: 0.45rem; }
+  .nav-links { display: flex; gap: 0.28rem; flex-wrap: wrap; flex: 1; }
+  .nav-links a {
+    color: #c5d0de; font-size: 0.8rem; padding: 0.22rem 0.52rem;
+    border-radius: 4px; text-decoration: none;
+  }
+  .nav-links a:hover { background: #2a3548; color: #fff; }
+  .score-badge {
+    background: #0d6e6e; color: #fff; font-size: 0.76rem;
+    padding: 0.26rem 0.68rem; border-radius: 999px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .view-switch {
+    display: inline-flex; border: 1px solid rgba(255,255,255,.28);
+    border-radius: 999px; overflow: hidden; flex: none;
+  }
+  .view-switch button {
+    appearance: none; background: transparent; color: #e8eef5;
+    border: 0; cursor: pointer; font-family: inherit;
+    font-size: .74rem; font-weight: 700; padding: .26rem .65rem; white-space: nowrap;
+  }
+  html:not(.a4) .view-switch [data-view="wide"],
+  html.a4 .view-switch [data-view="a4"] { background: #c9a227; color: #1a2332; }
+  .print-btn {
+    background: transparent; color: #e8eef5; border: 1px solid rgba(255,255,255,.28);
+    cursor: pointer; font-size: .74rem; font-weight: 700; padding: .26rem .65rem;
+    border-radius: 999px; font-family: inherit; white-space: nowrap;
+  }
+  .print-btn:hover { background: rgba(255,255,255,.08); }
+
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 1.4rem 1.2rem 3.5rem; }
+  section[id] { scroll-margin-top: 72px; }
+
+  .hero {
+    background: linear-gradient(145deg, #1a2332 0%, #243447 52%, #0d6e6e 100%);
+    color: #eef3f8; border-radius: 12px; padding: 2rem 1.8rem;
+    margin-bottom: 1.6rem; position: relative; overflow: hidden;
+  }
+  .hero::after {
+    content: ""; position: absolute; right: -45px; top: -45px;
+    width: 220px; height: 220px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(126,200,200,0.24), transparent 70%);
+    pointer-events: none;
+  }
+  .hero-kicker { font-size: 0.84rem; color: #7ec8c8; letter-spacing: 0.08em; margin-bottom: 0.5rem; font-family: var(--font-mono); }
+  .hero h1 {
+    font-family: var(--font-display); font-size: clamp(1.5rem, 3.2vw, 2.05rem);
+    line-height: 1.32; margin-bottom: 0.65rem; position: relative; z-index: 1;
+  }
+  .hero p { color: #b8c5d6; max-width: 54rem; position: relative; z-index: 1; }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 1.15rem; position: relative; z-index: 1; }
+  .chip {
+    background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.16);
+    padding: 0.3rem 0.7rem; border-radius: 6px; font-size: 0.8rem; color: #d5e0ec;
+  }
+
+  section { margin-bottom: 1.8rem; }
+  h2 {
+    font-family: var(--font-display); font-size: 1.38rem;
+    margin-bottom: 0.8rem; padding-bottom: 0.38rem;
+    border-bottom: 2px solid var(--accent); display: inline-block;
+  }
+  h3 { font-size: 1.06rem; margin: 0.9rem 0 0.45rem; color: var(--ink); }
+  h4 { font-size: 0.96rem; margin: 0.7rem 0 0.32rem; color: var(--accent); }
+  .lead { color: var(--muted); font-size: 0.94rem; margin-bottom: 0.9rem; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  ul, ol { padding-left: 1.25rem; margin: 0.35rem 0 0.65rem; }
+  li { margin: 0.22rem 0; }
+
+  .toc-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.75rem;
+  }
+  .toc-item {
+    display: block; background: var(--card); border: 1px solid var(--line);
+    border-radius: 9px; padding: 0.85rem 1rem; color: inherit; text-decoration: none;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .toc-item:hover { border-color: var(--accent); box-shadow: 0 4px 14px rgba(13,110,110,.09); text-decoration: none; }
+  .toc-item .tag { font-family: var(--font-mono); font-size: 0.73rem; font-weight: 700; color: var(--accent); }
+  .toc-item .title { font-weight: 700; margin: 0.15rem 0; }
+  .toc-item .sub { font-size: 0.8rem; color: var(--muted); }
+
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 10px; padding: 1.25rem 1.35rem; margin-bottom: 1rem;
+  }
+  .ch-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
+    gap: 0.6rem; padding-bottom: 0.65rem; margin-bottom: 0.85rem; border-bottom: 1px solid var(--line);
+  }
+  .ch-head h2 { margin: 0; border: 0; padding: 0; }
+  .pill {
+    font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); white-space: nowrap;
+  }
+  .pill.boost { background: var(--mid-soft); color: var(--mid); }
+  .pill.easy { background: var(--good-soft); color: var(--good); }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 0.9rem; margin: 0.6rem 0; }
+  .kp {
+    background: #fafcfd; border: 1px solid var(--line); border-radius: 8px; padding: 0.95rem 1.05rem;
+  }
+  .kp-title {
+    display: flex; align-items: center; gap: 0.45rem; font-weight: 700; color: var(--accent);
+    margin-bottom: 0.45rem; font-size: 1rem;
+  }
+  .kp-num {
+    font-family: var(--font-mono); font-size: 0.72rem; background: var(--accent); color: #fff;
+    padding: 0.1rem 0.42rem; border-radius: 4px;
+  }
+  .formula {
+    font-family: var(--font-mono); background: var(--accent-soft); color: #0a4f4f;
+    border-left: 3px solid var(--accent); padding: 0.55rem 0.78rem; border-radius: 0 6px 6px 0;
+    margin: 0.45rem 0; font-size: 0.9rem; overflow-x: auto; white-space: pre-wrap; line-height: 1.95;
+  }
+  .vec {
+    position: relative; display: inline-block; font-style: normal;
+    line-height: 1.08; padding-top: 0.32em; margin: 0 0.04em;
+    vertical-align: baseline;
+  }
+  .vec::before {
+    content: "→"; position: absolute; top: -0.26em; left: 50%;
+    transform: translateX(-50%); font-size: 0.72em; line-height: 1;
+    font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif; font-weight: 700;
+    pointer-events: none;
+  }
+  .bar {
+    display: inline-block; border-top: 1.4px solid currentColor;
+    line-height: 1.05; padding-top: 0.06em; margin: 0 0.03em;
+    vertical-align: baseline;
+  }
+  li code, .ex code { line-height: 1.9; }
+  .guide {
+    margin-top: 0.65rem; padding: 0.62rem 0.85rem; border-radius: 7px;
+    background: #f2f7f7; border: 1px dashed #9fc8c8; font-size: 0.885rem;
+    line-height: 1.65; color: #243b3b;
+  }
+  .guide p { margin: 0.22rem 0; }
+  .guide .g-tag {
+    display: inline-block; font-size: 0.72rem; font-weight: 700;
+    padding: 0.06rem 0.42rem; border-radius: 4px; margin-right: 0.35rem;
+    vertical-align: 1px;
+  }
+  .guide .g-tag.u { background: #e0f0f0; color: #0a5757; }
+  .guide .g-tag.a { background: #e8eefc; color: #173a94; }
+  .guide .g-tag.m { background: var(--music-soft); color: var(--music); }
+  .callout {
+    border-radius: 8px; padding: 0.75rem 0.95rem; margin: 0.65rem 0; font-size: 0.92rem;
+    border: 1px solid transparent;
+  }
+  .callout strong { display: block; margin-bottom: 0.2rem; }
+  .callout.warn { background: var(--warn-soft); border-color: #f3d1a3; color: #6c3804; }
+  .callout.good { background: var(--good-soft); border-color: #b7e1c4; color: #144d28; }
+  .callout.mid { background: var(--mid-soft); border-color: #c2d4f8; color: #173a94; }
+  .callout.music { background: var(--music-soft); border-color: #ecd9a8; color: #6b4d10; }
+
+  .svg-box {
+    background: #fff; border: 1px solid var(--line); border-radius: 8px;
+    padding: 0.75rem; margin: 0.7rem 0; text-align: center;
+  }
+  .svg-box svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+  .svg-cap { font-size: 0.8rem; color: var(--muted); margin-top: 0.35rem; }
+
+  .ex {
+    border: 1px solid var(--line); border-radius: 8px; padding: 0.85rem 1rem;
+    margin: 0.7rem 0; background: #fff;
+  }
+  .ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin-bottom: 0.35rem; }
+  .lvl {
+    font-size: 0.72rem; font-weight: 700; padding: 0.12rem 0.46rem; border-radius: 4px;
+  }
+  .lvl.base { background: var(--good-soft); color: var(--good); }
+  .lvl.up { background: var(--mid-soft); color: var(--mid); }
+  .lvl.hard { background: var(--bad-soft); color: var(--bad); }
+  details {
+    margin-top: 0.55rem; border-top: 1px dashed var(--line); padding-top: 0.45rem;
+  }
+  summary {
+    cursor: pointer; font-weight: 700; font-size: 0.88rem; color: var(--accent);
+    user-select: none; list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "▸ 查看答案与解析："; }
+  details[open] summary::before { content: "▾ 收起答案与解析："; }
+  .sol {
+    margin-top: 0.45rem; padding: 0.65rem 0.85rem; background: #f6f9fa;
+    border-radius: 6px; font-size: 0.91rem; border-left: 3px solid var(--accent);
+  }
+  .skip-note {
+    font-size: 0.8rem; color: var(--muted); background: #f6f7f9;
+    border: 1px dashed var(--line); border-radius: 6px; padding: 0.38rem 0.6rem;
+    margin: 0.4rem 0;
+  }
+
+  .table-wrap { overflow-x: auto; margin: 0.6rem 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th, td { border: 1px solid var(--line); padding: 0.5rem 0.65rem; text-align: left; vertical-align: top; }
+  th { background: #eef3f5; font-weight: 700; }
+
+  footer {
+    text-align: center; color: var(--muted); font-size: 0.82rem;
+    margin-top: 2rem; padding-top: 1.1rem; border-top: 1px solid var(--line);
+  }
+
+  @media (max-width: 680px) {
+    .hero { padding: 1.4rem 1.15rem; }
+    .card { padding: 1rem; }
+  }
+  @media screen {
+    html.a4 .wrap, html.a4 .topbar-inner { max-width: 210mm; }
+  }
+
+  @page { size: A4 portrait; margin: 14mm 12mm 16mm 12mm; }
+  @media print {
+    html, body { background: #fff !important; color: #000 !important; font-size: 10.5pt; line-height: 1.45; }
+    .topbar, .view-switch, .print-btn, .score-badge { display: none !important; }
+    .wrap { max-width: none; padding: 0; margin: 0; }
+    .hero { background: #fff !important; color: #000 !important; border: 1.5pt solid #222; border-radius: 0; padding: 10pt; margin-bottom: 10pt; }
+    .hero::after { display: none !important; }
+    .hero p, .hero-kicker, .chip { color: #222 !important; background: transparent !important; border-color: #666 !important; }
+    .card, .kp, .ex, .svg-box { break-inside: avoid; page-break-inside: avoid; box-shadow: none !important; border-color: #555 !important; }
+    summary::before { content: "答案与解析："; }
+    .sol { background: #f8f8f8 !important; border-left-color: #333 !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">菏泽一中 · 数学必修二<span>音乐班自学版</span></div>
+    <nav class="nav-links" aria-label="章节导航">
+      <a href="index.html">← 首页</a>
+      <a href="#start">先看这里</a>
+      <a href="#ch6">第6章 向量</a>
+      <a href="#ch7">第7章 复数</a>
+      <a href="#ch8">第8章 立体几何</a>
+      <a href="#ch9">第9章 统计</a>
+      <a href="#ch10">第10章 概率</a>
+      <a href="#plan">提分规划</a>
+    </nav>
+    <div class="view-switch" role="group" aria-label="版式">
+      <button type="button" data-view="wide">宽屏</button>
+      <button type="button" data-view="a4">A4 打印版</button>
+    </div>
+    <button type="button" class="print-btn" onclick="window.print()" title="按 A4 纵向打印">打印</button>
+    <div class="score-badge">目标 120 / 150</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="hero-kicker">HEZE NO.1 HIGH SCHOOL · MUSIC CLASS · SEMESTER 2 · MATH</div>
+    <h1>高一下学期数学 · 音乐班自学课件</h1>
+    <p>练琴、练声、视唱练耳占掉大半时间，数学就用「每天 25 分钟 + 只抓会做必对的题」来稳分。目标不是满分，是 120/150（80%）：送分题全对，中档题拿稳，难题只写第一问，果断放弃第二问。</p>
+    <div class="hero-meta">
+      <span class="chip">教材：人教 A 版必修第二册（2019）</span>
+      <span class="chip">第 6—10 章必背公式 + 图示</span>
+      <span class="chip">12 道分层例题与全解</span>
+      <span class="chip">目标 120/150 · 80%</span>
+    </div>
+  </div>
+
+  <section id="start" class="card">
+    <div class="ch-head">
+      <h2>先看这里 · 音乐班三条铁律</h2>
+      <span class="pill easy">每天 25 分钟</span>
+    </div>
+    <div class="grid-2">
+      <div class="callout good">
+        <strong>① 目标是 120，不是 150</strong>
+        复数、统计、概率、向量基础计算、解三角形第一问、立几证明第一问，这几块套路固定、提分最快，先吃透它们。压轴的第二问（向量最值、立几距离、解三角形范围）能写多少写多少，不会就跳。
+      </div>
+      <div class="callout music">
+        <strong>② 每天 25 分钟 &gt; 周末补 3 小时</strong>
+        像练琴一样「天天碰、日日进」。25 分钟 = 默写 1 组公式（5 分钟）+ 做 1 道基础题（12 分钟）+ 对答案改错（8 分钟）。周末再各加 1 道中档题。
+      </div>
+    </div>
+    <div class="callout warn">
+      <strong>③ 公式必须默写，证明必须写全条件</strong>
+      考试丢分最多的不是「不会」，而是「公式记混、符号写漏」。每天默写一遍公式卡；立体几何证明一定要写全「<code>⊄</code>、<code>⊂</code>、<code>∩</code>、两条相交直线」这些得分点，老师按点给分。
+    </div>
+
+    <h3>120 分拿分地图（音乐班版）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>模块</th><th>大约分值</th><th>拿分动作</th><th>难度</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>复数四则运算与模</td><td>5—10 分</td><td>每天 1 道，保证 100% 全对</td><td>送分</td></tr>
+          <tr><td>向量基础 + 解三角形第一问</td><td>18—24 分</td><td>建系算坐标 / 正余弦定理直接套</td><td>中档偏易</td></tr>
+          <tr><td>立体几何证明第一问 + 体积</td><td>12—18 分</td><td>背熟判定定理，写全符号条件</td><td>中档</td></tr>
+          <tr><td>统计（抽样、直方图、百分位数）</td><td>12—17 分</td><td>背熟直方图四个公式</td><td>中档偏易</td></tr>
+          <tr><td>概率（古典概型、独立事件）</td><td>12—17 分</td><td>「至少」一律用对立事件 1 减</td><td>中档偏易</td></tr>
+          <tr><td>向量最值 / 解三角形第二问 / 立几距离</td><td>15—20 分</td><td>只拿第一问，第二问会则写、不会则跳</td><td>难题</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">六块合计约 120 分。只要前五块拿稳，再加难题第一问的步骤分，120 分完全够得着。</p>
+  </section>
+
+  <section id="toc">
+    <h2>章节导航</h2>
+    <p class="lead">建议顺序：先扫第 7 章复数、第 9—10 章统计概率（见效快、送分多），再每天啃第 6 章向量计算与第 8 章立体几何证明（分值大、重规范）。</p>
+    <div class="toc-grid">
+      <a class="toc-item" href="#ch6"><div class="tag">CHAPTER 06 · 分值最大</div><div class="title">平面向量及其应用</div><div class="sub">线性运算 · 坐标法 · 数量积 · 正余弦定理</div></a>
+      <a class="toc-item" href="#ch7"><div class="tag">CHAPTER 07 · 必拿送分</div><div class="title">复数</div><div class="sub">概念 · 四则运算 · 共轭复数 · 模与几何意义</div></a>
+      <a class="toc-item" href="#ch8"><div class="tag">CHAPTER 08 · 解答大题</div><div class="title">立体几何初步</div><div class="sub">表面积体积 · 平行与垂直证明 · 空间角与距离</div></a>
+      <a class="toc-item" href="#ch9"><div class="tag">CHAPTER 09 · 规范拿分</div><div class="title">统计</div><div class="sub">分层抽样 · 频率分布直方图 · 百分位数 · 方差</div></a>
+      <a class="toc-item" href="#ch10"><div class="tag">CHAPTER 10 · 稳健提分</div><div class="title">概率</div><div class="sub">古典概型 · 互斥与对立 · 独立事件</div></a>
+      <a class="toc-item" href="#plan"><div class="tag">ROADMAP · 音乐班节奏</div><div class="title">8 周计划与考前 24 小时</div><div class="sub">每日 25 分钟 · 考前速记清单</div></a>
+    </div>
+  </section>
+
+  <!-- 第6章 -->
+  <section id="ch6" class="card">
+    <div class="ch-head">
+      <h2>第六章 · 平面向量及其应用</h2>
+      <span class="pill boost">全册分值最大 · 拿稳基础 18—24 分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">6.1–6.2</span>线性运算与坐标（必背）</div>
+        <ul>
+          <li><strong>三角形法则</strong>：首尾相接，<code><span class="vec">AB</span> + <span class="vec">BC</span> = <span class="vec">AC</span></code>；<strong>减法口诀</strong>：共起点，指被减，<code><span class="vec">OA</span> − <span class="vec">OB</span> = <span class="vec">BA</span></code>。</li>
+          <li><strong>共线定理</strong>：<code><span class="vec">b</span> = λ<span class="vec">a</span></code>（<code><span class="vec">a</span> ≠ <span class="vec">0</span></code>）。A、B、C 三点共线 ⇔ <code><span class="vec">OC</span> = x<span class="vec">OA</span> + y<span class="vec">OB</span></code> 且 <code>x + y = 1</code>。</li>
+          <li><strong>平面向量基本定理</strong>：不共线的 <code><span class="vec">e₁</span>, <span class="vec">e₂</span></code> 作基底，任一向量分解唯一。</li>
+        </ul>
+        <div class="formula">坐标运算：<span class="vec">a</span>=(x₁,y₁), <span class="vec">b</span>=(x₂,y₂)
+<span class="vec">a</span>±<span class="vec">b</span>=(x₁±x₂, y₁±y₂) ｜ λ<span class="vec">a</span>=(λx₁, λy₁)
+共线：x₁y₂ − x₂y₁ = 0 ｜ 垂直：x₁x₂ + y₁y₂ = 0</div>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>把向量想成「<strong>带方向的位移</strong>」：从 A 走到 B 再走到 C，等于直接从 A 走到 C；从 O 到 A 与从 O 到 B 的差，就是从 B 指向 A 的箭头。</p>
+          <p><span class="g-tag a">怎么用</span>① 图形里有中点、等分点，就选两条夹角好算的边当基底拆向量；② 看到矩形、正方形、直角，直接<strong>建系写坐标</strong>，把几何题变成加减乘除；③ 看到「三点共线」立刻翻译成系数和等于 1。</p>
+          <p><span class="g-tag m">音乐类比</span>「基底」就像五线谱的横轴（时间）与纵轴（音高）：任何一句旋律都能唯一拆成「走几拍 + 高几个音」，两个方向就够定位。</p>
+        </div>
+      </div>
+
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">6.3</span>数量积与投影（高频考点）</div>
+        <div class="formula"><span class="vec">a</span>·<span class="vec">b</span> = |<span class="vec">a</span>||<span class="vec">b</span>|cosθ = x₁x₂ + y₁y₂
+|<span class="vec">a</span>| = √(x₁² + y₁²) ｜ cosθ = (<span class="vec">a</span>·<span class="vec">b</span>) / (|<span class="vec">a</span>||<span class="vec">b</span>|)
+投影向量 = (<span class="vec">a</span>·<span class="vec">b</span> / |<span class="vec">b</span>|²) · <span class="vec">b</span></div>
+        <ul>
+          <li><strong>夹角锐/钝判别</strong>：锐角 ⇔ <code><span class="vec">a</span>·<span class="vec">b</span> &gt; 0</code> 且<strong>不共线同向</strong>；钝角 ⇔ <code><span class="vec">a</span>·<span class="vec">b</span> &lt; 0</code> 且不共线反向。</li>
+          <li>常见套路：已知 <code>|<span class="vec">a</span>+<span class="vec">b</span>|</code> 求夹角或模，<strong>两边平方</strong>：<code>|<span class="vec">a</span>+<span class="vec">b</span>|² = <span class="vec">a</span>² + 2<span class="vec">a</span>·<span class="vec">b</span> + <span class="vec">b</span>²</code>。</li>
+        </ul>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>数量积算出一个<strong>实数</strong>：先把 <span class="vec">a</span> 垂直投影到 <span class="vec">b</span> 方向上，看它「帮 <span class="vec">b</span> 推了多长」，再乘 |<span class="vec">b</span>|。正数 = 同向发力（锐角），0 = 垂直不出力，负数 = 反向拖后腿（钝角）。</p>
+          <p><span class="g-tag a">怎么用</span>题干出现「垂直、夹角、模长、投影」，第一时间列数量积公式；垂直就是数量积为 0。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="kp">
+      <div class="kp-title"><span class="kp-num">6.4</span>正弦定理与余弦定理（解三角形）</div>
+      <div class="formula">正弦定理：a / sinA = b / sinB = c / sinC = 2R（边化角：a=2RsinA；角化边：sinA=a/2R）
+余弦定理：a² = b² + c² − 2bc·cosA　⇒　cosA = (b² + c² − a²) / (2bc)
+面积公式：S = ½ab·sinC = ½bc·sinA = ½ac·sinB</div>
+      <div class="callout warn">
+        <strong>⚠ 易错提醒（期中/期末高频丢分点）</strong>
+        1. 已知两边及一边的对角（如 a、b、A）用正弦定理求 B 时，必须用「<strong>大边对大角</strong>」检验是否有一解、两解或无解。<br />
+        2. 向量数量积不满足消去律（<code><span class="vec">a</span>·<span class="vec">b</span> = <span class="vec">a</span>·<span class="vec">c</span></code> 推不出 <code><span class="vec">b</span> = <span class="vec">c</span></code>），也不满足结合律。
+      </div>
+      <div class="guide">
+        <p><span class="g-tag u">怎么理解</span>解三角形就是「知三求三」：正弦定理管「<strong>边与对角正弦的比例</strong>」，本质是外接圆直径 2R；余弦定理是勾股定理的升级版，角不是 90° 时用 <code>−2bc·cosA</code> 把误差补上。</p>
+        <p><span class="g-tag a">怎么用</span>① 三边已知或「两边 + 夹角」用<strong>余弦定理</strong>；② 等式两边都是边与正弦的一次齐次式（如 <code>a·sinB = b·sinA</code>），用<strong>正弦定理边角互化</strong>（优先把边化成角）；③ 求面积、周长范围，联立余弦定理与基本不等式 <code>b²+c² ≥ 2bc</code>（第二问，能写则写）。</p>
+      </div>
+    </div>
+
+    <div class="svg-box">
+      <svg viewBox="0 0 640 190" width="600" height="178" role="img" aria-label="向量加减法则与解三角形示意图">
+        <rect x="0" y="0" width="640" height="190" fill="#ffffff"/>
+        <defs>
+          <marker id="arrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,1 L9,5 L0,9 z" fill="#0d6e6e"/>
+          </marker>
+          <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+          </marker>
+          <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,1 L9,5 L0,9 z" fill="#9f1239"/>
+          </marker>
+        </defs>
+        <text x="105" y="24" font-size="13" font-weight="700" fill="#1a2332" text-anchor="middle">加法（首尾相接）</text>
+        <line x1="35" y1="145" x2="125" y2="145" stroke="#0d6e6e" stroke-width="2.5" marker-end="url(#arrT)"/>
+        <line x1="128" y1="143" x2="178" y2="62" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrB)"/>
+        <line x1="35" y1="145" x2="176" y2="61" stroke="#9f1239" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrR)"/>
+        <text x="24" y="160" font-size="12" fill="#1a2332">A</text>
+        <text x="130" y="162" font-size="12" fill="#1a2332">B</text>
+        <text x="182" y="56" font-size="12" fill="#1a2332">C</text>
+        <text x="80" y="162" font-size="12" fill="#0d6e6e">a</text>
+        <text x="163" y="110" font-size="12" fill="#1d4ed8">b</text>
+        <text x="88" y="92" font-size="12" font-weight="700" fill="#9f1239">a + b</text>
+
+        <text x="320" y="24" font-size="13" font-weight="700" fill="#1a2332" text-anchor="middle">减法（共起点，指被减）</text>
+        <line x1="255" y1="145" x2="365" y2="145" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrB)"/>
+        <line x1="255" y1="145" x2="325" y2="60" stroke="#0d6e6e" stroke-width="2.5" marker-end="url(#arrT)"/>
+        <line x1="368" y1="144" x2="328" y2="63" stroke="#9f1239" stroke-width="2.5" marker-end="url(#arrR)"/>
+        <text x="242" y="159" font-size="12" fill="#1a2332">O</text>
+        <text x="372" y="159" font-size="12" fill="#1a2332">B</text>
+        <text x="325" y="52" font-size="12" fill="#1a2332">A</text>
+        <text x="308" y="162" font-size="12" fill="#1d4ed8">b</text>
+        <text x="275" y="98" font-size="12" fill="#0d6e6e">a</text>
+        <text x="360" y="102" font-size="12" font-weight="700" fill="#9f1239">a − b</text>
+
+        <text x="530" y="24" font-size="13" font-weight="700" fill="#1a2332" text-anchor="middle">解三角形（S=½ab·sinC）</text>
+        <polygon points="455,145 605,145 545,58" fill="#e6f3f3" stroke="#0d6e6e" stroke-width="2"/>
+        <text x="542" y="50" font-size="12" fill="#1a2332">A</text>
+        <text x="442" y="152" font-size="12" fill="#1a2332">B</text>
+        <text x="610" y="152" font-size="12" fill="#1a2332">C</text>
+        <text x="480" y="162" font-size="12" fill="#1a2332">c</text>
+        <text x="580" y="108" font-size="12" fill="#1a2332">a</text>
+        <text x="520" y="120" font-size="12" fill="#1a2332">b</text>
+        <text x="530" y="180" font-size="11.5" fill="#0a4f4f" text-anchor="middle">S = ½ × 两边 × sin(两边夹角)</text>
+      </svg>
+      <div class="svg-cap">图 6-1　向量加减法口诀与解三角形面积公式</div>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 6-1</strong></div>
+      已知向量 <code><span class="vec">a</span> = (1, 2)</code>，<code><span class="vec">b</span> = (x, −1)</code>。若 <code>(<span class="vec">a</span> + <span class="vec">b</span>) ⊥ <span class="vec">a</span></code>，求 <code>x</code> 的值及 <code>|<span class="vec">b</span>|</code>。
+      <details><summary>展开</summary>
+        <div class="sol">
+          <code><span class="vec">a</span> + <span class="vec">b</span> = (1+x, 1)</code>。因为垂直，所以数量积为 0：<br />
+          <code>1·(1+x) + 2·1 = 0 ⇒ x = −3</code>。<br />
+          因此 <code><span class="vec">b</span> = (−3, −1)</code>，模长 <code>|<span class="vec">b</span>| = √((−3)² + (−1)²) = √10</code>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl up">中档提分</span><strong>例 6-2</strong></div>
+      在 △ABC 中，角 A、B、C 的对边分别为 a、b、c，已知 <code>a = 2√3</code>，<code>b = 2</code>，<code>B = 30°</code>，求角 A 及 △ABC 的面积。
+      <details><summary>展开</summary>
+        <div class="sol">
+          由正弦定理：<code>sinA = (a·sinB)/b = (2√3 × 1/2)/2 = √3/2</code>。<br />
+          因为 <code>a = 2√3 &gt; b = 2</code>，所以 <code>A &gt; B = 30°</code>，故 <code>A = 60°</code> 或 <code>A = 120°</code>（<strong>两解！</strong>）。<br />
+          ① 当 <code>A = 60°</code> 时，<code>C = 90°</code>，<code>S = ½ab·sinC = ½ × 2√3 × 2 × 1 = 2√3</code>。<br />
+          ② 当 <code>A = 120°</code> 时，<code>C = 30°</code>，<code>S = ½ab·sin30° = √3</code>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl hard">选做拔高</span><strong>例 6-3（不会就跳，不影响 120 分）</strong></div>
+      在 △ABC 中，BC = 4，M 为 BC 中点，AM = 3，P 在线段 BC 上移动，求 <code><span class="vec">PB</span>·<span class="vec">PC</span></code> 的最小值。
+      <div class="skip-note">选做：极化恒等式 <code><span class="vec">PB</span>·<span class="vec">PC</span> = PM² − (BC/2)²</code>。音乐班先把例 6-1、6-2 吃透，这题有余力再看。</div>
+      <details><summary>展开</summary>
+        <div class="sol">
+          取 BC 中点 M，则 MB = MC = 2。由极化恒等式：<br />
+          <code><span class="vec">PB</span>·<span class="vec">PC</span> = PM² − (BC/2)² = PM² − 4</code>。<br />
+          当点 P 与 M 重合时 <code>PM = 0</code>，取得最小值 <strong>−4</strong>。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 第7章 -->
+  <section id="ch7" class="card">
+    <div class="ch-head">
+      <h2>第七章 · 复数</h2>
+      <span class="pill easy">必拿送分 · 约 5—10 分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">7.1</span>基本概念与几何意义</div>
+        <ul>
+          <li><code>z = a + bi</code>（<code>a, b ∈ R</code>）：实部 <code>a</code>，虚部 <strong><code>b</code>（不带 i！）</strong>。</li>
+          <li><strong>纯虚数条件</strong>：<code>a = 0</code> 且 <code>b ≠ 0</code>。</li>
+          <li><strong>共轭复数</strong>：<code><span class="bar">z</span> = a − bi</code>（关于实轴对称），<code>z·<span class="bar">z</span> = |z|² = a² + b²</code>。</li>
+          <li><strong>模长</strong>：<code>|z| = √(a² + b²)</code>，复平面点 <code>Z(a, b)</code> 到原点的距离。</li>
+        </ul>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>实数住在一条数轴上，复数住在<strong>一张平面</strong>（复平面）上：横坐标是实部 a，纵坐标是虚部 b。虚部只是纵坐标的数值，所以<strong>不带 i</strong>！</p>
+          <p><span class="g-tag a">怎么用</span>「为实数」→ 令虚部 <code>b = 0</code>；「纯虚数」→ 令 <code>a = 0</code> 且 <code>b ≠ 0</code>；「在第几象限」→ 化成 <code>a + bi</code> 再按坐标符号列不等式。</p>
+          <p><span class="g-tag m">音乐类比</span>一条旋律线只有时间一维；加了伴奏的总谱变成「时间 × 声部」的二维，实部像主旋律，虚部像伴奏声部。</p>
+        </div>
+      </div>
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">7.2</span>四则运算与 i 的周期性</div>
+        <div class="formula">i² = −1 ｜ i⁴ⁿ = 1, i⁴ⁿ⁺¹ = i, i⁴ⁿ⁺² = −1, i⁴ⁿ⁺³ = −i
+除法核心：分子分母同乘分母的共轭复数 (c − di)</div>
+        <ul>
+          <li>常用速算：<code>(1+i)² = 2i</code>，<code>(1−i)² = −2i</code>，<code>1/i = −i</code>。</li>
+          <li>复平面两点间距离：<code>|z₁ − z₂|</code> 表示 <code>Z₁</code> 到 <code>Z₂</code> 的距离；圆轨迹：<code>|z − z₀| = r</code>。</li>
+        </ul>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>加减法像合并同类项（实部跟实部、虚部跟虚部）；乘法展开后把 <code>i²</code> 换成 <code>−1</code>；除法乘共轭，是利用 <code>(c+di)(c−di)=c²+d²</code> 把分母里的 i 消掉。</p>
+          <p><span class="g-tag a">怎么用</span>① 高次幂 <code>iⁿ</code> 用 <code>n ÷ 4</code> 看余数；② 分式复数先乘共轭化简，<strong>再</strong>求实部、虚部、模；③ 看到 <code>|z − z₀| = r</code> 求最值，画圆看「圆心到原点距离 ± 半径」。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 7-1</strong></div>
+      已知复数 <code>z = (2 + i) / (1 − i)</code>，求 <code>z</code> 的虚部、共轭复数 <code><span class="bar">z</span></code> 以及 <code>|z|</code>。
+      <details><summary>展开</summary>
+        <div class="sol">
+          <code>z = (2+i)(1+i) / [(1−i)(1+i)] = (2 + 3i + i²) / 2 = (1 + 3i) / 2 = ½ + (3/2)i</code>。<br />
+          虚部为 <strong>3/2</strong>（不写 <code>(3/2)i</code>）；共轭复数 <code><span class="bar">z</span> = ½ − (3/2)i</code>；模 <code>|z| = √(1/4 + 9/4) = √10 / 2</code>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl hard">选做拔高</span><strong>例 7-2（几何意义）</strong></div>
+      若复数 <code>z</code> 满足 <code>|z − 3 − 4i| = 1</code>，求 <code>|z|</code> 的最大值与最小值。
+      <div class="skip-note">选做：把 <code>z</code> 看成点，<code>|z − z₀| = r</code> 是以 <code>z₀</code> 为圆心、r 为半径的圆。</div>
+      <details><summary>展开</summary>
+        <div class="sol">
+          点 Z 在以 <code>C(3, 4)</code> 为圆心、半径 <code>r = 1</code> 的圆上。<br />
+          圆心到原点距离 <code>|OC| = √(3² + 4²) = 5</code>。<br />
+          <code>|z|<sub>max</sub> = 5 + 1 = 6</code>，<code>|z|<sub>min</sub> = 5 − 1 = 4</code>。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 第8章 -->
+  <section id="ch8" class="card">
+    <div class="ch-head">
+      <h2>第八章 · 立体几何初步</h2>
+      <span class="pill boost">解答大题 · 拿稳第一问 12—18 分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">8.1</span>表面积与体积（必背）</div>
+        <div class="formula">柱体：V = S·h（底面积 × 高）
+锥体：V = (1/3)·S·h
+台体：V = (1/3)·(S₁ + √(S₁S₂) + S₂)·h
+球：S = 4πr²，V = (4/3)πr³
+长方体对角线：√(a² + b² + c²) = 2R（外接球）</div>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>柱体是「底面沿高扫出来」，所以底面积 × 高；锥体尖上去，所以乘 1/3。三棱锥「四个面都可以当底面」，这是等体积法的关键。</p>
+          <p><span class="g-tag a">怎么用</span>① 求不规则几何体体积，先「分割成柱+锥」；② 求点到平面距离，用<strong>等体积法</strong>：同一个三棱锥换不同的底，体积不变。</p>
+        </div>
+      </div>
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">8.2</span>平行与垂直证明（按点给分）</div>
+        <ul>
+          <li><strong>线面平行判定</strong>：线在面外，线平行面内一条线 ⇒ 线平行面。三步写全：<code>a ⊄ α，b ⊂ α，a ∥ b</code>。</li>
+          <li><strong>面面平行判定</strong>：两条相交直线都平行另一平面。</li>
+          <li><strong>线面垂直判定</strong>：一条线垂直面内<strong>两条相交直线</strong>。</li>
+          <li><strong>面面垂直判定</strong>：一个平面过另一个平面的垂线。</li>
+        </ul>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>证平行常用「三角形中位线」或「平行四边形」找线线平行；证垂直先凑「两条相交直线」再推线面垂直，这是一条「降维、升维」的链条。</p>
+          <p><span class="g-tag a">怎么用</span>① 证平行：先找中点、中位线，没有中点就构造平行四边形；② 证垂直：找直棱柱侧棱、直径所对圆周角、等腰三角形三线合一；③ 写完结论前自查 <code>⊄、⊂、∩</code> 三个符号漏没漏。</p>
+          <p><span class="g-tag m">音乐类比</span>证明像按谱子演奏——每一步定理就是一个小节，条件（符号）就是谱号与拍号，漏一个都不算完整。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="svg-box">
+      <svg viewBox="0 0 640 160" width="600" height="150" role="img" aria-label="平行与垂直转化关系图">
+        <rect x="0" y="0" width="640" height="160" fill="#ffffff"/>
+        <rect x="30" y="20" width="130" height="44" rx="8" fill="#e6f3f3" stroke="#0d6e6e" stroke-width="1.8"/>
+        <text x="95" y="47" font-size="13.5" font-weight="700" fill="#0a4f4f" text-anchor="middle">线 ∥ 线</text>
+        <rect x="255" y="20" width="130" height="44" rx="8" fill="#e6f3f3" stroke="#0d6e6e" stroke-width="1.8"/>
+        <text x="320" y="47" font-size="13.5" font-weight="700" fill="#0a4f4f" text-anchor="middle">线 ∥ 面</text>
+        <rect x="480" y="20" width="130" height="44" rx="8" fill="#e6f3f3" stroke="#0d6e6e" stroke-width="1.8"/>
+        <text x="545" y="47" font-size="13.5" font-weight="700" fill="#0a4f4f" text-anchor="middle">面 ∥ 面</text>
+        <line x1="162" y1="36" x2="250" y2="36" stroke="#0d6e6e" stroke-width="1.8" marker-end="url(#arrT)"/>
+        <line x1="250" y1="49" x2="162" y2="49" stroke="#0d6e6e" stroke-width="1.8" marker-end="url(#arrT)"/>
+        <text x="206" y="30" font-size="10.5" fill="#5a6577" text-anchor="middle">判定</text>
+        <text x="206" y="62" font-size="10.5" fill="#5a6577" text-anchor="middle">性质</text>
+        <line x1="387" y1="36" x2="475" y2="36" stroke="#0d6e6e" stroke-width="1.8" marker-end="url(#arrT)"/>
+        <line x1="475" y1="49" x2="387" y2="49" stroke="#0d6e6e" stroke-width="1.8" marker-end="url(#arrT)"/>
+        <text x="431" y="30" font-size="10.5" fill="#5a6577" text-anchor="middle">判定(2相交)</text>
+        <text x="431" y="62" font-size="10.5" fill="#5a6577" text-anchor="middle">性质</text>
+
+        <rect x="30" y="96" width="130" height="44" rx="8" fill="#e8eefc" stroke="#1d4ed8" stroke-width="1.8"/>
+        <text x="95" y="123" font-size="13.5" font-weight="700" fill="#173a94" text-anchor="middle">线 ⊥ 线</text>
+        <rect x="255" y="96" width="130" height="44" rx="8" fill="#e8eefc" stroke="#1d4ed8" stroke-width="1.8"/>
+        <text x="320" y="123" font-size="13.5" font-weight="700" fill="#173a94" text-anchor="middle">线 ⊥ 面</text>
+        <rect x="480" y="96" width="130" height="44" rx="8" fill="#e8eefc" stroke="#1d4ed8" stroke-width="1.8"/>
+        <text x="545" y="123" font-size="13.5" font-weight="700" fill="#173a94" text-anchor="middle">面 ⊥ 面</text>
+        <line x1="162" y1="112" x2="250" y2="112" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arrB)"/>
+        <line x1="250" y1="125" x2="162" y2="125" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arrB)"/>
+        <text x="206" y="106" font-size="10.5" fill="#5a6577" text-anchor="middle">判定(2相交)</text>
+        <text x="206" y="138" font-size="10.5" fill="#5a6577" text-anchor="middle">定义/性质</text>
+        <line x1="387" y1="112" x2="475" y2="112" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arrB)"/>
+        <line x1="475" y1="125" x2="387" y2="125" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arrB)"/>
+        <text x="431" y="106" font-size="10.5" fill="#5a6577" text-anchor="middle">判定</text>
+        <text x="431" y="138" font-size="10.5" fill="#5a6577" text-anchor="middle">性质(⊥交线)</text>
+      </svg>
+      <div class="svg-cap">图 8-1　立体几何证明核心逻辑链：平行与垂直的判定、性质互化</div>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 8-1</strong></div>
+      三棱锥 P-ABC 中，PA ⊥ 底面 ABC，AB ⊥ BC，且 PA = AB = BC = 2。求该三棱锥外接球的表面积。
+      <details><summary>展开</summary>
+        <div class="sol">
+          三条棱 PA、AB、BC 两两垂直，可补成棱长为 2 的正方体。<br />
+          外接球直径 <code>2R = √(2² + 2² + 2²) = 2√3 ⇒ R = √3</code>。<br />
+          表面积 <code>S = 4πR² = 4π × 3 = 12π</code>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl up">中档提分</span><strong>例 8-2</strong></div>
+      在正方体 ABCD-A₁B₁C₁D₁ 中，E 为 BB₁ 中点。证明：B₁D ∥ 平面 AEC。
+      <details><summary>展开</summary>
+        <div class="sol">
+          连接 BD 交 AC 于点 O，再连接 OE。<br />
+          ① 因为 ABCD 为正方形，所以 O 为 BD 中点。<br />
+          ② 在 △B₁BD 中，O、E 分别为 BD、BB₁ 的中点，故 OE 为中位线，得 <code>OE ∥ B₁D</code>。<br />
+          ③ 又因为 <code>B₁D ⊄ 平面 AEC</code>，<code>OE ⊂ 平面 AEC</code>，由线面平行判定定理得 <strong>B₁D ∥ 平面 AEC</strong>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl hard">选做拔高</span><strong>例 8-3（等体积法求距离）</strong></div>
+      在四棱锥 P-ABCD 中，底面 ABCD 为矩形，PA ⊥ 平面 ABCD，PA = AB = 2，AD = 4。求点 A 到平面 PBD 的距离。
+      <div class="skip-note">选做：求「点到平面距离」优先想等体积法。音乐班先保证例 8-1、8-2 全对。</div>
+      <details><summary>展开</summary>
+        <div class="sol">
+          设点 A 到平面 PBD 的距离为 h，利用 <code>V<sub>A-PBD</sub> = V<sub>P-ABD</sub></code>：<br />
+          <code>V<sub>P-ABD</sub> = (1/3) × S<sub>△ABD</sub> × PA = (1/3) × (½ × 2 × 4) × 2 = 8/3</code>。<br />
+          计算 △PBD 三边：<code>PB = 2√2</code>，<code>PD = BD = 2√5</code>，为等腰三角形。<br />
+          底边 PB 上的高 <code>d = √((2√5)² − (√2)²) = 3√2</code>，<code>S<sub>△PBD</sub> = ½ × 2√2 × 3√2 = 6</code>。<br />
+          由 <code>(1/3) × 6 × h = 8/3</code>，解得 <strong>h = 4/3</strong>。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 第9章 -->
+  <section id="ch9" class="card">
+    <div class="ch-head">
+      <h2>第九章 · 统计</h2>
+      <span class="pill easy">规范拿分 · 约 12—17 分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">9.1</span>抽样与分层平均数</div>
+        <ul>
+          <li><strong>分层随机抽样</strong>：各层抽取比例 = 样本容量 / 总体容量。</li>
+          <li>两层均值 <code><span class="bar">x</span>₁, <span class="bar">x</span>₂</code>，样本量 <code>n₁, n₂</code>：总均值 <code><span class="bar">x</span> = (n₁<span class="bar">x</span>₁ + n₂<span class="bar">x</span>₂) / (n₁ + n₂)</code>（<strong>不能直接相加除以 2！</strong>）。</li>
+        </ul>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>分层抽样就像按班级人数比例选代表，人多的班名额多。算总平均分时，人数多的层「话语权」更大，必须用<strong>人数做权重</strong>，本质是「总分 ÷ 总人数」。</p>
+          <p><span class="g-tag a">怎么用</span>先算抽样比 <code>k = 样本容量 / 总体容量</code>，每层人数 × k 就是抽取数；给男女均分求全班均分，直接套加权平均公式。</p>
+        </div>
+      </div>
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">9.2</span>频率分布直方图必背公式</div>
+        <ul>
+          <li>纵轴是 <strong>频率 / 组距</strong>，矩形面积 = 频率，所有面积之和 = 1。</li>
+          <li><strong>众数</strong>：最高矩形底边中点横坐标。</li>
+          <li><strong>平均数</strong>：每个矩形（中点横坐标 × 面积）之和。</li>
+          <li><strong>第 p 百分位数</strong>：从小到大排序，算 <code>i = n × p%</code>；i 为整数取第 i 与第 i+1 项平均，非整数向上取整。</li>
+        </ul>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>纵轴写成「频率/组距」，是为了让<strong>长方形面积 = 频率</strong>，总面积恒为 1。第 p 百分位数就是「至少 p% 的数据不超过它」的分界线。</p>
+          <p><span class="g-tag a">怎么用</span>① 先给每个柱子写「高 × 组距 = 频率」，检查总和 = 1；② 估平均数：<code>∑(组中值 × 频率)</code>；③ 估百分位数：从左往右累加频率，找到刚超过 p% 的那格，用比例插值。</p>
+          <p><span class="g-tag m">音乐类比</span>把每次视唱练耳的音准得分画成直方图，最高的一柱就是你最常考到的分数段（众数）。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="svg-box">
+      <svg viewBox="0 0 600 175" width="560" height="163" role="img" aria-label="频率分布直方图读取示意">
+        <rect x="0" y="0" width="600" height="175" fill="#ffffff"/>
+        <line x1="70" y1="138" x2="540" y2="138" stroke="#1a2332" stroke-width="1.8"/>
+        <line x1="70" y1="22" x2="70" y2="138" stroke="#1a2332" stroke-width="1.8"/>
+        <rect x="90" y="108" width="80" height="30" fill="#e6f3f3" stroke="#0d6e6e" stroke-width="1.6"/>
+        <rect x="170" y="72" width="80" height="66" fill="#cce8e8" stroke="#0d6e6e" stroke-width="1.6"/>
+        <rect x="250" y="34" width="80" height="104" fill="#9fd4d4" stroke="#0d6e6e" stroke-width="1.6"/>
+        <rect x="330" y="64" width="80" height="74" fill="#cce8e8" stroke="#0d6e6e" stroke-width="1.6"/>
+        <rect x="410" y="100" width="80" height="38" fill="#e6f3f3" stroke="#0d6e6e" stroke-width="1.6"/>
+        <text x="130" y="128" font-size="11" fill="#0a4f4f" text-anchor="middle">0.10</text>
+        <text x="210" y="110" font-size="11" fill="#0a4f4f" text-anchor="middle">0.22</text>
+        <text x="290" y="90" font-size="11.5" font-weight="700" fill="#0a4f4f" text-anchor="middle">0.35</text>
+        <text x="370" y="105" font-size="11" fill="#0a4f4f" text-anchor="middle">0.23</text>
+        <text x="450" y="123" font-size="11" fill="#0a4f4f" text-anchor="middle">0.10</text>
+        <text x="290" y="27" font-size="11" font-weight="700" fill="#9f1239" text-anchor="middle">最高矩形中点=众数(75)</text>
+        <text x="90" y="154" font-size="11" fill="#5a6577" text-anchor="middle">50</text>
+        <text x="170" y="154" font-size="11" fill="#5a6577" text-anchor="middle">60</text>
+        <text x="250" y="154" font-size="11" fill="#5a6577" text-anchor="middle">70</text>
+        <text x="330" y="154" font-size="11" fill="#5a6577" text-anchor="middle">80</text>
+        <text x="410" y="154" font-size="11" fill="#5a6577" text-anchor="middle">90</text>
+        <text x="490" y="154" font-size="11" fill="#5a6577" text-anchor="middle">100</text>
+        <text x="540" y="154" font-size="11" fill="#1a2332">分数</text>
+        <text x="64" y="30" font-size="11" fill="#1a2332" text-anchor="end">频率/组距</text>
+      </svg>
+      <div class="svg-cap">图 9-1　频率分布直方图（面积 = 频率，总和 = 1；示例组距为 10）</div>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 9-1</strong></div>
+      根据图 9-1 的面积（频率分别为 0.10、0.22、0.35、0.23、0.10），求该组数据的平均数估计值和 80% 分位数估计值。
+      <details><summary>展开</summary>
+        <div class="sol">
+          平均数 <code><span class="bar">x</span> = 55×0.10 + 65×0.22 + 75×0.35 + 85×0.23 + 95×0.10 = 5.5 + 14.3 + 26.25 + 19.55 + 9.5 = 75.1</code>。<br />
+          前 3 组累计频率 = <code>0.10 + 0.22 + 0.35 = 0.67</code>；前 4 组累计 = <code>0.90</code>，故 80% 分位数在 <code>[80, 90)</code> 内：<br />
+          <code>80 + (0.80 − 0.67) / 0.23 × 10 ≈ 85.65</code>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl up">中档提分</span><strong>例 9-2</strong></div>
+      某班男生 30 人，数学均分 82；女生 20 人，数学均分 87。求全班数学平均分。
+      <details><summary>展开</summary>
+        <div class="sol">
+          <code><span class="bar">x</span> = (30×82 + 20×87) / (30 + 20) = (2460 + 1740) / 50 = 4200 / 50 = 84</code> 分。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 第10章 -->
+  <section id="ch10" class="card">
+    <div class="ch-head">
+      <h2>第十章 · 概率</h2>
+      <span class="pill easy">稳健提分 · 约 12—17 分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">10.1</span>古典概型与互斥/对立</div>
+        <div class="formula">古典概型：P(A) = n(A) / n(Ω)（必须有限且等可能！）
+并事件：P(A∪B) = P(A) + P(B) − P(A∩B)
+互斥事件：P(A∪B) = P(A) + P(B) ｜ 对立事件：P(<span class="bar">A</span>) = 1 − P(A)</div>
+        <p class="muted"><strong>做题铁律</strong>：看到「至少有一个」「至多一个」优先求<strong>对立事件</strong>，再用 1 减。</p>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>古典概型就是「公平抽奖」——每个结果机会一样，概率 = 满足条件的个数 ÷ 总个数。<strong>互斥</strong>是 A、B 不能同时发生；<strong>对立</strong>是更严格的互斥（非 A 即 B，概率相加 = 1）。</p>
+          <p><span class="g-tag a">怎么用</span>① 先判断「<strong>有放回</strong>」还是「<strong>不放回</strong>」，再决定列有序数对或画树状图，避免漏数、重数；② 出现「至少 / 至多 / 不全为」，直接算反面再用 <code>1 − P(反面)</code>。</p>
+          <p><span class="g-tag m">音乐类比</span>从歌单随机点歌：每首歌被点到的机会一样，点到自己想听的歌的概率 = 想听的歌数 ÷ 歌单总数。</p>
+        </div>
+      </div>
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">10.2–10.3</span>相互独立事件</div>
+        <div class="formula">独立充要条件：P(AB) = P(A)·P(B)</div>
+        <ul>
+          <li><strong>互斥 vs 独立</strong>：互斥是「不可能同时发生」，独立是「互不影响」。若 <code>P(A)&gt;0, P(B)&gt;0</code>，互斥一定不独立。</li>
+          <li>独立事件常用于「甲乙各自闯关/射击/答题」：先列清每一步互不影响，再相乘。</li>
+        </ul>
+        <div class="guide">
+          <p><span class="g-tag u">怎么理解</span>独立就是「<strong>各干各的，互不干扰</strong>」——我知道你做没做对，并不改变我做对的概率。判断标准只有一个：<code>P(AB)</code> 是否等于 <code>P(A)·P(B)</code>。</p>
+          <p><span class="g-tag a">怎么用</span>① 把「至少一人成功 / 恰好一人成功 / 全成功」拆成互斥情况；② 每种情况内部<strong>乘法</strong>，情况之间<strong>加法</strong>；③ 「至少一人成功」先用 <code>1 − P(全失败)</code> 最快。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 10-1</strong></div>
+      袋中有 2 个红球（R₁, R₂）和 2 个白球（W₁, W₂），从中<strong>不放回</strong>地依次摸出 2 球，求「至少有一个红球」的概率。
+      <details><summary>展开</summary>
+        <div class="sol">
+          有序样本空间共有 <code>4×3 = 12</code> 个等可能结果。<br />
+          对立事件 <span class="bar">A</span> = 「两个都是白球」，只有 <code>(W₁, W₂)</code>、<code>(W₂, W₁)</code> 共 2 种。<br />
+          所以 <code>P(A) = 1 − 2/12 = 5/6</code>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl up">中档提分</span><strong>例 10-2</strong></div>
+      甲、乙两人独立解同一道数学题，甲解出的概率为 <code>2/3</code>，乙解出的概率为 <code>3/4</code>。求：(1) 两人都解出的概率；(2) 该题被解出的概率。
+      <details><summary>展开</summary>
+        <div class="sol">
+          (1) <code>P(AB) = (2/3) × (3/4) = 1/2</code>。<br />
+          (2) 「题被解出」的对立事件是「两人都没解出」：<br />
+          <code>P = 1 − (1 − 2/3)(1 − 3/4) = 1 − (1/3)×(1/4) = 11/12</code>。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 规划 -->
+  <section id="plan" class="card">
+    <div class="ch-head">
+      <h2>音乐班 8 周计划与考前 24 小时</h2>
+      <span class="pill">目标 120 / 150</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>周次</th><th>主攻内容</th><th>每日动作（25 分钟）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>第 1—2 周</td><td>第 7 章复数 + 第 9 章统计</td><td>默写复数运算法则与直方图四公式；每天 1 道复数 + 1 道统计基础题</td></tr>
+          <tr><td>第 3—4 周</td><td>第 10 章概率 + 第 6 章向量基础</td><td>背「互斥/对立/独立」三张卡；每天 1 道概率 + 1 道向量坐标计算</td></tr>
+          <tr><td>第 5—6 周</td><td>第 6 章解三角形 + 第 8 章立几</td><td>每天默写正余弦定理与判定定理；每两天完整书写 1 道证明题（写全符号）</td></tr>
+          <tr><td>第 7 周</td><td>错题回滚 + 中档题</td><td>重做前六周错题；每天 1 道「解三角形第一问 + 立几第一问」</td></tr>
+          <tr><td>第 8 周</td><td>整卷限时训练</td><td>120 分钟限时 1 套卷，只求「会做全对」，难题果断跳</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout mid">
+      <strong>📅 考前 24 小时速记清单</strong>
+      ① 复数：<code>i²=−1</code>，虚部不带 i，除法乘共轭；<br />
+      ② 向量：共线 <code>x₁y₂−x₂y₁=0</code>，垂直 <code>x₁x₂+y₁y₂=0</code>，数量积 = 坐标积之和；<br />
+      ③ 解三角形：正弦定理边角互化、余弦定理求角、<code>S=½ab·sinC</code>；<br />
+      ④ 立几：线面平行三条件（<code>⊄、⊂、∥</code>），线面垂直要「两条相交直线」，锥体 <code>V=⅓Sh</code>；<br />
+      ⑤ 统计：直方图面积 = 频率，平均数 = Σ(组中值×频率)；<br />
+      ⑥ 概率：「至少」用 <code>1 − P(反面)</code>，独立事件相乘、互斥事件相加。
+    </div>
+  </section>
+
+  <footer>
+    <p>菏泽一中 · 高一下学期数学自学课件（音乐班专用）　|　教材：人民教育出版社《普通高中教科书·数学（A版）》必修第二册</p>
+    <p style="margin-top:0.35rem">5 章必背公式 · 3 幅图示 · 12 道分层例题与全解　·　目标 120/150（80%）· 仅供自学梳理，以教材与教师要求为准</p>
+  </footer>
+</main>
+
+<script>
+  (function () {
+    function setDetailsOpen(open) {
+      document.querySelectorAll("details").forEach(function (d) {
+        if (open) {
+          if (!("wasOpen" in d.dataset)) d.dataset.wasOpen = d.open ? "1" : "0";
+          d.open = true;
+        } else if ("wasOpen" in d.dataset) {
+          d.open = d.dataset.wasOpen === "1";
+          delete d.dataset.wasOpen;
+        }
+      });
+    }
+    window.addEventListener("beforeprint", function () { setDetailsOpen(true); });
+    window.addEventListener("afterprint", function () { setDetailsOpen(false); });
+  })();
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll(".view-switch [data-view]");
+    function sync() {
+      var a4 = root.classList.contains("a4");
+      buttons.forEach(function (btn) {
+        btn.setAttribute("aria-pressed", String((btn.getAttribute("data-view") === "a4") === a4));
+      });
+    }
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var a4 = btn.getAttribute("data-view") === "a4";
+        root.classList.toggle("a4", a4);
+        try {
+          localStorage.setItem("hs-view", a4 ? "a4" : "wide");
+          var url = new URL(location.href);
+          url.searchParams.set("view", a4 ? "a4" : "wide");
+          history.replaceState(null, "", url);
+        } catch (e) {}
+        sync();
+      });
+    });
+    sync();
+  })();
+</script>
+</body>
+</html>
