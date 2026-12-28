@@ -438,6 +438,34 @@
       </div>
     </div>
 
+    <div class="svg-box">
+      <svg viewBox="0 0 640 220" width="600" height="206" role="img" aria-label="数量积与投影示意图">
+        <rect x="0" y="0" width="640" height="220" fill="#ffffff"/>
+        <defs>
+          <marker id="arrA62" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,1 L9,5 L0,9 z" fill="#1d4ed8"/>
+          </marker>
+          <marker id="arrB62" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,1 L9,5 L0,9 z" fill="#0d6e6e"/>
+          </marker>
+        </defs>
+        <text x="320" y="26" font-size="13.5" font-weight="700" fill="#1a2332" text-anchor="middle">数量积：a·b = |a||b|cosθ = 投影长 × |b|</text>
+        <line x1="60" y1="170" x2="400" y2="170" stroke="#0d6e6e" stroke-width="2.5" marker-end="url(#arrB62)"/>
+        <line x1="60" y1="170" x2="210" y2="62" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrA62)"/>
+        <line x1="210" y1="62" x2="210" y2="170" stroke="#9f1239" stroke-width="1.6" stroke-dasharray="5,4"/>
+        <path d="M94,170 A34,34 0 0 0 87.6,150.1" fill="none" stroke="#1a2332" stroke-width="1.4"/>
+        <text x="48" y="184" font-size="13" fill="#1a2332">O</text>
+        <text x="220" y="58" font-size="13" fill="#1d4ed8">A</text>
+        <text x="408" y="184" font-size="13" fill="#0d6e6e">B</text>
+        <text x="140" y="102" font-size="13" font-weight="700" fill="#1d4ed8">a</text>
+        <text x="320" y="186" font-size="13" font-weight="700" fill="#0d6e6e">b</text>
+        <text x="84" y="152" font-size="13" fill="#1a2332">θ</text>
+        <text x="196" y="186" font-size="12" fill="#1a2332">P</text>
+        <text x="128" y="190" font-size="12" fill="#0a4f4f">|a|cosθ</text>
+      </svg>
+      <div class="svg-cap">图 6-2　数量积的几何意义：把 a 投影到 b 上，投影长是 |a|cosθ，再乘 |b| 就是 a·b</div>
+    </div>
+
     <div class="kp">
       <div class="kp-title"><span class="kp-num">6.4</span>正弦定理与余弦定理（解三角形）</div>
       <div class="formula">正弦定理：a / sinA = b / sinB = c / sinC = 2R（边化角：a=2RsinA；角化边：sinA=a/2R）
@@ -459,6 +487,33 @@
         <p><span class="g-tag u">怎么理解</span>解三角形就是「知三求三」：正弦定理管「<strong>边与对角正弦的比例</strong>」，本质是外接圆直径 2R；余弦定理是勾股定理的升级版，角不是 90° 时用 <code>−2bc·cosA</code> 把误差补上。</p>
         <p><span class="g-tag a">怎么用</span>① 三边已知或「两边 + 夹角」用<strong>余弦定理</strong>；② 等式两边都是边与正弦的一次齐次式（如 <code>a·sinB = b·sinA</code>），用<strong>正弦定理边角互化</strong>（优先把边化成角）；③ 求面积、周长范围，联立余弦定理与基本不等式 <code>b²+c² ≥ 2bc</code>（第二问，能写则写）。</p>
       </div>
+    </div>
+
+    <div class="svg-box">
+      <svg viewBox="0 0 640 250" width="600" height="234" role="img" aria-label="正弦定理外接圆推导图">
+        <rect x="0" y="0" width="640" height="250" fill="#ffffff"/>
+        <text x="320" y="24" font-size="13.5" font-weight="700" fill="#1a2332" text-anchor="middle">正弦定理：∠D = ∠A，所以 sinA = a/(2R)</text>
+        <circle cx="320" cy="120" r="95" fill="none" stroke="#c9d4de" stroke-width="1.6"/>
+        <polygon points="225,120 320,25 387,53" fill="#e6f3f3" fill-opacity="0.55" stroke="#0d6e6e" stroke-width="2"/>
+        <line x1="225" y1="120" x2="415" y2="120" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="6,4"/>
+        <line x1="320" y1="25" x2="415" y2="120" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="5,4"/>
+        <line x1="320" y1="120" x2="320" y2="25" stroke="#c9d4de" stroke-width="1.4" stroke-dasharray="4,4"/>
+        <polyline points="320,25 311.5,33.5 320,42 328.5,33.5" fill="none" stroke="#1a2332" stroke-width="1.3"/>
+        <path d="M391,120 A24,24 0 0 1 398,103" fill="none" stroke="#9f1239" stroke-width="1.5"/>
+        <path d="M370.4,59.9 A18,18 0 0 1 370.4,46.1" fill="none" stroke="#9f1239" stroke-width="1.5"/>
+        <text x="214" y="136" font-size="13" fill="#1a2332">B</text>
+        <text x="328" y="18" font-size="13" fill="#1a2332">C</text>
+        <text x="398" y="50" font-size="13" fill="#1a2332">A</text>
+        <text x="424" y="136" font-size="13" fill="#1a2332">D</text>
+        <text x="300" y="106" font-size="12" fill="#5a6577">O</text>
+        <text x="252" y="76" font-size="13" font-weight="700" fill="#0d6e6e">a</text>
+        <text x="320" y="142" font-size="13" font-weight="700" fill="#1d4ed8">2R</text>
+        <text x="327" y="72" font-size="12" fill="#5a6577">R</text>
+        <text x="366" y="98" font-size="12" font-weight="700" fill="#9f1239">∠D</text>
+        <text x="352" y="52" font-size="12" font-weight="700" fill="#9f1239">∠A</text>
+        <text x="320" y="236" font-size="11.5" fill="#0a4f4f" text-anchor="middle">∠D、∠A 同对弦 BC ⇒ 相等；Rt△BCD 中 sinD = BC/BD = a/(2R)</text>
+      </svg>
+      <div class="svg-cap">图 6-3　正弦定理的证明：作外接圆直径 BD，在 Rt△BCD 里读 sinD = a/(2R)</div>
     </div>
 
     <div class="svg-box">
@@ -599,6 +654,35 @@
       </div>
     </div>
 
+    <div class="svg-box">
+      <svg viewBox="0 0 640 310" width="600" height="291" role="img" aria-label="复平面与共轭复数示意图">
+        <rect x="0" y="0" width="640" height="310" fill="#ffffff"/>
+        <defs>
+          <marker id="arrAx71" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,1 L9,5 L0,9 z" fill="#5a6577"/>
+          </marker>
+        </defs>
+        <text x="320" y="26" font-size="13.5" font-weight="700" fill="#1a2332" text-anchor="middle">复平面：z = a + bi ↔ 点 Z(a, b)，模是到原点的距离</text>
+        <line x1="90" y1="300" x2="90" y2="30" stroke="#5a6577" stroke-width="1.6" marker-end="url(#arrAx71)"/>
+        <line x1="40" y1="200" x2="560" y2="200" stroke="#5a6577" stroke-width="1.6" marker-end="url(#arrAx71)"/>
+        <line x1="90" y1="200" x2="330" y2="200" stroke="#0d6e6e" stroke-width="2.2"/>
+        <line x1="330" y1="200" x2="330" y2="110" stroke="#0d6e6e" stroke-width="2.2"/>
+        <line x1="90" y1="200" x2="330" y2="110" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6,4"/>
+        <line x1="330" y1="110" x2="330" y2="290" stroke="#9f1239" stroke-width="1.6" stroke-dasharray="5,4"/>
+        <circle cx="330" cy="110" r="3.5" fill="#1d4ed8"/>
+        <circle cx="330" cy="290" r="3.5" fill="#0d6e6e"/>
+        <text x="556" y="196" font-size="13" fill="#5a6577">Re</text>
+        <text x="98" y="34" font-size="13" fill="#5a6577">Im</text>
+        <text x="74" y="214" font-size="13" fill="#1a2332">O</text>
+        <text x="204" y="216" font-size="13" fill="#0d6e6e">a</text>
+        <text x="342" y="158" font-size="13" fill="#0d6e6e">b</text>
+        <text x="196" y="142" font-size="13" font-weight="700" fill="#1d4ed8">|z|=√(a²+b²)</text>
+        <text x="340" y="104" font-size="13" font-weight="700" fill="#1d4ed8">Z(a,b)</text>
+        <text x="340" y="306" font-size="13" font-weight="700" fill="#0d6e6e">z̄(a,−b)</text>
+      </svg>
+      <div class="svg-cap">图 7-1　复平面：实部 a、虚部 b 是坐标，|z| 是斜边；共轭 z̄ 关于实轴对称</div>
+    </div>
+
     <div class="ex">
       <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 7-1</strong></div>
       已知复数 <code>z = (2 + i) / (1 − i)</code>，求 <code>z</code> 的虚部、共轭复数 <code><span class="bar">z</span></code> 以及 <code>|z|</code>。
@@ -614,6 +698,36 @@
       <div class="ex-head"><span class="lvl hard">选做拔高</span><strong>例 7-2（几何意义）</strong></div>
       若复数 <code>z</code> 满足 <code>|z − 3 − 4i| = 1</code>，求 <code>|z|</code> 的最大值与最小值。
       <div class="skip-note">选做：把 <code>z</code> 看成点，<code>|z − z₀| = r</code> 是以 <code>z₀</code> 为圆心、r 为半径的圆。</div>
+      <div class="svg-box">
+        <svg viewBox="0 0 640 300" width="600" height="281" role="img" aria-label="复数圆轨迹最值示意图">
+          <rect x="0" y="0" width="640" height="300" fill="#ffffff"/>
+          <defs>
+            <marker id="arrAx72" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0,1 L9,5 L0,9 z" fill="#5a6577"/>
+            </marker>
+          </defs>
+          <text x="320" y="26" font-size="13.5" font-weight="700" fill="#1a2332" text-anchor="middle">|z−3−4i|=1：点 Z 在以 C(3,4) 为圆心、半径 1 的圆上</text>
+          <line x1="70" y1="300" x2="70" y2="30" stroke="#5a6577" stroke-width="1.6" marker-end="url(#arrAx72)"/>
+          <line x1="40" y1="270" x2="590" y2="270" stroke="#5a6577" stroke-width="1.6" marker-end="url(#arrAx72)"/>
+          <circle cx="190" cy="110" r="40" fill="none" stroke="#0d6e6e" stroke-width="2"/>
+          <line x1="70" y1="270" x2="190" y2="110" stroke="#1d4ed8" stroke-width="2"/>
+          <line x1="190" y1="110" x2="214" y2="78" stroke="#9f1239" stroke-width="1.6" stroke-dasharray="5,4"/>
+          <line x1="190" y1="110" x2="166" y2="142" stroke="#9f1239" stroke-width="1.6" stroke-dasharray="5,4"/>
+          <circle cx="70" cy="270" r="3.5" fill="#1a2332"/>
+          <circle cx="190" cy="110" r="3.5" fill="#0d6e6e"/>
+          <circle cx="214" cy="78" r="3" fill="#9f1239"/>
+          <circle cx="166" cy="142" r="3" fill="#9f1239"/>
+          <text x="586" y="266" font-size="13" fill="#5a6577">Re</text>
+          <text x="78" y="34" font-size="13" fill="#5a6577">Im</text>
+          <text x="54" y="284" font-size="13" fill="#1a2332">O</text>
+          <text x="198" y="102" font-size="13" font-weight="700" fill="#0d6e6e">C(3,4)</text>
+          <text x="190" y="66" font-size="12" fill="#0a4f4f">r=1</text>
+          <text x="116" y="200" font-size="13" font-weight="700" fill="#1d4ed8">|OC|=5</text>
+          <text x="224" y="70" font-size="12.5" font-weight="700" fill="#9f1239">|z|max=6</text>
+          <text x="112" y="136" font-size="12.5" font-weight="700" fill="#9f1239">|z|min=4</text>
+        </svg>
+        <div class="svg-cap">图 7-2　|z| 最值 = 圆心到原点距离 ± 半径：5+1=6，5−1=4</div>
+      </div>
       <details><summary>展开</summary>
         <div class="sol">
           点 Z 在以 <code>C(3, 4)</code> 为圆心、半径 <code>r = 1</code> 的圆上。<br />
@@ -885,6 +999,22 @@
           <p><span class="g-tag a">怎么用</span>① 把「至少一人成功 / 恰好一人成功 / 全成功」拆成互斥情况；② 每种情况内部<strong>乘法</strong>，情况之间<strong>加法</strong>；③ 「至少一人成功」先用 <code>1 − P(全失败)</code> 最快。</p>
         </div>
       </div>
+    </div>
+
+    <div class="svg-box">
+      <svg viewBox="0 0 640 230" width="600" height="216" role="img" aria-label="并事件韦恩图">
+        <rect x="0" y="0" width="640" height="230" fill="#ffffff"/>
+        <text x="320" y="26" font-size="13.5" font-weight="700" fill="#1a2332" text-anchor="middle">并事件计数：n(A∪B) = n(A) + n(B) − n(A∩B)</text>
+        <rect x="40" y="34" width="560" height="160" fill="#fafcfd" stroke="#1a2332" stroke-width="1.6"/>
+        <circle cx="230" cy="114" r="80" fill="#e8eefc" fill-opacity="0.85" stroke="#1d4ed8" stroke-width="1.8"/>
+        <circle cx="370" cy="114" r="80" fill="#e6f3f3" fill-opacity="0.85" stroke="#0d6e6e" stroke-width="1.8"/>
+        <text x="52" y="52" font-size="13" fill="#5a6577">Ω</text>
+        <text x="186" y="120" font-size="14" font-weight="700" fill="#173a94">A</text>
+        <text x="412" y="120" font-size="14" font-weight="700" fill="#0a4f4f">B</text>
+        <text x="294" y="120" font-size="13" font-weight="700" fill="#1a2332">A∩B</text>
+        <text x="320" y="212" font-size="12" fill="#0a4f4f" text-anchor="middle">中间 A∩B 被 A、B 各数一次（重复），所以要减掉一次</text>
+      </svg>
+      <div class="svg-cap">图 10-1　并事件：先加 A 与 B 的个数，再减去重复的 A∩B</div>
     </div>
 
     <div class="ex">
