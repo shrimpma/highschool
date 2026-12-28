@@ -241,6 +241,18 @@
     margin-top: 0.45rem; padding: 0.65rem 0.85rem; background: #f6f9fa;
     border-radius: 6px; font-size: 0.91rem; border-left: 3px solid var(--accent);
   }
+  details.derive {
+    margin-top: 0.5rem; border-top: 1px dashed #e8d9a8; padding-top: 0.4rem;
+  }
+  details.derive summary { color: var(--music); }
+  details.derive summary::before { content: "▸ "; }
+  details.derive[open] summary::before { content: "▾ "; }
+  .derive-body {
+    margin-top: 0.45rem; padding: 0.65rem 0.85rem; background: var(--music-soft);
+    border-radius: 6px; font-size: 0.91rem; border-left: 3px solid var(--music);
+    line-height: 1.7;
+  }
+  .derive-body p { margin: 0.28rem 0; }
   .skip-note {
     font-size: 0.8rem; color: var(--muted); background: #f6f7f9;
     border: 1px dashed var(--line); border-radius: 6px; padding: 0.38rem 0.6rem;
@@ -275,7 +287,9 @@
     .hero p, .hero-kicker, .chip { color: #222 !important; background: transparent !important; border-color: #666 !important; }
     .card, .kp, .ex, .svg-box { break-inside: avoid; page-break-inside: avoid; box-shadow: none !important; border-color: #555 !important; }
     summary::before { content: "答案与解析："; }
+    details.derive summary::before { content: ""; }
     .sol { background: #f8f8f8 !important; border-left-color: #333 !important; }
+    .derive-body { background: #f8f8f8 !important; border-left-color: #333 !important; }
   }
 </style>
 </head>
@@ -386,6 +400,13 @@
         <div class="formula">坐标运算：<span class="vec">a</span>=(x₁,y₁), <span class="vec">b</span>=(x₂,y₂)
 <span class="vec">a</span>±<span class="vec">b</span>=(x₁±x₂, y₁±y₂) ｜ λ<span class="vec">a</span>=(λx₁, λy₁)
 共线：x₁y₂ − x₂y₁ = 0 ｜ 垂直：x₁x₂ + y₁y₂ = 0</div>
+        <details class="derive"><summary>公式推导</summary>
+          <div class="derive-body">
+            <p><strong>共线坐标条件</strong>：<code><span class="vec">a</span> ∥ <span class="vec">b</span></code>（<code><span class="vec">a</span> ≠ <span class="vec">0</span></code>）⇔ 存在 λ 使 <code><span class="vec">b</span> = λ<span class="vec">a</span></code>，即 <code>(x₂, y₂) = (λx₁, λy₁)</code>，两式消去 λ：<code>x₁y₂ − x₂y₁ = x₁·λy₁ − λx₁·y₁ = 0</code>。</p>
+            <p><strong>三点共线（系数和 = 1）</strong>：C 在 AB 上 ⇔ <code><span class="vec">AC</span> = t·<span class="vec">AB</span></code>，即 <code><span class="vec">OC</span> − <span class="vec">OA</span> = t(<span class="vec">OB</span> − <span class="vec">OA</span>)</code> ⇒ <code><span class="vec">OC</span> = (1−t)<span class="vec">OA</span> + t<span class="vec">OB</span></code>，令 <code>x = 1−t, y = t</code>，得 <code>x + y = 1</code>。</p>
+            <p><strong>垂直条件</strong>（先记结论，推导见 6.3）：垂直 ⇔ 数量积为 0，由坐标公式即 <code>x₁x₂ + y₁y₂ = 0</code>。</p>
+          </div>
+        </details>
         <div class="guide">
           <p><span class="g-tag u">怎么理解</span>把向量想成「<strong>带方向的位移</strong>」：从 A 走到 B 再走到 C，等于直接从 A 走到 C；从 O 到 A 与从 O 到 B 的差，就是从 B 指向 A 的箭头。</p>
           <p><span class="g-tag a">怎么用</span>① 图形里有中点、等分点，就选两条夹角好算的边当基底拆向量；② 看到矩形、正方形、直角，直接<strong>建系写坐标</strong>，把几何题变成加减乘除；③ 看到「三点共线」立刻翻译成系数和等于 1。</p>
@@ -398,6 +419,14 @@
         <div class="formula"><span class="vec">a</span>·<span class="vec">b</span> = |<span class="vec">a</span>||<span class="vec">b</span>|cosθ = x₁x₂ + y₁y₂
 |<span class="vec">a</span>| = √(x₁² + y₁²) ｜ cosθ = (<span class="vec">a</span>·<span class="vec">b</span>) / (|<span class="vec">a</span>||<span class="vec">b</span>|)
 投影向量 = (<span class="vec">a</span>·<span class="vec">b</span> / |<span class="vec">b</span>|²) · <span class="vec">b</span></div>
+        <details class="derive"><summary>公式推导</summary>
+          <div class="derive-body">
+            <p><strong>坐标公式</strong>：把 <code><span class="vec">a</span> = x₁<span class="vec">i</span> + y₁<span class="vec">j</span></code>、<code><span class="vec">b</span> = x₂<span class="vec">i</span> + y₂<span class="vec">j</span></code> 代入展开，其中 <code><span class="vec">i</span>·<span class="vec">i</span> = <span class="vec">j</span>·<span class="vec">j</span> = 1</code>、<code><span class="vec">i</span>·<span class="vec">j</span> = 0</code>，得 <code><span class="vec">a</span>·<span class="vec">b</span> = x₁x₂ + y₁y₂</code>。</p>
+            <p><strong>模长公式</strong>：<code>|<span class="vec">a</span>|² = <span class="vec">a</span>·<span class="vec">a</span> = x₁² + y₁²</code>，所以 <code>|<span class="vec">a</span>| = √(x₁²+y₁²)</code>。</p>
+            <p><strong>投影向量</strong>：<span class="vec">a</span> 在 <span class="vec">b</span> 方向上的投影长 = <code>|<span class="vec">a</span>|cosθ = <span class="vec">a</span>·<span class="vec">b</span>/|<span class="vec">b</span>|</code>，方向是 <span class="vec">b</span> 的单位向量 <code><span class="vec">b</span>/|<span class="vec">b</span>|</code>，相乘得 <code>(<span class="vec">a</span>·<span class="vec">b</span>/|<span class="vec">b</span>|²)·<span class="vec">b</span></code>。</p>
+            <p><strong>两边平方</strong>：<code>|<span class="vec">a</span>+<span class="vec">b</span>|² = (<span class="vec">a</span>+<span class="vec">b</span>)·(<span class="vec">a</span>+<span class="vec">b</span>) = <span class="vec">a</span>·<span class="vec">a</span> + 2<span class="vec">a</span>·<span class="vec">b</span> + <span class="vec">b</span>·<span class="vec">b</span> = |<span class="vec">a</span>|² + 2<span class="vec">a</span>·<span class="vec">b</span> + |<span class="vec">b</span>|²</code>。</p>
+          </div>
+        </details>
         <ul>
           <li><strong>夹角锐/钝判别</strong>：锐角 ⇔ <code><span class="vec">a</span>·<span class="vec">b</span> &gt; 0</code> 且<strong>不共线同向</strong>；钝角 ⇔ <code><span class="vec">a</span>·<span class="vec">b</span> &lt; 0</code> 且不共线反向。</li>
           <li>常见套路：已知 <code>|<span class="vec">a</span>+<span class="vec">b</span>|</code> 求夹角或模，<strong>两边平方</strong>：<code>|<span class="vec">a</span>+<span class="vec">b</span>|² = <span class="vec">a</span>² + 2<span class="vec">a</span>·<span class="vec">b</span> + <span class="vec">b</span>²</code>。</li>
@@ -414,6 +443,13 @@
       <div class="formula">正弦定理：a / sinA = b / sinB = c / sinC = 2R（边化角：a=2RsinA；角化边：sinA=a/2R）
 余弦定理：a² = b² + c² − 2bc·cosA　⇒　cosA = (b² + c² − a²) / (2bc)
 面积公式：S = ½ab·sinC = ½bc·sinA = ½ac·sinB</div>
+      <details class="derive"><summary>公式推导</summary>
+        <div class="derive-body">
+          <p><strong>正弦定理</strong>：作 △ABC 的外接圆（半径 R），取直径 BD，则 ∠BCD = 90° 且 ∠D = ∠A（同弧所对圆周角）。在 Rt△BCD 中 <code>sinD = BC/BD = a/(2R)</code>，即 <code>a/sinA = 2R</code>；同理 <code>b/sinB = c/sinC = 2R</code>。</p>
+          <p><strong>余弦定理</strong>：由向量 <code><span class="vec">BC</span> = <span class="vec">AC</span> − <span class="vec">AB</span></code>，两边平方：<code>a² = |<span class="vec">AC</span>−<span class="vec">AB</span>|² = b² + c² − 2bc·cosA</code>，移项得 <code>cosA = (b²+c²−a²)/(2bc)</code>。</p>
+          <p><strong>面积公式</strong>：以 AB 为底，C 到 AB 的高 = <code>b·sinA</code>，故 <code>S = ½·c·(b·sinA) = ½bc·sinA</code>；同理轮换得其余两个。</p>
+        </div>
+      </details>
       <div class="callout warn">
         <strong>⚠ 易错提醒（期中/期末高频丢分点）</strong>
         1. 已知两边及一边的对角（如 a、b、A）用正弦定理求 B 时，必须用「<strong>大边对大角</strong>」检验是否有一解、两解或无解。<br />
@@ -529,6 +565,12 @@
           <li><strong>共轭复数</strong>：<code><span class="bar">z</span> = a − bi</code>（关于实轴对称），<code>z·<span class="bar">z</span> = |z|² = a² + b²</code>。</li>
           <li><strong>模长</strong>：<code>|z| = √(a² + b²)</code>，复平面点 <code>Z(a, b)</code> 到原点的距离。</li>
         </ul>
+        <details class="derive"><summary>公式推导</summary>
+          <div class="derive-body">
+            <p><strong>z·z̄ = |z|²</strong>：设 <code>z = a + bi</code>，则 <code>z·<span class="bar">z</span> = (a+bi)(a−bi) = a² − (bi)² = a² + b² = |z|²</code>。</p>
+            <p>所以「乘共轭」能把 i 消掉——这正是复数除法要乘共轭的原因（见 7.2）。</p>
+          </div>
+        </details>
         <div class="guide">
           <p><span class="g-tag u">怎么理解</span>实数住在一条数轴上，复数住在<strong>一张平面</strong>（复平面）上：横坐标是实部 a，纵坐标是虚部 b。虚部只是纵坐标的数值，所以<strong>不带 i</strong>！</p>
           <p><span class="g-tag a">怎么用</span>「为实数」→ 令虚部 <code>b = 0</code>；「纯虚数」→ 令 <code>a = 0</code> 且 <code>b ≠ 0</code>；「在第几象限」→ 化成 <code>a + bi</code> 再按坐标符号列不等式。</p>
@@ -539,6 +581,13 @@
         <div class="kp-title"><span class="kp-num">7.2</span>四则运算与 i 的周期性</div>
         <div class="formula">i² = −1 ｜ i⁴ⁿ = 1, i⁴ⁿ⁺¹ = i, i⁴ⁿ⁺² = −1, i⁴ⁿ⁺³ = −i
 除法核心：分子分母同乘分母的共轭复数 (c − di)</div>
+        <details class="derive"><summary>公式推导</summary>
+          <div class="derive-body">
+            <p><strong>i 的周期性</strong>：<code>i¹ = i，i² = −1，i³ = i²·i = −i，i⁴ = i²·i² = 1</code>，之后每乘一次 i 循环一遍，所以 <code>iⁿ</code> 只看 <code>n ÷ 4</code> 的余数。</p>
+            <p><strong>除法为什么乘共轭</strong>：<code>(c+di)(c−di) = c² − (di)² = c² + d²</code>（实数！），于是 <code>(a+bi)/(c+di) = (a+bi)(c−di)/(c²+d²)</code>，分母里的 i 被消掉。</p>
+            <p><strong>(1+i)² = 2i</strong>：<code>(1+i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i</code>。</p>
+          </div>
+        </details>
         <ul>
           <li>常用速算：<code>(1+i)² = 2i</code>，<code>(1−i)² = −2i</code>，<code>1/i = −i</code>。</li>
           <li>复平面两点间距离：<code>|z₁ − z₂|</code> 表示 <code>Z₁</code> 到 <code>Z₂</code> 的距离；圆轨迹：<code>|z − z₀| = r</code>。</li>
@@ -590,6 +639,12 @@
 台体：V = (1/3)·(S₁ + √(S₁S₂) + S₂)·h
 球：S = 4πr²，V = (4/3)πr³
 长方体对角线：√(a² + b² + c²) = 2R（外接球）</div>
+        <details class="derive"><summary>公式推导</summary>
+          <div class="derive-body">
+            <p><strong>锥体 V = ⅓Sh</strong>：先把三棱柱沿对角线切成 3 个等底等高的三棱锥（体积相等），所以 <code>V三棱锥 = ⅓·S·h</code>；任何锥体都能看成许多小三棱锥拼起来，于是 <code>V锥 = ⅓·S·h</code>。</p>
+            <p><strong>长方体对角线</strong>：先算底面对角线 <code>d₁ = √(a²+b²)</code>（勾股定理），再与高 c 组成直角，体对角线 <code>d = √(d₁²+c²) = √(a²+b²+c²)</code>。</p>
+          </div>
+        </details>
         <div class="guide">
           <p><span class="g-tag u">怎么理解</span>柱体是「底面沿高扫出来」，所以底面积 × 高；锥体尖上去，所以乘 1/3。三棱锥「四个面都可以当底面」，这是等体积法的关键。</p>
           <p><span class="g-tag a">怎么用</span>① 求不规则几何体体积，先「分割成柱+锥」；② 求点到平面距离，用<strong>等体积法</strong>：同一个三棱锥换不同的底，体积不变。</p>
@@ -702,6 +757,12 @@
           <li><strong>分层随机抽样</strong>：各层抽取比例 = 样本容量 / 总体容量。</li>
           <li>两层均值 <code><span class="bar">x</span>₁, <span class="bar">x</span>₂</code>，样本量 <code>n₁, n₂</code>：总均值 <code><span class="bar">x</span> = (n₁<span class="bar">x</span>₁ + n₂<span class="bar">x</span>₂) / (n₁ + n₂)</code>（<strong>不能直接相加除以 2！</strong>）。</li>
         </ul>
+        <details class="derive"><summary>公式推导</summary>
+          <div class="derive-body">
+            <p>第一层总分 = <code>n₁·<span class="bar">x</span>₁</code>，第二层总分 = <code>n₂·<span class="bar">x</span>₂</code>。总均值 = 总分 ÷ 总人数：<code><span class="bar">x</span> = (n₁<span class="bar">x</span>₁ + n₂<span class="bar">x</span>₂)/(n₁+n₂)</code>。</p>
+            <p>这就是「按人数加权」：人数多的层权重更大，所以不能把两个均值直接相加除以 2。</p>
+          </div>
+        </details>
         <div class="guide">
           <p><span class="g-tag u">怎么理解</span>分层抽样就像按班级人数比例选代表，人多的班名额多。算总平均分时，人数多的层「话语权」更大，必须用<strong>人数做权重</strong>，本质是「总分 ÷ 总人数」。</p>
           <p><span class="g-tag a">怎么用</span>先算抽样比 <code>k = 样本容量 / 总体容量</code>，每层人数 × k 就是抽取数；给男女均分求全班均分，直接套加权平均公式。</p>
@@ -715,6 +776,12 @@
           <li><strong>平均数</strong>：每个矩形（中点横坐标 × 面积）之和。</li>
           <li><strong>第 p 百分位数</strong>：从小到大排序，算 <code>i = n × p%</code>；i 为整数取第 i 与第 i+1 项平均，非整数向上取整。</li>
         </ul>
+        <details class="derive"><summary>公式推导</summary>
+          <div class="derive-body">
+            <p><strong>平均数 ≈ Σ(组中值 × 频率)</strong>：把每组数据都用组中值 <code>xᵢ</code> 代替，设每组频数 <code>nᵢ</code>、总频数 n，则 <code><span class="bar">x</span> = Σ(xᵢ·nᵢ)/n = Σ(xᵢ·nᵢ/n) = Σ(xᵢ·fᵢ)</code>，其中频率 <code>fᵢ = nᵢ/n</code>。</p>
+            <p><strong>为什么纵轴是「频率/组距」</strong>：矩形面积 = (频率/组距) × 组距 = 频率，这样所有矩形面积之和恒为 1。</p>
+          </div>
+        </details>
         <div class="guide">
           <p><span class="g-tag u">怎么理解</span>纵轴写成「频率/组距」，是为了让<strong>长方形面积 = 频率</strong>，总面积恒为 1。第 p 百分位数就是「至少 p% 的数据不超过它」的分界线。</p>
           <p><span class="g-tag a">怎么用</span>① 先给每个柱子写「高 × 组距 = 频率」，检查总和 = 1；② 估平均数：<code>∑(组中值 × 频率)</code>；③ 估百分位数：从左往右累加频率，找到刚超过 p% 的那格，用比例插值。</p>
@@ -787,6 +854,12 @@
         <div class="formula">古典概型：P(A) = n(A) / n(Ω)（必须有限且等可能！）
 并事件：P(A∪B) = P(A) + P(B) − P(A∩B)
 互斥事件：P(A∪B) = P(A) + P(B) ｜ 对立事件：P(<span class="bar">A</span>) = 1 − P(A)</div>
+        <details class="derive"><summary>公式推导</summary>
+          <div class="derive-body">
+            <p><strong>并事件公式</strong>：A∪B 中的结果数 = A 的结果数 + B 的结果数 − 重复的 A∩B 结果数，即 <code>n(A∪B) = n(A) + n(B) − n(A∩B)</code>，两边同除以 n(Ω)：<code>P(A∪B) = P(A) + P(B) − P(A∩B)</code>。</p>
+            <p><strong>对立事件</strong>：A 与 <span class="bar">A</span> 互斥且合起来是全集，所以 <code>P(A) + P(<span class="bar">A</span>) = 1</code>，即 <code>P(<span class="bar">A</span>) = 1 − P(A)</code>。</p>
+          </div>
+        </details>
         <p class="muted"><strong>做题铁律</strong>：看到「至少有一个」「至多一个」优先求<strong>对立事件</strong>，再用 1 减。</p>
         <div class="guide">
           <p><span class="g-tag u">怎么理解</span>古典概型就是「公平抽奖」——每个结果机会一样，概率 = 满足条件的个数 ÷ 总个数。<strong>互斥</strong>是 A、B 不能同时发生；<strong>对立</strong>是更严格的互斥（非 A 即 B，概率相加 = 1）。</p>
@@ -797,6 +870,12 @@
       <div class="kp">
         <div class="kp-title"><span class="kp-num">10.2–10.3</span>相互独立事件</div>
         <div class="formula">独立充要条件：P(AB) = P(A)·P(B)</div>
+        <details class="derive"><summary>公式推导</summary>
+          <div class="derive-body">
+            <p><strong>为什么「互斥」一定「不独立」</strong>：若 P(A)&gt;0、P(B)&gt;0 且 A、B 互斥，则 <code>P(AB) = 0</code>，但 <code>P(A)·P(B) &gt; 0</code>，两者不相等，不满足 <code>P(AB) = P(A)P(B)</code>。</p>
+            <p><strong>直观</strong>：互斥是「你发生我就不发生」（会互相影响），独立是「你发不发生都不影响我」，二者不能同时成立。</p>
+          </div>
+        </details>
         <ul>
           <li><strong>互斥 vs 独立</strong>：互斥是「不可能同时发生」，独立是「互不影响」。若 <code>P(A)&gt;0, P(B)&gt;0</code>，互斥一定不独立。</li>
           <li>独立事件常用于「甲乙各自闯关/射击/答题」：先列清每一步互不影响，再相乘。</li>
