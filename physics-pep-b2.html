@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script>try{var q=new URLSearchParams(location.search).get("view");var m=q||localStorage.getItem("hs-view");if(m==="a4")document.documentElement.classList.add("a4")}catch(e){}</script>
+<title>菏泽一中 · 高一下学期物理自学与加强课件 | 人教版必修第二册</title>
+<style>
+  :root {
+    --ink: #1c2430;
+    --muted: #5c6b7a;
+    --line: #d7dce6;
+    --bg: #eef1f6;
+    --card: #fff;
+    --accent: #15468a;
+    --accent-soft: #e6edf7;
+    --blue: #0b7a66;
+    --blue-soft: #e4f3ee;
+    --amber: #9a5b00;
+    --amber-soft: #fff4e5;
+    --rose: #8f1d3a;
+    --rose-soft: #fce8ee;
+    --font: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    --serif: "Source Han Serif SC", "Noto Serif SC", "Songti SC", SimSun, serif;
+    --mono: "JetBrains Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font); color: var(--ink); background: var(--bg); line-height: 1.72; font-size: 15.5px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(12, 28, 48, 0.96); color: #e7eef7;
+    border-bottom: 1px solid #1c3a60;
+  }
+  .topbar-inner {
+    max-width: 1440px; margin: 0 auto; padding: .65rem 1.1rem;
+    display: flex; flex-wrap: wrap; gap: .6rem; align-items: center;
+  }
+  .brand { font-weight: 700; white-space: nowrap; }
+  .brand small { color: #7fb0e6; font-weight: 500; margin-left: .4rem; font-size: .82em; }
+  .nav { display: flex; flex-wrap: wrap; gap: .25rem; flex: 1; }
+  .nav a { color: #c3d4ea; font-size: .8rem; padding: .2rem .5rem; border-radius: 4px; }
+  .nav a:hover { background: #1c3a60; color: #fff; text-decoration: none; }
+  .badge { background: #15468a; font-size: .75rem; font-weight: 700; padding: .26rem .65rem; border-radius: 999px; white-space: nowrap; }
+  .view-switch {
+    display: inline-flex; border: 1px solid rgba(255,255,255,.28);
+    border-radius: 999px; overflow: hidden; flex: none;
+  }
+  .view-switch button {
+    appearance: none; background: transparent; color: #e7eef7;
+    border: 0; cursor: pointer; font-family: inherit;
+    font-size: .74rem; font-weight: 700; padding: .26rem .65rem; white-space: nowrap;
+  }
+  html:not(.a4) .view-switch [data-view="wide"],
+  html.a4 .view-switch [data-view="a4"] { background: #c9a227; color: #1c2430; }
+  .print-btn {
+    background: transparent; color: #e7eef7; border: 1px solid rgba(255,255,255,.28);
+    cursor: pointer; font-size: .74rem; font-weight: 700; padding: .26rem .65rem;
+    border-radius: 999px; font-family: inherit; white-space: nowrap;
+  }
+  .print-btn:hover { background: rgba(255,255,255,.08); }
+
+  .wrap { max-width: 1440px; margin: 0 auto; padding: 1.4rem 1.1rem 3.5rem; }
+  section[id] { scroll-margin-top: 72px; }
+
+  .hero {
+    background: linear-gradient(140deg, #0c2142 0%, #15356b 50%, #0b7a66 100%);
+    color: #eef3f8; border-radius: 12px; padding: 1.9rem 1.65rem; margin-bottom: 1.5rem;
+  }
+  .hero .k { color: #8fc6b7; font-size: .84rem; letter-spacing: .07em; margin-bottom: .45rem; font-family: var(--mono); }
+  .hero h1 { font-family: var(--serif); font-size: clamp(1.45rem, 3vw, 1.98rem); line-height: 1.32; margin-bottom: .6rem; }
+  .hero p { color: #c3d3e6; max-width: 52rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.05rem; }
+  .chip { background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.16); padding: .28rem .65rem; border-radius: 5px; font-size: .8rem; color: #dbe7f3; }
+
+  h2 {
+    font-family: var(--serif); font-size: 1.35rem;
+    border-bottom: 2px solid var(--accent); display: inline-block;
+    padding-bottom: .32rem; margin: .2rem 0 .85rem;
+  }
+  .lead { color: var(--muted); margin-bottom: .9rem; font-size: .94rem; }
+  .muted { color: var(--muted); font-size: .9rem; }
+  ul, ol { padding-left: 1.25rem; margin: .35rem 0 .65rem; }
+  li { margin: .22rem 0; }
+
+  .toc {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: .75rem; margin-bottom: 1.3rem;
+  }
+  .toc a {
+    display: block; background: var(--card); border: 1px solid var(--line);
+    border-radius: 9px; padding: .85rem .95rem; color: inherit; text-decoration: none;
+  }
+  .toc a:hover { border-color: var(--accent); box-shadow: 0 3px 12px rgba(21,70,138,.1); text-decoration: none; }
+  .toc .n { font-family: var(--mono); font-size: .72rem; color: var(--accent); font-weight: 700; }
+  .toc .t { font-weight: 700; margin: .15rem 0; }
+  .toc .s { font-size: .8rem; color: var(--muted); }
+
+  .chapter {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 10px; padding: 1.25rem 1.3rem; margin-bottom: 1.25rem;
+  }
+  .ch-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem;
+    align-items: flex-start; margin-bottom: .85rem; padding-bottom: .65rem; border-bottom: 1px solid var(--line);
+  }
+  .ch-head h2 { margin: 0; border: 0; padding: 0; }
+  .ch-tag { background: var(--accent-soft); color: var(--accent); font-size: .75rem; font-weight: 700; padding: .26rem .65rem; border-radius: 999px; white-space: nowrap; }
+  .ch-tag.green { background: var(--blue-soft); color: var(--blue); }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: .85rem; margin: .6rem 0; }
+  .kp { background: #f8fafd; border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1rem; }
+  .kp-title { font-weight: 700; color: var(--accent); margin-bottom: .4rem; display: flex; align-items: center; gap: .45rem; }
+  .kp-num { font-family: var(--mono); font-size: .72rem; background: var(--accent); color: #fff; padding: .1rem .4rem; border-radius: 4px; }
+  .formula {
+    font-family: var(--mono); background: var(--accent-soft); color: #0f3264;
+    border-left: 3px solid var(--accent); padding: .5rem .78rem; border-radius: 0 6px 6px 0;
+    margin: .45rem 0; font-size: .9rem; overflow-x: auto; white-space: pre-wrap; line-height: 1.8;
+  }
+  .formula.g { background: var(--blue-soft); color: #075345; border-left-color: var(--blue); }
+
+  .callout { border-radius: 8px; padding: .72rem .95rem; margin: .65rem 0; font-size: .92rem; border: 1px solid transparent; }
+  .callout strong { display: block; margin-bottom: .18rem; }
+  .callout.warn { background: var(--amber-soft); border-color: #f0d0a0; color: #6e4100; }
+  .callout.good { background: var(--blue-soft); border-color: #b4ddd1; color: #084f42; }
+
+  .svg-box {
+    background: #fff; border: 1px solid var(--line); border-radius: 8px;
+    padding: .75rem; margin: .7rem 0; text-align: center;
+  }
+  .svg-box svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+  .svg-cap { font-size: .8rem; color: var(--muted); margin-top: .35rem; }
+
+  .ex { border: 1px solid var(--line); border-radius: 8px; padding: .85rem 1rem; margin: .7rem 0; background: #fff; }
+  .ex-head { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-bottom: .35rem; }
+  .lvl { font-size: .72rem; font-weight: 700; padding: .12rem .45rem; border-radius: 4px; }
+  .lvl.base { background: var(--blue-soft); color: var(--blue); }
+  .lvl.up { background: var(--accent-soft); color: var(--accent); }
+  .lvl.hard { background: var(--rose-soft); color: var(--rose); }
+  details { margin-top: .5rem; border-top: 1px dashed var(--line); padding-top: .45rem; }
+  summary { cursor: pointer; font-weight: 700; font-size: .88rem; color: var(--accent); user-select: none; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "▸ 查看答案与解析："; }
+  details[open] summary::before { content: "▾ 收起答案与解析："; }
+  .sol { margin-top: .45rem; padding: .62rem .85rem; background: #f4f7fb; border-radius: 6px; font-size: .91rem; border-left: 3px solid var(--accent); }
+
+  .table-wrap { overflow-x: auto; margin: .6rem 0; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th, td { border: 1px solid var(--line); padding: .5rem .65rem; text-align: left; vertical-align: top; }
+  th { background: #edf1f7; font-weight: 700; }
+
+  footer { text-align: center; color: var(--muted); font-size: .82rem; margin-top: 2rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
+
+  @media screen { html.a4 .wrap, html.a4 .topbar-inner { max-width: 210mm; } }
+  @page { size: A4 portrait; margin: 14mm 12mm 16mm 12mm; }
+  @media print {
+    html, body { background: #fff !important; color: #000 !important; font-size: 10.5pt; line-height: 1.45; }
+    .topbar, .view-switch, .print-btn, .badge { display: none !important; }
+    .wrap { max-width: none; padding: 0; margin: 0; }
+    .hero { background: #fff !important; color: #000 !important; border: 1.5pt solid #222; border-radius: 0; padding: 10pt; margin-bottom: 10pt; }
+    .hero p, .hero .k, .chip { color: #222 !important; background: transparent !important; border-color: #666 !important; }
+    .chapter, .kp, .ex, .svg-box { break-inside: avoid; page-break-inside: avoid; box-shadow: none !important; border-color: #555 !important; }
+    summary::before { content: "答案与解析："; }
+    .sol { background: #f8f8f8 !important; border-left-color: #333 !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">菏泽一中 · 物理必修二<small>高一下自学与加强</small></div>
+    <nav class="nav" aria-label="章节导航">
+      <a href="index.html">← 首页</a>
+      <a href="#ch5">第5章 抛体</a>
+      <a href="#ch6">第6章 圆周</a>
+      <a href="#ch7">第7章 万有引力</a>
+      <a href="#ch8">第8章 机械能</a>
+      <a href="#plan">提分规划</a>
+    </nav>
+    <div class="view-switch" role="group" aria-label="版式">
+      <button type="button" data-view="wide">宽屏</button>
+      <button type="button" data-view="a4">A4 打印版</button>
+    </div>
+    <button type="button" class="print-btn" onclick="window.print()" title="按 A4 纵向打印">打印</button>
+    <div class="badge">目标 80–85 / 100</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="k">HEZE NO.1 HIGH SCHOOL · GRADE 10 · SEMESTER 2 · PHYSICS</div>
+    <h1>高一下学期物理<br />自学与加强课件（人教版 2019 必修第二册）</h1>
+    <p>必修二的核心逻辑就两句话：<strong>曲线运动靠分解，能量问题抓守恒。</strong>本页涵盖抛体运动、圆周运动、万有引力与宇宙航行、机械能守恒定律四大板块，配有受力/轨迹示意图、解题模板与基础+拔高分层习题。</p>
+    <div class="chips">
+      <span class="chip">教材：人教版 2019 必修第二册</span>
+      <span class="chip">4 大核心章节 · 2 幅物理图示</span>
+      <span class="chip">9 道分层典型题 + 详细步骤</span>
+      <span class="chip">目标 80–85 / 100</span>
+    </div>
+  </div>
+
+  <section id="toc">
+    <h2>章节导航</h2>
+    <p class="lead">必修二和必修一的最大衔接点在于“正交分解”与“牛顿第二定律”。先打通平抛和圆周的动力学列式，再学万有引力（本质还是向心力），最后用动能定理和机械能守恒降维打击多过程综合题。</p>
+    <div class="toc">
+      <a href="#ch5"><div class="n">CHAPTER 05 · 曲线入门</div><div class="t">抛体运动</div><div class="s">曲线条件 · 小船渡河 · 平抛两大推论</div></a>
+      <a href="#ch6"><div class="n">CHAPTER 06 · 受力模型</div><div class="t">圆周运动</div><div class="s">v/ω/T 关系 · 向心力 · 火车转弯 · 竖直圆周</div></a>
+      <a href="#ch7"><div class="n">CHAPTER 07 · 宇宙天体</div><div class="t">万有引力与宇宙航行</div><div class="s">开普勒定律 · 高轨低速大周期 · 变轨与双星</div></a>
+      <a href="#ch8"><div class="n">CHAPTER 08 · 压轴核心</div><div class="t">机械能守恒定律</div><div class="s">功与功率 · 动能定理 · 守恒条件 · 实验</div></a>
+      <a href="#plan"><div class="n">STRATEGY · 加强路线</div><div class="t">高频模型权重与复习法</div><div class="s">期中/期末考点 · 解题规范 · 错题避坑</div></a>
+    </div>
+  </section>
+
+  <!-- 第5章 -->
+  <section id="ch5" class="chapter">
+    <div class="ch-head">
+      <h2>第五章 · 抛体运动</h2>
+      <span class="ch-tag">计算基础 · 约 20 分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">5.1–5.2</span>曲线运动与合成/分解</div>
+        <ul>
+          <li><strong>物体做曲线运动的条件</strong>：合外力 <code>F</code> 与速度 <code>v</code> 不在同一条直线上；轨迹总夹在 <code>v</code> 与 <code>F</code> 之间，且向 <code>F</code> 的方向弯曲。</li>
+          <li><strong>小船渡河两模型</strong>：最短时间 <code>t = d / v<sub>船</sub></code>（船头垂直河岸）；最短位移（当 <code>v<sub>船</sub> &gt; v<sub>水</sub></code> 时垂直渡河，<code>cosθ = v<sub>水</sub> / v<sub>船</sub></code>）。</li>
+          <li><strong>绳/杆关联速度</strong>：把物体的<strong>实际速度</strong>分解为“沿绳方向”和“垂直绳方向”，沿绳分速度大小相等！</li>
+        </ul>
+      </div>
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">5.3–5.4</span>平抛运动公式与两大推论</div>
+        <div class="formula">水平匀速：x = v₀t　　竖直自由落体：y = ½gt²，v<sub>y</sub> = gt
+飞行时间：t = √(2h / g)（只由高度 h 决定！）</div>
+        <ul>
+          <li><strong>推论 ①（角度关系）</strong>：任意时刻速度偏转角 θ 与位移偏转角 α 满足 <code>tanθ = 2tanα</code>。</li>
+          <li><strong>推论 ②（中点结论）</strong>：任意时刻速度的反向延长线必交于水平位移的<strong>中点</strong> <code>(x/2, 0)</code>。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="svg-box">
+      <svg viewBox="0 0 600 185" width="560" height="172" role="img" aria-label="平抛运动速度与位移偏转角示意图">
+        <rect x="0" y="0" width="600" height="185" fill="#fff"/>
+        <defs>
+          <marker id="pArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,1 L9,5 L0,9 z" fill="#15468a"/>
+          </marker>
+          <marker id="gArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,1 L9,5 L0,9 z" fill="#0b7a66"/>
+          </marker>
+        </defs>
+        <line x1="70" y1="36" x2="500" y2="36" stroke="#1c2430" stroke-width="1.6"/>
+        <line x1="70" y1="36" x2="70" y2="165" stroke="#1c2430" stroke-width="1.6"/>
+        <text x="506" y="40" font-size="11.5" fill="#1c2430">x</text>
+        <text x="62" y="170" font-size="11.5" fill="#1c2430">y</text>
+        <text x="58" y="34" font-size="11.5" fill="#1c2430">O</text>
+        <!-- parabola -->
+        <path d="M70,36 Q230,36 370,136" fill="none" stroke="#15468a" stroke-width="2.5"/>
+        <line x1="70" y1="36" x2="145" y2="36" stroke="#0b7a66" stroke-width="2.2" marker-end="url(#gArr)"/>
+        <text x="110" y="27" font-size="11.5" fill="#0b7a66" font-weight="700">v₀</text>
+        <!-- point P(370,136) -->
+        <circle cx="370" cy="136" r="4" fill="#15468a"/>
+        <text x="378" y="131" font-size="11.5" fill="#15468a">P(x, y)</text>
+        <!-- displacement OP -->
+        <line x1="70" y1="36" x2="370" y2="136" stroke="#9a5b00" stroke-width="1.8" stroke-dasharray="5,3"/>
+        <text x="200" y="96" font-size="11.5" fill="#9a5b00">α</text>
+        <!-- midpoint M(220,36) & velocity tangent -->
+        <circle cx="220" cy="36" r="3.5" fill="#8f1d3a"/>
+        <text x="220" y="25" font-size="11" fill="#8f1d3a" text-anchor="middle">中点 x/2</text>
+        <line x1="220" y1="36" x2="455" y2="192" stroke="#8f1d3a" stroke-width="1.6" stroke-dasharray="4,3"/>
+        <line x1="370" y1="136" x2="432" y2="177" stroke="#8f1d3a" stroke-width="2.2"/>
+        <line x1="370" y1="136" x2="440" y2="136" stroke="#5c6b7a" stroke-width="1.2" stroke-dasharray="3,2"/>
+        <text x="415" y="149" font-size="11" fill="#8f1d3a">θ</text>
+        <text x="330" y="170" font-size="12" font-weight="700" fill="#15468a" text-anchor="middle">tanθ = 2 tanα</text>
+      </svg>
+      <div class="svg-cap">图 5-1　平抛运动两大高频结论：tanθ = 2tanα 与速度反向延长线过水平位移中点</div>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 5-1</strong></div>
+      从距地面高 <code>h = 20 m</code> 处以 <code>v₀ = 15 m/s</code> 水平抛出一小球（<code>g = 10 m/s²</code>）。求：(1) 落地时间；(2) 水平射程；(3) 落地瞬间的速度大小。
+      <details><summary>展开</summary>
+        <div class="sol">
+          (1) <code>t = √(2h/g) = √(40/10) = 2 s</code>。<br />
+          (2) <code>x = v₀t = 15 × 2 = 30 m</code>。<br />
+          (3) <code>v<sub>y</sub> = gt = 20 m/s</code>，合速度 <code>v = √(v₀² + v<sub>y</sub>²) = √(15² + 20²) = 25 m/s</code>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl up">加强拔高</span><strong>例 5-2</strong></div>
+      小球从倾角 <code>θ = 37°</code>（<code>tan37° = 3/4</code>）的斜坡顶端以 <code>v₀ = 20 m/s</code> 水平抛出，最终落回斜坡上。求小球在空中飞行的时间及落点到抛出点的距离。
+      <details><summary>展开</summary>
+        <div class="sol">
+          落回斜坡上 ⇒ <strong>位移偏转角 = 斜坡倾角</strong>：<br />
+          <code>tan37° = y / x = (½gt²) / (v₀t) = gt / (2v₀)</code> ⇒ <code>3/4 = 10t / 40</code> ⇒ <strong>t = 3 s</strong>。<br />
+          水平位移 <code>x = 20 × 3 = 60 m</code>，斜坡距离 <code>L = x / cos37° = 60 / 0.8 = 75 m</code>。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 第6章 -->
+  <section id="ch6" class="chapter">
+    <div class="ch-head">
+      <h2>第六章 · 圆周运动</h2>
+      <span class="ch-tag">动力学核心 · 约 25 分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">6.1–6.2</span>基本量与传动模型</div>
+        <div class="formula">v = ωr = 2πr / T = 2πfr
+a<sub>n</sub> = v² / r = ω²r = 4π²r / T²　　F<sub>n</sub> = ma<sub>n</sub></div>
+        <ul>
+          <li><strong>同轴转动</strong>（同一圆盘/齿轮轴）：各点 <strong>ω 相等</strong>。</li>
+          <li><strong>皮带/齿轮传动</strong>（不打滑）：边缘各点线速度 <strong>v 相等</strong>。</li>
+          <li><strong>记住本质</strong>：向心力是按<strong>效果</strong>命名的力，受力分析图上<strong>绝对不要</strong>额外画出一个“向心力”！</li>
+        </ul>
+      </div>
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">6.3–6.4</span>竖直面圆周最高点临界条件</div>
+        <ul>
+          <li><strong>绳/外轨内侧模型</strong>（无支撑）：最高点临界 <code>mg = mv²/R</code> ⇒ <strong>v<sub>min</sub> = √(gR)</strong>。</li>
+          <li><strong>轻杆/管道模型</strong>（可支撑）：最高点临界 <strong>v<sub>min</sub> = 0</strong>（当 <code>v &lt; √(gR)</code> 时杆提供向上支持力；<code>v &gt; √(gR)</code> 时提供向下拉力）。</li>
+          <li><strong>汽车过拱桥</strong>：最高点 <code>mg − N = mv²/R</code>（失重）；当 <code>v = √(gR)</code> 时恰好飞离桥面。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 6-1</strong></div>
+      质量 <code>m = 1 kg</code> 的小球用长 <code>L = 0.9 m</code> 的轻绳系住，在竖直面内做圆周运动（<code>g = 10 m/s²</code>）。求：(1) 恰好通过最高点的速度；(2) 若通过最高点速度为 6 m/s，绳的拉力大小。
+      <details><summary>展开</summary>
+        <div class="sol">
+          (1) 轻绳模型最高点临界：<code>v<sub>min</sub> = √(gL) = √(10×0.9) = 3 m/s</code>。<br />
+          (2) <code>T + mg = mv²/L ⇒ T = 1×36/0.9 − 10 = 40 − 10 = 30 N</code>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl up">加强拔高</span><strong>例 6-2</strong></div>
+      圆锥摆中摆线长 L，与竖直方向夹角 θ。求摆球做匀速圆周运动的周期 T，并分析 θ 增大时周期如何变化。
+      <details><summary>展开</summary>
+        <div class="sol">
+          合外力提供向心力：<code>mg·tanθ = m·(4π²/T²)·(L·sinθ)</code>。<br />
+          两边消去 <code>m·sinθ</code>：<code>g / cosθ = 4π²L / T²</code> ⇒ <strong>T = 2π√(L·cosθ / g)</strong>。<br />
+          因为竖直高度 <code>h = L·cosθ</code>，θ 增大时 h 减小，故周期 <strong>T 变小</strong>（角速度 ω 变大）。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 第7章 -->
+  <section id="ch7" class="chapter">
+    <div class="ch-head">
+      <h2>第七章 · 万有引力与宇宙航行</h2>
+      <span class="ch-tag green">规律最强 · 约 20–25 分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">7.1–7.3</span>黄金代换与卫星四大参数</div>
+        <div class="formula g">黄金代换：GM = gR²　（地表忽略自转：GMm/R² = mg）
+高轨低速大周期：v=√(GM/r)　ω=√(GM/r³)　a=GM/r²　T=2π√(r³/GM)</div>
+        <ul>
+          <li><strong>开普勒第三定律</strong>：<code>a³ / T² = k</code>（k 只与中心天体质量 M 有关）。</li>
+          <li><strong>测中心天体密度</strong>：<code>M = 4π²r³ / (GT²)</code>，近地卫星 <code>r ≈ R</code> 时 <code>ρ = 3π / (GT²)</code>。</li>
+        </ul>
+      </div>
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">7.4</span>宇宙速度与卫星变轨（高频易错）</div>
+        <ul>
+          <li><strong>第一宇宙速度</strong>：<code>v₁ = 7.9 km/s</code>（最小发射速度，<strong>最大环绕速度</strong>）。</li>
+          <li><strong>第二宇宙速度</strong>：<code>11.2 km/s</code>（脱离地球引力）；<strong>第三宇宙速度</strong>：<code>16.7 km/s</code>（飞出太阳系）。</li>
+          <li><strong>变轨口诀</strong>：低轨升到高轨，在切点<strong>点火加速</strong>做离心运动；进入高轨后稳定速度反而<strong>变小</strong>！切点处加速度 <code>a = GM/r²</code> 大小相等。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="svg-box">
+      <svg viewBox="0 0 600 175" width="560" height="163" role="img" aria-label="卫星变轨示意图">
+        <rect x="0" y="0" width="600" height="175" fill="#fff"/>
+        <!-- outer orbit -->
+        <circle cx="240" cy="88" r="76" fill="none" stroke="#15468a" stroke-width="1.6" stroke-dasharray="5,4"/>
+        <!-- transfer ellipse -->
+        <ellipse cx="215" cy="88" rx="101" ry="60" fill="none" stroke="#9a5b00" stroke-width="2"/>
+        <!-- inner orbit -->
+        <circle cx="164" cy="88" r="50" fill="none" stroke="#0b7a66" stroke-width="2"/>
+        <!-- earth -->
+        <circle cx="164" cy="88" r="18" fill="#15468a"/>
+        <text x="164" y="92" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="700">地球</text>
+        <!-- points P and Q -->
+        <circle cx="114" cy="88" r="4" fill="#8f1d3a"/>
+        <text x="103" y="84" font-size="11.5" font-weight="700" fill="#8f1d3a" text-anchor="end">P(加速1)</text>
+        <circle cx="316" cy="88" r="4" fill="#8f1d3a"/>
+        <text x="326" y="84" font-size="11.5" font-weight="700" fill="#8f1d3a">Q(加速2)</text>
+        <!-- right notes -->
+        <text x="415" y="48" font-size="12" font-weight="700" fill="#1c2430">变轨核心结论：</text>
+        <text x="415" y="72" font-size="11.5" fill="#0b7a66">• P点：v椭圆 &gt; v圆1，a相等</text>
+        <text x="415" y="96" font-size="11.5" fill="#15468a">• Q点：v圆2 &gt; v椭圆，a相等</text>
+        <text x="415" y="120" font-size="11.5" fill="#9a5b00">• 周期：T圆2 &gt; T椭圆 &gt; T圆1</text>
+        <text x="415" y="144" font-size="11.5" fill="#8f1d3a">• 稳定速度：v圆1 &gt; v圆2</text>
+      </svg>
+      <div class="svg-cap">图 7-1　卫星霍曼变轨示意：切点速度比“高出低入”，同一点加速度只看到地心距离 r</div>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 7-1</strong></div>
+      地球同步卫星轨道半径约是近地卫星轨道半径的 6.6 倍，若不计地球自转影响，同步卫星与近地卫星的角速度、线速度、加速度哪个更大？
+      <details><summary>展开</summary>
+        <div class="sol">
+          记住口诀“高轨低速大周期”：同步卫星轨道半径 r 更大，所以<strong>近地卫星的 v、ω、a 全都更大</strong>，只有<strong>同步卫星的周期 T 更大</strong>（24 h &gt; 85 min）。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl up">中档提分</span><strong>例 7-2</strong></div>
+      宇宙中某双星系统由质量为 m₁、m₂ 的两颗星组成，间距为 L，绕连线上一点做匀速圆周运动。求两星的轨道半径 r₁、r₂ 之比及共同周期 T。
+      <details><summary>展开</summary>
+        <div class="sol">
+          双星模型三特征：<strong>周期/角速度相等、万有引力相等、r₁ + r₂ = L</strong>。<br />
+          由 <code>m₁ω²r₁ = m₂ω²r₂</code> ⇒ <strong>r₁ / r₂ = m₂ / m₁</strong>（质量大的半径小）。<br />
+          又 <code>G m₁m₂ / L² = m₁(4π²/T²)r₁</code>，将 <code>r₁ = m₂L / (m₁+m₂)</code> 代入得：<strong>T = 2π√[L³ / (G(m₁+m₂))]</strong>。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 第8章 -->
+  <section id="ch8" class="chapter">
+    <div class="ch-head">
+      <h2>第八章 · 机械能守恒定律</h2>
+      <span class="ch-tag">压轴核心 · 约 30 分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">8.1–8.2</span>功、功率与机车启动</div>
+        <div class="formula">W = Fl·cosα　　P<sub>平均</sub> = W/t　　P<sub>瞬时</sub> = Fv·cosα</div>
+        <ul>
+          <li><strong>恒定功率启动</strong>：<code>P = Fv</code>，v 增大 ⇒ F 减小 ⇒ a 减小，当 <code>F = f</code> 时达最大速度 <code>v<sub>m</sub> = P / f</code>。</li>
+          <li><strong>恒定加速度启动</strong>：先匀加速至 <code>P = P<sub>额</sub></code>，再做加速度减小的加速运动，最终同样达 <code>v<sub>m</sub> = P<sub>额</sub> / f</code>。</li>
+        </ul>
+      </div>
+      <div class="kp">
+        <div class="kp-title"><span class="kp-num">8.3–8.4</span>动能定理 vs 机械能守恒</div>
+        <div class="formula g">动能定理：W<sub>合</sub> = ΔE<sub>k</sub> = ½mv₂² − ½mv₁²（一切过程万能！）
+机械能守恒：E<sub>k1</sub> + E<sub>p1</sub> = E<sub>k2</sub> + E<sub>p2</sub>（只有重力或弹力做功）</div>
+        <ul>
+          <li><strong>功能关系口诀</strong>：重力做功改变重力势能；除重力/弹力外其他力做功等于<strong>机械能的变化量</strong>（<code>W<sub>其他</sub> = ΔE</code>）。</li>
+          <li><strong>实验（验证机械能守恒）</strong>：优先选重锤，不用测质量 m（等式两边消去）；计算瞬时速度用中间时刻平均速度，<strong>禁止</strong>直接套 <code>v = gt</code> 验证！</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout warn">
+      <strong>⚠ 多过程综合题“保命”选择法</strong>
+      只要题目出现摩擦力、变力、多段曲线，<strong>优先列动能定理</strong>（只盯初末状态，不用管中间时间！）；只有明确“光滑、不计阻力”时再用机械能守恒。
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl base">基础保分</span><strong>例 8-1</strong></div>
+      质量为 m = 2 kg 的物体以初速度 v₀ = 6 m/s 沿粗糙水平面滑行，动摩擦因数 μ = 0.2（g = 10 m/s²）。用动能定理求物体停下前滑行的距离。
+      <details><summary>展开</summary>
+        <div class="sol">
+          只有摩擦力做负功：<code>−μmgx = 0 − ½mv₀²</code>。<br />
+          代入数据：<code>−0.2×2×10×x = −½×2×36</code> ⇒ <code>−4x = −36</code> ⇒ <strong>x = 9 m</strong>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl up">中档提分</span><strong>例 8-2</strong></div>
+      质量 m = 1 kg 的小球从光滑四分之一圆弧轨道（半径 R = 0.8 m）顶端静止滑下，进入粗糙水平面滑行 2 m 后停下（g = 10 m/s²）。求：(1) 滑到圆弧底端时对轨道的压力；(2) 水平面的动摩擦因数 μ。
+      <details><summary>展开</summary>
+        <div class="sol">
+          (1) 下滑过程机械能守恒：<code>mgR = ½mv² ⇒ v² = 2gR = 16</code>。<br />
+          底端牛顿第二定律：<code>N − mg = mv²/R ⇒ N = mg + 2mg = 3mg = 30 N</code>，由牛三定律压力为 <strong>30 N</strong>（竖直向下）。<br />
+          (2) 对全程列动能定理：<code>mgR − μmgx = 0 ⇒ μ = R / x = 0.8 / 2 = 0.4</code>。
+        </div>
+      </details>
+    </div>
+
+    <div class="ex">
+      <div class="ex-head"><span class="lvl hard">加强拔高</span><strong>例 8-3</strong></div>
+      一辆质量 <code>m = 2×10³ kg</code> 的汽车在平直公路上以额定功率 <code>P = 60 kW</code> 行驶，所受阻力恒为 <code>f = 3×10³ N</code>。求最大速度 <code>v<sub>m</sub></code> 以及速度为 10 m/s 时的加速度大小。
+      <details><summary>展开</summary>
+        <div class="sol">
+          最大速度：<code>v<sub>m</sub> = P / f = 60000 / 3000 = 20 m/s</code>。<br />
+          当 <code>v = 10 m/s</code> 时，牵引力 <code>F = P / v = 60000 / 10 = 6000 N</code>。<br />
+          加速度 <code>a = (F − f) / m = (6000 − 3000) / 2000 = 1.5 m/s²</code>。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 规划 -->
+  <section id="plan" class="chapter">
+    <div class="ch-head">
+      <h2>高频考点权重与自学加强路线</h2>
+      <span class="ch-tag green">目标 80–85 / 100</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>优先级</th><th>知识点模块</th><th>常考题型</th><th>避坑与加强要点</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>★★★★★</td><td>动能定理与多过程组合</td><td>计算压轴</td><td>选对初末状态，漏重力功/摩擦力功是头号丢分原因</td></tr>
+          <tr><td>★★★★★</td><td>平抛运动与斜面结合</td><td>选择 / 计算</td><td>落斜面→分解位移；垂直撞斜面→分解速度</td></tr>
+          <tr><td>★★★★★</td><td>万有引力与变轨/双星</td><td>选择 / 计算</td><td>记住“高轨低速大周期”，黄金代换 <code>GM = gR²</code> 要反射式调用</td></tr>
+          <tr><td>★★★★☆</td><td>竖直面圆周运动临界</td><td>选择 / 计算</td><td>先看清是绳（√gR）还是杆（0），底部压力必为 3mg 经典结论</td></tr>
+          <tr><td>★★★★☆</td><td>验证机械能守恒实验</td><td>实验填空</td><td>不用测 m，不用 v=gt；重锤动能增量一般略小于重力势能减少量</td></tr>
+          <tr><td>★★★☆☆</td><td>机车两种启动方式</td><td>选择 / 图像</td><td>画 v-t 图辅助理解，明确“功率刚到额定时速度不是最大”</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout good">
+      <strong>✓ 菏泽一中高一物理提分心法</strong>
+      物理必修二的计算题<strong>步骤分占比极高</strong>。即使最后算错了数字，只要你把“原始物理公式（如 <code>mgR = ½mv²</code>、<code>N − mg = mv²/R</code>）”分行规范写出来，就能稳拿 70%—80% 的过程分！
+    </div>
+  </section>
+
+  <footer>
+    <p>菏泽一中 · 高一下学期物理自学与加强课件　|　教材：人民教育出版社《普通高中教科书·物理》必修第二册（人教版 2019）</p>
+    <p style="margin-top:.3rem">4 大章节 · 2 幅轨迹与变轨图示 · 9 道分层典型题与解析　·　仅供自学与加强梳理，以教材与教师讲解为准</p>
+  </footer>
+</main>
+
+<script>
+  (function () {
+    function setDetailsOpen(open) {
+      document.querySelectorAll("details").forEach(function (d) {
+        if (open) {
+          if (!("wasOpen" in d.dataset)) d.dataset.wasOpen = d.open ? "1" : "0";
+          d.open = true;
+        } else if ("wasOpen" in d.dataset) {
+          d.open = d.dataset.wasOpen === "1";
+          delete d.dataset.wasOpen;
+        }
+      });
+    }
+    window.addEventListener("beforeprint", function () { setDetailsOpen(true); });
+    window.addEventListener("afterprint", function () { setDetailsOpen(false); });
+  })();
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll(".view-switch [data-view]");
+    function sync() {
+      var a4 = root.classList.contains("a4");
+      buttons.forEach(function (btn) {
+        btn.setAttribute("aria-pressed", String((btn.getAttribute("data-view") === "a4") === a4));
+      });
+    }
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var a4 = btn.getAttribute("data-view") === "a4";
+        root.classList.toggle("a4", a4);
+        try {
+          localStorage.setItem("hs-view", a4 ? "a4" : "wide");
+          var url = new URL(location.href);
+          url.searchParams.set("view", a4 ? "a4" : "wide");
+          history.replaceState(null, "", url);
+        } catch (e) {}
+        sync();
+      });
+    });
+    sync();
+  })();
+</script>
+</body>
+</html>
