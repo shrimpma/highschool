@@ -1,0 +1,1820 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var q=new URLSearchParams(location.search).get("view");var m=q||localStorage.getItem("hs-view");if(m==="a4")document.documentElement.classList.add("a4")}catch(e){}</script>
+<meta name="description" content="菏泽一中高一下学期数学自学课件（图示版）：人教A版必修第二册，25个知识点，每个知识点配图示、公式、例题与易错提醒，目标80/100。">
+<title>菏泽一中 · 高一下学期数学自学课件（图示版）| 人教A版必修第二册 · 目标80/100</title>
+<style>
+:root{
+  --ink:#2a2233; --muted:#6b6478; --line:#e3dcec; --bg:#f5f0e8; --card:#fffdfa;
+  --accent:#6b3f8c; --accent-soft:#f1eaf7;
+  --gold:#a97711; --gold-soft:#fbf2da;
+  --coral:#b04a3a; --coral-soft:#fbeae6;
+  --green:#2f6b4f; --green-soft:#e9f3ec;
+  --blue:#2b5d8c; --blue-soft:#e8f0f8;
+  --font-display:"Source Han Serif SC","Noto Serif SC","Songti SC","SimSun",serif;
+  --font-body:"Source Han Sans SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --font-mono:"JetBrains Mono","Cascadia Code",Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:6.5rem}
+body{
+  font-family:var(--font-body);color:var(--ink);line-height:1.8;font-size:16px;
+  background:
+    radial-gradient(ellipse at 8% 0%,rgba(107,63,140,.08),transparent 45%),
+    radial-gradient(ellipse at 95% 8%,rgba(169,119,17,.09),transparent 42%),
+    var(--bg);
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input{font:inherit}
+button{cursor:pointer}
+.topbar{position:sticky;top:0;z-index:100;background:rgba(36,26,46,.97);color:#efe8f6;border-bottom:1px solid #453555;backdrop-filter:blur(8px)}
+.topbar-inner{max-width:1180px;margin:0 auto;padding:.62rem 1.25rem;display:flex;align-items:center;gap:.85rem;flex-wrap:wrap}
+.brand{font-weight:700;white-space:nowrap;letter-spacing:.02em}
+.brand small{display:block;font-size:.66rem;color:#c3a8d9;font-weight:400;line-height:1.35}
+.nav{display:flex;gap:.1rem;flex-wrap:wrap;flex:1}
+.nav a{color:#d9cbe6;font-size:.79rem;padding:.22rem .48rem;border-radius:4px}
+.nav a:hover{background:#4a3560;color:#fff;text-decoration:none}
+.badge{background:var(--gold);color:#2a2233;font-size:.72rem;font-weight:700;padding:.24rem .65rem;border-radius:999px;white-space:nowrap}
+.view-switch{display:inline-flex;border:1px solid rgba(255,255,255,.28);border-radius:999px;overflow:hidden;flex:none}
+.view-switch button{appearance:none;background:transparent;color:#efe8f6;border:0;font-size:.73rem;font-weight:700;padding:.24rem .62rem;white-space:nowrap}
+html:not(.a4) .view-switch [data-view="wide"],html.a4 .view-switch [data-view="a4"]{background:#c9a227;color:#241a2e}
+.print-btn{background:transparent;color:#efe8f6;border:1px solid rgba(255,255,255,.28);font-size:.73rem;font-weight:700;padding:.24rem .65rem;border-radius:999px;white-space:nowrap}
+.print-btn:hover{background:rgba(255,255,255,.08)}
+.wrap{max-width:1180px;margin:0 auto;padding:1.5rem 1.25rem 3.5rem}
+section{margin-bottom:2rem}
+h2{font-family:var(--font-display);font-size:1.4rem;line-height:1.5;margin:0 0 .55rem;padding-bottom:.35rem;border-bottom:2px solid var(--accent);display:inline-block}
+h3{font-size:1.08rem;margin:0;line-height:1.45}
+h4{font-size:.95rem;margin:.8rem 0 .3rem;color:var(--accent)}
+p{margin:.35rem 0}
+ul,ol{padding-left:1.3rem;margin:.4rem 0 .8rem}
+li{margin:.22rem 0}
+.lead{color:var(--muted);font-size:1rem;margin-bottom:1rem;max-width:54rem}
+.muted{color:var(--muted);font-size:.9rem}
+.small{font-size:.84rem}
+
+.hero{position:relative;overflow:hidden;background:linear-gradient(130deg,#2b1f38 0%,#4a2d5e 55%,#6b3f8c 100%);color:#f4eefb;border-radius:16px;padding:2.4rem 2rem 2.1rem;margin-bottom:1.3rem}
+.hero::after{content:"∑";position:absolute;right:1.4rem;top:-1.8rem;font:12rem/1 var(--font-display);color:rgba(255,255,255,.08);transform:rotate(-10deg);pointer-events:none}
+.hero .kicker{font-family:var(--font-mono);font-size:.77rem;letter-spacing:.12em;color:#d9c2ee;margin-bottom:.5rem;position:relative;z-index:1}
+.hero h1{font-family:var(--font-display);font-size:clamp(1.6rem,3.8vw,2.35rem);line-height:1.38;margin-bottom:.6rem;position:relative;z-index:1}
+.hero p{color:#ddcfe9;max-width:48rem;position:relative;z-index:1}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem;position:relative;z-index:1}
+.chip{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);border-radius:6px;padding:.26rem .7rem;font-size:.8rem;color:#eee4f6}
+.notice{background:var(--gold-soft);border:1px solid #e8d3a2;border-left:4px solid var(--gold);border-radius:8px;padding:.85rem 1.05rem;margin:1rem 0 1.4rem;font-size:.9rem}
+.notice strong{color:#8a5f0c}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.25rem 1.4rem;margin-bottom:1rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
+.grid2>*{min-width:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:.9rem 0}
+.mini{background:#fff;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:9px;padding:.8rem .95rem;font-size:.9rem}
+.mini h4{margin:0 0 .2rem;color:var(--accent);font-size:.92rem}
+.mini.gold{border-top-color:var(--gold)}
+.mini.gold h4{color:var(--gold)}
+.mini.green{border-top-color:var(--green)}
+.mini.green h4{color:var(--green)}
+.chapter-band{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:linear-gradient(120deg,#3a2449,#6b3f8c);color:#fff;border-radius:12px;padding:1.05rem 1.35rem;margin:2.2rem 0 1rem;scroll-margin-top:6.5rem}
+.chapter-band .num{font:700 1.5rem var(--font-display);color:#e7d6f5;white-space:nowrap}
+.chapter-band h2{border:0;margin:0;padding:0;color:#fff;font-size:1.28rem}
+.chapter-band p{margin:0;color:#e2d5ef;font-size:.83rem}
+.topic{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.2rem 1.4rem;margin-bottom:1.1rem;scroll-margin-top:6.5rem}
+.topic-head{display:flex;gap:.9rem;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:.65rem;margin-bottom:.55rem}
+.topic-no{flex:none;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--accent-soft);color:var(--accent);font:700 .95rem var(--font-mono);display:flex;align-items:center;justify-content:center}
+.topic-sub{font-size:.77rem;color:var(--muted);margin:.18rem 0 0}
+.tagrow{margin-left:auto;flex:none;display:flex;gap:.3rem;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;padding:.12rem .45rem;border-radius:4px;white-space:nowrap}
+.tag.must{background:var(--green-soft);color:var(--green)}
+.tag.hot{background:var(--gold-soft);color:var(--gold)}
+.tag.exam{background:var(--coral-soft);color:var(--coral)}
+.plain{background:var(--gold-soft);border-left:4px solid var(--gold);border-radius:0 8px 8px 0;padding:.7rem .95rem;margin:.8rem 0;font-size:.95rem}
+.plain b{color:#8a5f0c}
+.pitfall{background:var(--coral-soft);border-left:4px solid var(--coral);border-radius:0 8px 8px 0;padding:.7rem .95rem;margin:.8rem 0;font-size:.93rem}
+.pitfall strong{color:var(--coral)}
+.formula{font-family:var(--font-mono);background:#f7f4fb;border:1px dashed #c3b2d4;border-radius:6px;padding:.6rem .8rem;margin:.5rem 0 .75rem;font-size:.88rem;overflow-x:auto;line-height:1.95}
+.formula b{color:var(--accent);font-family:var(--font-body)}
+.table-wrap{overflow-x:auto;margin:.5rem 0 .9rem}
+table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:440px;border:1px solid var(--line)}
+th,td{border-bottom:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:#f4eef8;font-weight:700;white-space:nowrap}
+tbody tr:nth-child(even) td{background:#fcfaf7}
+
+.diagram{margin:1rem 0;background:#fbf9f5;border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem .7rem}
+.diagram svg{display:block;width:100%;height:auto;max-width:560px;margin:0 auto}
+.grid2 .diagram svg{max-width:100%}
+.cap{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.45rem;line-height:1.6}
+.ln{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ln.g{stroke:var(--gold)}
+.ln.gr{stroke:var(--green)}
+.ln.c{stroke:var(--coral)}
+.ln.b{stroke:var(--blue)}
+.ln.k{stroke:var(--ink)}
+.ln.d{stroke:#8a8197;stroke-width:1.6;stroke-dasharray:6 5}
+.ln.ax{stroke:#8a8197;stroke-width:1.3}
+.ln.gl{stroke:#ece6f2;stroke-width:1}
+.ln.t{stroke-width:1.5}
+.sf{fill:rgba(107,63,140,.13);stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round}
+.sf.g{fill:rgba(169,119,17,.15);stroke:var(--gold)}
+.sf.gr{fill:rgba(47,107,79,.14);stroke:var(--green)}
+.sf.c{fill:rgba(176,74,58,.12);stroke:var(--coral)}
+.box{fill:#fff;stroke:#8a8197;stroke-width:1.5}
+.dot{fill:#fff;stroke:var(--ink);stroke-width:1.8}
+.dot.fill{fill:var(--accent);stroke:none}
+.dot.g{fill:var(--gold);stroke:none}
+.dot.gr{fill:var(--green);stroke:none}
+.lb{font-size:13px;fill:#4a4357;font-family:var(--font-body)}
+.lb.s{font-size:11px}
+.lb.b{font-weight:700;fill:var(--ink)}
+.lb.a{fill:var(--accent);font-weight:700}
+.lb.g{fill:var(--gold);font-weight:700}
+.lb.gr{fill:var(--green);font-weight:700}
+.lb.c{fill:var(--coral);font-weight:700}
+.cell{fill:#fff;stroke:#e3dcec;stroke-width:1}
+.cell.hit{fill:var(--gold-soft);stroke:var(--gold);stroke-width:1.6}
+.steps{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.8rem 0}
+.steps span{background:var(--accent-soft);border:1px solid #d9c8e8;border-radius:999px;padding:.28rem .78rem;font-size:.81rem;font-weight:700;color:var(--accent)}
+.steps i{color:var(--muted);font-style:normal}
+.example{background:#fbf9fd;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:.7rem .95rem;margin:.8rem 0}
+.example .q{margin:0}
+.example .q b{color:var(--accent)}
+details.qa{background:#fff;border:1px solid var(--line);border-radius:6px;padding:.5rem .75rem;margin-top:.5rem}
+details.qa summary{color:#8a5f0c}
+summary{cursor:pointer;font-weight:700;color:var(--accent);font-size:.9rem}
+summary:hover{text-decoration:underline}
+.ans{border-top:1px dashed var(--line);margin-top:.55rem;padding-top:.55rem;font-size:.93rem}
+.ans .step{display:block;margin:.15rem 0}
+.widget{display:flex;align-items:center;justify-content:center;gap:.7rem 1.2rem;flex-wrap:wrap;margin:.5rem 0 .2rem;font-size:.92rem}
+.widget input[type=range]{width:min(300px,70%)}
+.widget output{font-family:var(--font-mono);font-weight:700;color:var(--accent)}
+.widget-note{text-align:center;font-size:.9rem;color:var(--ink);font-weight:700;margin:.2rem 0}
+.quiz{background:#f7f4fb;border:1px solid #e0d3ee;border-radius:8px;padding:.7rem .95rem;margin:.8rem 0}
+.quiz ol{margin:.3rem 0 .4rem}
+.checks{list-style:none;padding-left:0}
+.checks li{padding-left:1.6rem;position:relative}
+.checks li::before{content:"□";position:absolute;left:0;color:var(--accent);font-weight:700}
+footer{border-top:1px solid var(--line);padding-top:1rem;margin-top:2rem;text-align:center;color:var(--muted);font-size:.82rem}
+@page{size:A4 portrait;margin:14mm 12mm 16mm 12mm}
+@media print{
+  body{background:#fff;color:#000;font-size:10.8pt;line-height:1.5}
+  .topbar,.view-switch,.print-btn{display:none!important}
+  .wrap{max-width:none;margin:0;padding:0}
+  .hero{background:#fff!important;color:#000!important;border:1.2pt solid #333;border-radius:0;padding:10pt;margin-bottom:10pt}
+  .hero::after{display:none!important}
+  .hero p,.hero .kicker,.chip{color:#222!important}
+  .chip{border-color:#888!important;background:#fff!important}
+  .hero h1{font-size:17pt;color:#000}
+  h2,h3,h4{color:#000}
+  h2{border-bottom:1.2pt solid #000}
+  .notice,.plain,.pitfall,.mini{background:#f7f7f7!important;border:0.5pt solid #888;border-left-width:2.5pt}
+  .chapter-band{background:#fff!important;color:#000!important;border:1pt solid #333;padding:6pt 9pt}
+  .chapter-band h2,.chapter-band p,.chapter-band .num{color:#000!important}
+  .card,.example,.diagram,.mini{background:#fff!important;box-shadow:none!important;break-inside:avoid;page-break-inside:avoid}
+  .topic{background:#fff!important;box-shadow:none!important;break-inside:auto;page-break-inside:auto;border:0.75pt solid #555;border-left:2.5pt solid #000}
+  .diagram{border:0.5pt solid #999}
+  a{color:#000!important;text-decoration:none!important}
+  thead{display:table-header-group}
+  tr,details,.steps{break-inside:avoid}
+  details.qa{background:#fafafa!important;border:0.5pt solid #aaa}
+  .ans{border-top-color:#aaa}
+  .widget{display:none}
+}
+@media screen{
+  html.a4 .wrap,html.a4 .topbar-inner{max-width:210mm}
+}
+@media screen and (max-width:760px){
+  .wrap{padding:1rem .8rem 2.5rem}
+  .nav{display:none}
+  .topbar-inner{gap:.5rem}
+  .hero{padding:1.6rem 1.2rem 1.5rem}
+  .hero::after{font-size:9rem;top:-2.5rem}
+  .topic{padding:1rem}
+  .topic-head{flex-wrap:wrap}
+  .tagrow{margin-left:0;width:100%;justify-content:flex-start}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .widget input[type=range]{width:100%}
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b3f8c"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#a97711"/></marker>
+<marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2f6b4f"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b04a3a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2a2233"/></marker>
+</defs></svg>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">数学 · 图示版<small>人教 A 版 · 必修第二册 · 普通班</small></div>
+    <nav class="nav" aria-label="课件导航">
+      <a href="index.html">← 首页</a>
+      <a href="#howto">怎么用</a>
+      <a href="#plan">学习顺序</a>
+      <a href="#ch6">第六章</a>
+      <a href="#ch7">第七章</a>
+      <a href="#ch8">第八章</a>
+      <a href="#ch9">第九章</a>
+      <a href="#ch10">第十章</a>
+      <a href="#cheat">考前速查</a>
+      <a href="#quiz">自测</a>
+    </nav>
+    <div class="view-switch" role="group" aria-label="版式">
+      <button type="button" data-view="wide">宽屏</button>
+      <button type="button" data-view="a4">A4 打印版</button>
+    </div>
+    <button type="button" class="print-btn" onclick="window.print()" title="按 A4 纵向打印">打印</button>
+    <span class="badge">25 个知识点 · 目标 80/100</span>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero" aria-label="课件说明">
+    <div class="kicker">菏泽一中 · 高一下学期数学 · 图示自学版</div>
+    <h1>必修第二册，<br>用图和例子把数学看明白</h1>
+    <p>这份课件面向普通班高一下学生自学。把教材第六至第十章拆成 25 个知识点，每个知识点先用一句“大白话”说清在讲什么，再配 1—3 幅图，然后是公式框、例题和易错提醒。目标是稳稳拿到 <strong style="color:#fff">80 分</strong>。</p>
+    <div class="chips">
+      <span class="chip">教材：人教 A 版 · 必修第二册</span>
+      <span class="chip">25 个知识点</span>
+      <span class="chip">每点配 1—3 幅图示</span>
+      <span class="chip">目标 80 / 100</span>
+    </div>
+  </section>
+  <div class="notice">
+    <strong>范围与版本说明：</strong>本页按人教 A 版必修第二册第六至第十章编排。它与 <a href="math-pep-a-b2.html">音乐班版</a>（目标 120/150，只抓送分题）是两份不同的课件：本页不删内容，而是把每个知识点拆细、多配图，适合普通班从头自学。学校进度不同时，直接点上方章节导航跳转即可。
+  </div>
+  <section id="howto" class="card">
+    <h2>这份课件怎么用</h2>
+    <p class="lead">自学最怕两件事：一是看完了却什么都记不住，二是卡在一道题上半天不动。下面三步走，每天 40 分钟左右就够。</p>
+    <div class="grid3">
+      <div class="mini">
+        <h4>① 先读“大白话”</h4>
+        <p>用一句话知道这一节在讲什么。先别急着背公式。</p>
+      </div>
+      <div class="mini gold">
+        <h4>② 对着图看</h4>
+        <p>每张图都有文字说明。用笔描出箭头、线段和辅助线，再讲一遍给自己听。</p>
+      </div>
+      <div class="mini green">
+        <h4>③ 做例题，再看解析</h4>
+        <p>先自己做，再点“看解析”对照。每节末尾的“易错”是丢分最多的地方，要重点看。</p>
+      </div>
+    </div>
+    <div class="steps">
+      <span>先学 6-1 到 6-4 打基础</span><i>→</i><span>再学 6-5 到 6-8 解三角形</span><i>→</i><span>最后做末尾 8 道自测</span>
+    </div>
+  </section>
+  <section id="plan" class="card">
+    <h2>学习顺序与难度</h2>
+    <p class="lead">★ 越多越难。建议按章节顺序学；每学完一章，用末尾的自测题检查一遍。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>章节</th><th>知识点</th><th>先抓住什么</th><th>建议用时</th><th>难度</th></tr></thead>
+        <tbody>
+          <tr><td>第六章 平面向量及其应用</td><td>6-1 至 6-8（8 个）</td><td>向量的画法与运算，再学正弦、余弦定理</td><td>约 4 小时</td><td>★★★</td></tr>
+          <tr><td>第七章 复数</td><td>7-1 至 7-3（3 个）</td><td>把复数看成平面上的点，运算像多项式</td><td>约 2 小时</td><td>★★</td></tr>
+          <tr><td>第八章 立体几何初步</td><td>8-1 至 8-6（6 个）</td><td>会看直观图，再学平行与垂直的判定</td><td>约 4 小时</td><td>★★★</td></tr>
+          <tr><td>第九章 统计</td><td>9-1 至 9-3（3 个）</td><td>读直方图，算平均数和方差</td><td>约 2 小时</td><td>★★</td></tr>
+          <tr><td>第十章 概率</td><td>10-1 至 10-5（5 个）</td><td>先会数清所有结果，再算概率</td><td>约 3 小时</td><td>★★</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="chapter" id="ch6">
+    <div class="chapter-band"><span class="num">第六章</span><div><h2>平面向量及其应用</h2><p>8 个知识点 · 约 4 小时 · 先学前 4 节，再学解三角形</p></div></div>
+    <article class="topic" id="k6-1">
+      <div class="topic-head"><div class="topic-no">6.1</div><div><h3>向量是什么：有方向、有长度</h3><p class="topic-sub">向量的概念与表示 · 建议用时 20 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>只有大小、没有方向的量叫<b>数量</b>（如 5 kg、3 元）；既有大小又有方向的量叫<b>向量</b>（如“向东走 5 米”）。在图上，向量就是一支<b>带箭头的线段</b>：箭头指方向，线段长度表示大小。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 180" role="img" aria-label="相等向量与相反向量示意图">
+          <line class="ln" x1="30" y1="45" x2="130" y2="45" marker-end="url(#ap)"/>
+          <text class="lb a" x="66" y="34">a</text>
+          <line class="ln" x1="170" y1="95" x2="270" y2="95" marker-end="url(#ap)"/>
+          <text class="lb a" x="196" y="84">b，与 a 相等</text>
+          <line class="ln c" x1="130" y1="145" x2="30" y2="145" marker-end="url(#ac)"/>
+          <text class="lb c" x="36" y="168">−a：方向相反，长度相同</text>
+        </svg>
+        <p class="cap">图 1　a 与 b 方向相同、长度相等，所以 a = b（起点不同也没关系）；−a 与 a 长度相同、方向相反。</p>
+      </div>
+      <div class="formula">
+        <b>相等向量</b>：方向相同且长度相等 ⇒ a = b<br>
+        <b>相反向量</b>：长度相等、方向相反，记作 −a<br>
+        <b>零向量</b>：长度为 0 的向量，记作 0，方向任意<br>
+        <b>单位向量</b>：长度为 1 的向量<br>
+        <b>模</b>：向量的长度，记作 |a|
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　判断对错：(1) 长度相等的向量一定相等；(2) 两个单位向量一定相等；(3) 平行的向量一定相等。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">(1) 错。长度相等，方向也要相同，才是相等向量。</span>
+            <span class="step">(2) 错。单位向量只规定长度为 1，方向可以不同。</span>
+            <span class="step">(3) 错。平行包括“方向相反”，方向相反时向量不相等。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>向量不能比大小（“a &gt; b”没有意义），只能比较长度 |a| 与 |b|。向量的起点可以平移，方向和长度不变，向量就不变。</div>
+    </article>
+    <article class="topic" id="k6-2">
+      <div class="topic-head"><div class="topic-no">6.2</div><div><h3>加法与减法：首尾相接，共起点相减</h3><p class="topic-sub">向量的线性运算 · 建议用时 25 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>加法就是“先走 a，再走 b”：把 b 的起点接到 a 的终点，从 a 的起点指向 b 的终点。减法 a − b 可以理解为“从 b 的终点走到 a 的终点”。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 360 190" role="img" aria-label="三角形法则示意图">
+            <line class="ln" x1="40" y1="150" x2="170" y2="60" marker-end="url(#ap)"/>
+            <line class="ln g" x1="170" y1="60" x2="320" y2="150" marker-end="url(#ag)"/>
+            <line class="ln gr" x1="40" y1="150" x2="316" y2="150" marker-end="url(#agr)"/>
+            <circle class="dot" cx="40" cy="150" r="4"/>
+            <circle class="dot" cx="170" cy="60" r="4"/>
+            <circle class="dot" cx="320" cy="150" r="4"/>
+            <text class="lb b" x="24" y="172">A</text>
+            <text class="lb b" x="176" y="54">B</text>
+            <text class="lb b" x="324" y="172">C</text>
+            <text class="lb a" x="66" y="92">AB</text>
+            <text class="lb g" x="250" y="96">BC</text>
+            <text class="lb gr" x="146" y="172">AC = AB + BC</text>
+          </svg>
+          <p class="cap">图 2　三角形法则：AB 的终点接 BC 的起点，合成向量 AC。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 360 190" role="img" aria-label="向量减法示意图">
+            <line class="ln" x1="50" y1="160" x2="250" y2="70" marker-end="url(#ap)"/>
+            <line class="ln g" x1="50" y1="160" x2="170" y2="130" marker-end="url(#ag)"/>
+            <line class="ln gr" x1="170" y1="130" x2="246" y2="73" marker-end="url(#agr)"/>
+            <circle class="dot" cx="50" cy="160" r="4"/>
+            <text class="lb b" x="34" y="178">O</text>
+            <text class="lb a" x="256" y="66">a</text>
+            <text class="lb g" x="138" y="150">b</text>
+            <text class="lb gr" x="196" y="150">a − b</text>
+          </svg>
+          <p class="cap">图 3　共起点 O 的 a、b：a − b 是从 b 的终点 B 指向 a 的终点 A 的向量 BA。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>三角形法则</b>：AB + BC = AC（首尾相接，从第一个起点指向最后的终点）<br>
+        <b>平行四边形法则</b>：以 a、b 为邻边作平行四边形，共起点的对角线就是 a + b<br>
+        <b>减法</b>：AB − AC = CB（共起点 A，从 C 指向 B）<br>
+        <b>长度范围</b>：|a| − |b| ≤ |a ± b| ≤ |a| + |b|
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　化简：AB − CB。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">AB − CB = AB + BC（减去 CB 等于加上 BC）</span>
+            <span class="step">= AC（首尾相接）。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 2</b>　已知 |a| = 5，|b| = 2，且 a 与 b 方向相反，求 |a + b|。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">a 更长，a + b 与 a 同向。</span>
+            <span class="step">|a + b| = 5 − 2 = 3。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>减法必须“共起点”再画图，不能随便首尾相接。|a + b| 只有在同向时才等于 |a| + |b|，反向时要用 |a| − |b|。</div>
+    </article>
+
+    <article class="topic" id="k6-3">
+      <div class="topic-head"><div class="topic-no">6.3</div><div><h3>数乘向量：拉长、压短、调头</h3><p class="topic-sub">数乘与共线 · 建议用时 25 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>λa 就是把 a 拉长或压短：λ &gt; 0 时方向不变，λ &lt; 0 时方向调头，λ = 0 时得到零向量。拖动下面的滑块，看 λa 怎么变。</div>
+      <div class="diagram">
+        <svg id="lamsvg" viewBox="0 0 360 200" role="img" aria-label="数乘向量示意图，拖动滑块改变 λ">
+          <line class="ln d" x1="20" y1="110" x2="340" y2="110"/>
+          <circle class="dot" cx="130" cy="110" r="4"/>
+          <text class="lb b" x="116" y="128">O</text>
+          <line class="ln k" x1="130" y1="170" x2="180" y2="170" marker-end="url(#ak)"/>
+          <text class="lb b" x="148" y="190">a（单位）</text>
+          <line id="lamvec" class="ln" x1="130" y1="110" x2="230" y2="110" marker-end="url(#ap)"/>
+          <text id="lamlb" class="lb a" x="238" y="100">λa</text>
+        </svg>
+        <div class="widget">
+          <label for="lam">λ = <output id="lamval">2</output></label>
+          <input type="range" id="lam" min="-2" max="2" step="0.5" value="2">
+        </div>
+        <p id="lamtxt" class="widget-note"></p>
+        <p class="cap">图 4　黑色的 a 是基准。λ = 2 时 λa 是 a 的 2 倍且同向；λ = −1 时长度不变、方向相反；λ = 0 时是零向量。</p>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 150" role="img" aria-label="三点共线示意图">
+          <line class="ln" x1="60" y1="80" x2="136" y2="80" marker-end="url(#ap)"/>
+          <line class="ln g" x1="140" y1="80" x2="296" y2="80" marker-end="url(#ag)"/>
+          <circle class="dot" cx="60" cy="80" r="4"/>
+          <circle class="dot" cx="140" cy="80" r="4"/>
+          <circle class="dot" cx="300" cy="80" r="4"/>
+          <text class="lb b" x="52" y="64">A</text>
+          <text class="lb b" x="132" y="64">B</text>
+          <text class="lb b" x="296" y="64">C</text>
+          <text class="lb a" x="86" y="100">AB</text>
+          <text class="lb g" x="196" y="100">BC = 2AB</text>
+          <text class="lb" x="60" y="132">BC 与 AB 同向、长度是 2 倍，且都经过 B，所以 A、B、C 共线</text>
+        </svg>
+        <p class="cap">图 5　BC = 2AB：两个向量共线，又有公共点 B，因此 A、B、C 在同一条直线上。</p>
+      </div>
+      <div class="formula">
+        <b>数乘</b>：|λa| = |λ||a|；λ &gt; 0 时与 a 同向，λ &lt; 0 时与 a 反向，λ = 0 时 λa = 0<br>
+        <b>共线定理</b>：若 a ≠ 0，则 b 与 a 共线 ⇔ 存在唯一实数 λ，使 b = λa<br>
+        <b>三点共线</b>：A、B、C 共线 ⇔ AB 与 AC 共线（如 AC = λAB）
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　已知 a、b 不共线，AB = a + 2b，BC = 2a + 4b。求证：A、B、C 三点共线。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">BC = 2a + 4b = 2(a + 2b) = 2AB。</span>
+            <span class="step">所以 BC 与 AB 共线，又都经过点 B，因此 A、B、C 三点共线。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>用共线定理时，λa 中的 a 不能是零向量。“平行”与“共线”是同一件事，向量平行不要只想成两条直线平行。</div>
+    </article>
+    <article class="topic" id="k6-4">
+      <div class="topic-head"><div class="topic-no">6.4</div><div><h3>基本定理与坐标：用两把尺子量平面</h3><p class="topic-sub">平面向量基本定理与坐标表示 · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag hot">常考</span></div></div>
+      <div class="plain"><b>大白话：</b>平面里任选两个“方向不同”的向量 e₁、e₂，就像两把斜着的尺子，平面上任何向量都能用它们唯一表示：a = λ₁e₁ + λ₂e₂。最常用的是互相垂直的单位向量 i、j，于是向量就能写成坐标 (x, y)。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 360 210" role="img" aria-label="斜坐标基底示意图">
+            <line class="ln d" x1="110" y1="90" x2="310" y2="90"/>
+            <line class="ln d" x1="160" y1="170" x2="260" y2="170"/>
+            <line class="ln d" x1="260" y1="170" x2="310" y2="90"/>
+            <line class="ln gr" x1="60" y1="170" x2="160" y2="170" marker-end="url(#agr)"/>
+            <line class="ln g" x1="60" y1="170" x2="110" y2="90" marker-end="url(#ag)"/>
+            <line class="ln" x1="60" y1="170" x2="308" y2="90" marker-end="url(#ap)"/>
+            <circle class="dot" cx="60" cy="170" r="4"/>
+            <text class="lb b" x="46" y="188">O</text>
+            <text class="lb gr" x="96" y="192">e₁</text>
+            <text class="lb g" x="34" y="128">e₂</text>
+            <text class="lb s" x="196" y="186">2e₁</text>
+            <text class="lb a" x="222" y="74">a = 2e₁ + e₂</text>
+          </svg>
+          <p class="cap">图 6　用 e₁、e₂ 表示 a：沿 e₁ 走 2 份，再沿 e₂ 走 1 份（虚线是辅助平移）。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 360 210" role="img" aria-label="坐标系中两点与向量AB示意图">
+            <line class="ln ax" x1="30" y1="180" x2="345" y2="180" marker-end="url(#ak)"/>
+            <line class="ln ax" x1="40" y1="200" x2="40" y2="15" marker-end="url(#ak)"/>
+            <text class="lb s" x="62" y="196">1</text>
+            <text class="lb s" x="87" y="196">2</text>
+            <text class="lb s" x="112" y="196">3</text>
+            <text class="lb s" x="137" y="196">4</text>
+            <text class="lb s" x="26" y="134">2</text>
+            <text class="lb s" x="26" y="84">4</text>
+            <text class="lb s" x="26" y="34">6</text>
+            <line class="ln d" x1="65" y1="130" x2="140" y2="130"/>
+            <line class="ln d" x1="140" y1="130" x2="140" y2="30"/>
+            <line class="ln" x1="65" y1="130" x2="140" y2="30" marker-end="url(#ap)"/>
+            <circle class="dot" cx="65" cy="130" r="4"/>
+            <circle class="dot" cx="140" cy="30" r="4"/>
+            <text class="lb b" x="40" y="150">A(1,2)</text>
+            <text class="lb b" x="146" y="24">B(4,6)</text>
+            <text class="lb g" x="78" y="124">Δx = 3</text>
+            <text class="lb g" x="146" y="84">Δy = 4</text>
+            <text class="lb a" x="74" y="92">AB</text>
+          </svg>
+          <p class="cap">图 7　A(1,2)，B(4,6)：AB 的水平分量是 3，竖直分量是 4，所以 AB = (3, 4)。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>基本定理</b>：e₁、e₂ 不共线时，平面内任一向量 a = λ₁e₁ + λ₂e₂，且系数唯一<br>
+        <b>坐标</b>：a = (x, y) 表示 a = xi + yj（i、j 为 x 轴、y 轴正方向的单位向量）<br>
+        <b>坐标运算</b>：a ± b = (x₁ ± x₂, y₁ ± y₂)，λa = (λx₁, λy₁)<br>
+        <b>两点间向量</b>：A(x₁, y₁)，B(x₂, y₂) 时，AB = (x₂ − x₁, y₂ − y₁)<br>
+        <b>长度</b>：|a| = √(x² + y²)
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　A(1, 2)，B(4, 6)，求 AB 及 |AB|。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">AB = (4 − 1, 6 − 2) = (3, 4)。</span>
+            <span class="step">|AB| = √(3² + 4²) = 5。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 2</b>　已知 a = (2, −1)，b = (1, 3)，求 2a − b。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">2a = (4, −2)，2a − b = (4 − 1, −2 − 3) = (3, −5)。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>求 AB 时是“终点坐标减起点坐标”，不能写成 (x₁ − x₂, y₁ − y₂)。AB 的坐标不等于 B 点的坐标。</div>
+    </article>
+
+    <article class="topic" id="k6-5">
+      <div class="topic-head"><div class="topic-no">6.5</div><div><h3>数量积：沿着方向“有效”的那一部分</h3><p class="topic-sub">平面向量的数量积 · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag hot">常考</span></div></div>
+      <div class="plain"><b>大白话：</b>推车时，只有“沿着路面”的那部分力能让车前进。a·b 就是把 a 投影到 b 的方向上，再乘以 |b|。结果是一个<b>数</b>，它的正负告诉你两个向量的夹角是锐角、直角还是钝角。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 360 200" role="img" aria-label="向量投影示意图">
+            <line class="ln" x1="60" y1="160" x2="300" y2="160" marker-end="url(#ap)"/>
+            <line class="ln g" x1="60" y1="160" x2="140" y2="21" marker-end="url(#ag)"/>
+            <line class="ln d" x1="140" y1="21" x2="140" y2="160"/>
+            <path d="M100,160 A40,40 0 0 0 80,125.4" fill="none" stroke="#8a8197" stroke-width="1.5"/>
+            <circle class="dot" cx="140" cy="160" r="3.5"/>
+            <circle class="dot" cx="60" cy="160" r="3.5"/>
+            <text class="lb b" x="302" y="150">b</text>
+            <text class="lb g" x="150" y="18">a</text>
+            <text class="lb" x="98" y="138">θ</text>
+            <text class="lb a" x="72" y="184">投影长 |a|cosθ</text>
+          </svg>
+          <p class="cap">图 8　a 在 b 方向上的投影长是 |a|cosθ，所以 a·b = |b| × |a|cosθ。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 540 150" role="img" aria-label="数量积正负与夹角示意图">
+            <line class="ln" x1="70" y1="110" x2="140" y2="110" marker-end="url(#ap)"/>
+            <line class="ln g" x1="70" y1="110" x2="112" y2="68" marker-end="url(#ag)"/>
+            <circle class="dot" cx="70" cy="110" r="3.5"/>
+            <text class="lb b" x="146" y="114">b</text>
+            <text class="lb g" x="100" y="60">a</text>
+            <text class="lb" x="40" y="138">锐角：a·b &gt; 0</text>
+            <line class="ln" x1="250" y1="110" x2="320" y2="110" marker-end="url(#ap)"/>
+            <line class="ln g" x1="250" y1="110" x2="250" y2="50" marker-end="url(#ag)"/>
+            <circle class="dot" cx="250" cy="110" r="3.5"/>
+            <text class="lb b" x="326" y="114">b</text>
+            <text class="lb g" x="256" y="46">a</text>
+            <text class="lb" x="200" y="138">直角：a·b = 0</text>
+            <line class="ln" x1="430" y1="110" x2="500" y2="110" marker-end="url(#ap)"/>
+            <line class="ln g" x1="430" y1="110" x2="388" y2="68" marker-end="url(#ag)"/>
+            <circle class="dot" cx="430" cy="110" r="3.5"/>
+            <text class="lb b" x="506" y="114">b</text>
+            <text class="lb g" x="372" y="62">a</text>
+            <text class="lb" x="370" y="138">钝角：a·b &lt; 0</text>
+          </svg>
+          <p class="cap">图 9　三种夹角：a 与 b 的夹角小于 90° 时数量积为正，等于 90° 时为零，大于 90° 时为负。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>定义</b>：a·b = |a||b|cosθ，θ 是 a、b 的夹角（0° ≤ θ ≤ 180°）<br>
+        <b>坐标</b>：a = (x₁, y₁)，b = (x₂, y₂) 时，a·b = x₁x₂ + y₁y₂<br>
+        <b>垂直</b>：a ⊥ b ⇔ a·b = 0<br>
+        <b>夹角</b>：cosθ = a·b / (|a||b|)，且 a·a = |a|²
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　|a| = 3，|b| = 4，a 与 b 的夹角为 60°，求 a·b。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">a·b = 3 × 4 × cos60° = 12 × ½ = 6。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 2</b>　a = (1, 2)，b = (2, −1)，判断 a 与 b 是否垂直。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">a·b = 1 × 2 + 2 × (−1) = 0。</span>
+            <span class="step">所以 a ⊥ b。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>数量积的结果是数，不是向量。(a·b)c 与 a(b·c) 一般不相等。a·b = 0 只说明垂直（或有一个是零向量）。夹角是两向量起点放在一起时的角，范围是 0° 到 180°。</div>
+    </article>
+    <article class="topic" id="k6-6">
+      <div class="topic-head"><div class="topic-no">6.6</div><div><h3>正弦定理：边与对角的比都相等</h3><p class="topic-sub">解三角形（一） · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>三角形里，每条边和它“对面的角”的正弦值之比都相等。只要知道其中几个量，就能把剩下的边和角都算出来。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 360 200" role="img" aria-label="三角形边与角的对应关系">
+            <polygon class="sf" points="60,160 300,160 150,40"/>
+            <text class="lb b" x="40" y="178">A</text>
+            <text class="lb b" x="306" y="178">B</text>
+            <text class="lb b" x="146" y="30">C</text>
+            <text class="lb a" x="170" y="182">c</text>
+            <text class="lb g" x="84" y="98">b</text>
+            <text class="lb gr" x="236" y="98">a</text>
+            <text class="lb" x="80" y="150">∠A</text>
+            <text class="lb" x="252" y="150">∠B</text>
+            <text class="lb" x="140" y="66">∠C</text>
+          </svg>
+          <p class="cap">图 10　边 a 对 ∠A，边 b 对 ∠B，边 c 对 ∠C。“对边”是指与角不相邻的那条边。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 360 215" role="img" aria-label="已知两边及一边对角时两解示意图">
+            <line class="ln ax" x1="30" y1="170" x2="345" y2="170" marker-end="url(#ak)"/>
+            <text class="lb s" x="280" y="192">射线 AX</text>
+            <line class="ln k" x1="40" y1="170" x2="144" y2="110"/>
+            <circle cx="144" cy="110" r="90" fill="none" stroke="#8a8197" stroke-width="1.4" stroke-dasharray="5 4"/>
+            <polygon points="40,170 211,170 144,110" fill="rgba(107,63,140,.12)" stroke="#6b3f8c" stroke-width="2.2"/>
+            <polygon points="40,170 77,170 144,110" fill="rgba(169,119,17,.14)" stroke="#a97711" stroke-width="2.2"/>
+            <circle class="dot" cx="40" cy="170" r="4"/>
+            <circle class="dot" cx="144" cy="110" r="4"/>
+            <circle class="dot" cx="211" cy="170" r="4"/>
+            <circle class="dot" cx="77" cy="170" r="4"/>
+            <text class="lb b" x="24" y="190">A</text>
+            <text class="lb b" x="150" y="104">C</text>
+            <text class="lb a" x="206" y="190">B₁</text>
+            <text class="lb g" x="70" y="190">B₂</text>
+            <text class="lb" x="70" y="138">b</text>
+            <text class="lb" x="186" y="132">a</text>
+          </svg>
+          <p class="cap">图 11　已知 b、a 和 ∠A 时，以 C 为圆心、a 为半径画圆，它与射线 AX 可能有两个交点 B₁、B₂，形成两个三角形（SSA 型的“两解”情况）。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>正弦定理</b>：a / sinA = b / sinB = c / sinC = 2R（R 为外接圆半径）<br>
+        <b>适用</b>：已知两角一边（AAS、ASA）；已知两边及其中一边的对角（SSA，要检查是否两解）<br>
+        <b>变形</b>：a : b : c = sinA : sinB : sinC
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　在 △ABC 中，A = 30°，B = 45°，a = 2，求 b。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">由 a / sinA = b / sinB，得 b = a·sinB / sinA。</span>
+            <span class="step">b = 2 × (√2/2) / (1/2) = 2√2。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>用正弦定理时，边和它的对角必须配对。已知两边和其中一边的对角（SSA）时可能有两解，要检查是否符合“大边对大角”，再决定取舍。</div>
+    </article>
+
+    <article class="topic" id="k6-7">
+      <div class="topic-head"><div class="topic-no">6.7</div><div><h3>余弦定理：勾股定理的升级版</h3><p class="topic-sub">解三角形（二） · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag hot">常考</span></div></div>
+      <div class="plain"><b>大白话：</b>三角形不一定是直角三角形。余弦定理在“两边平方和”上加了一个修正项 −2ab·cosC：夹角是直角时 cosC = 0，修正项消失，公式就退化成勾股定理。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 360 200" role="img" aria-label="一般三角形的边和夹角">
+            <polygon class="sf" points="60,160 310,160 110,50"/>
+            <text class="lb b" x="40" y="176">C</text>
+            <text class="lb b" x="318" y="176">A</text>
+            <text class="lb b" x="100" y="42">B</text>
+            <text class="lb gr" x="40" y="100">a</text>
+            <text class="lb a" x="180" y="182">b</text>
+            <text class="lb g" x="222" y="104">c</text>
+            <text class="lb" x="80" y="150">∠C</text>
+          </svg>
+          <p class="cap">图 12　∠C 夹在边 a、b 之间，它的对边是 c。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 360 200" role="img" aria-label="直角三角形中的余弦定理">
+            <polygon class="sf" points="60,160 300,160 60,40"/>
+            <polyline class="ln t" points="60,140 80,140 80,160" fill="none"/>
+            <text class="lb b" x="40" y="176">C</text>
+            <text class="lb b" x="308" y="176">A</text>
+            <text class="lb b" x="40" y="34">B</text>
+            <text class="lb gr" x="40" y="104">a</text>
+            <text class="lb a" x="176" y="182">b</text>
+            <text class="lb g" x="196" y="96">c</text>
+            <text class="lb" x="84" y="150">C = 90°</text>
+          </svg>
+          <p class="cap">图 13　当 ∠C = 90° 时，cosC = 0，c² = a² + b²，正是勾股定理。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>余弦定理</b>：c² = a² + b² − 2ab·cosC（同理 a² = b² + c² − 2bc·cosA）<br>
+        <b>求角</b>：cosC = (a² + b² − c²) / (2ab)<br>
+        <b>判断形状</b>：cosC &gt; 0 ⇒ C 为锐角；cosC = 0 ⇒ 直角；cosC &lt; 0 ⇒ 钝角
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　三角形三边分别为 3、5、7，求最大的角。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">最大角对最大边 7，设它为 C。</span>
+            <span class="step">cosC = (3² + 5² − 7²) / (2 × 3 × 5) = (9 + 25 − 49) / 30 = −½。</span>
+            <span class="step">所以 C = 120°。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 2</b>　b = 2，c = 3，A = 60°，求 a。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">a² = 2² + 3² − 2 × 2 × 3 × ½ = 13 − 6 = 7。</span>
+            <span class="step">所以 a = √7。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>余弦定理里的角必须是夹在两条已知边之间的角。已知两边和非夹角时，要用正弦定理或先判断两解。</div>
+    </article>
+    <article class="topic" id="k6-8">
+      <div class="topic-head"><div class="topic-no">6.8</div><div><h3>测量应用：仰角、俯角、方位角</h3><p class="topic-sub">解三角形的实际应用 · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag exam">易丢分</span></div></div>
+      <div class="plain"><b>大白话：</b>测量时常用三种角：<b>仰角</b>（从下往上看目标）、<b>俯角</b>（从上往下看目标）、<b>方位角</b>（从正北方向顺时针量到目标方向）。把这些角画进三角形，就能算出够不着的高度和距离。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 360 220" role="img" aria-label="测量塔高示意图">
+            <line class="ln ax" x1="20" y1="180" x2="340" y2="180"/>
+            <line class="ln c" x1="200" y1="180" x2="200" y2="111" style="stroke-width:5"/>
+            <line class="ln d" x1="80" y1="180" x2="200" y2="111"/>
+            <line class="ln d" x1="160" y1="180" x2="200" y2="111"/>
+            <circle class="dot" cx="80" cy="180" r="4"/>
+            <circle class="dot" cx="160" cy="180" r="4"/>
+            <text class="lb b" x="72" y="200">C</text>
+            <text class="lb b" x="152" y="200">D</text>
+            <text class="lb b" x="204" y="200">Q</text>
+            <text class="lb b" x="206" y="108">P</text>
+            <text class="lb a" x="210" y="150">h</text>
+            <text class="lb g" x="100" y="160">30°</text>
+            <text class="lb g" x="128" y="172">60°</text>
+            <text class="lb" x="96" y="216">C 到 D 前进 40 m</text>
+          </svg>
+          <p class="cap">图 14　C、D 两处的仰角分别为 30°、60°，塔底为 Q。视线与水平线的夹角就是仰角。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 240 220" role="img" aria-label="方位角示意图">
+            <circle cx="120" cy="115" r="82" fill="none" stroke="#e3dcec" stroke-width="1.5"/>
+            <line class="ln ax" x1="120" y1="115" x2="120" y2="28" marker-end="url(#ak)"/>
+            <line class="ln ax" x1="120" y1="115" x2="202" y2="115"/>
+            <line class="ln ax" x1="120" y1="115" x2="120" y2="202"/>
+            <text class="lb b" x="114" y="18">N</text>
+            <text class="lb b" x="208" y="119">E</text>
+            <text class="lb b" x="114" y="216">S</text>
+            <line class="ln" x1="120" y1="115" x2="165" y2="37" marker-end="url(#ap)"/>
+            <path d="M120,75 A40,40 0 0 1 140,80.4" fill="none" stroke="#a97711" stroke-width="2"/>
+            <text class="lb a" x="158" y="60">北偏东 30°</text>
+          </svg>
+          <p class="cap">图 15　方位角：从正北方向出发，顺时针转 30° 的方向。“北偏东 30°”就是从北向东偏 30°。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>仰角、俯角</b>：视线与水平线的夹角。视线在水平线上方是仰角，在下方是俯角<br>
+        <b>方位角</b>：从正北方向顺时针转到目标方向的角<br>
+        <b>建模步骤</b>：画示意图 → 找含待求量的三角形 → 选正弦或余弦定理 → 检查结果是否符合实际
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　在 C 处测得塔顶 P 的仰角为 30°，沿直线向塔底方向前进 40 m 到 D 处，测得仰角为 60°。求塔高 h。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">设 CQ = d，则 DQ = d − 40。在直角三角形中：h = d·tan30° = d/√3，h = (d − 40)·tan60° = √3(d − 40)。</span>
+            <span class="step">d/√3 = √3(d − 40)，两边乘 √3 得 d = 3d − 120，解得 d = 60。</span>
+            <span class="step">所以 h = 60/√3 = 20√3 ≈ 34.6 m。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>仰角、俯角是与水平线的夹角，不是与竖直线的夹角。方位角从正北算起，不要从正东算起。</div>
+    </article>
+  </section>
+
+  <section class="chapter" id="ch7">
+    <div class="chapter-band"><span class="num">第七章</span><div><h2>复数</h2><p>3 个知识点 · 约 2 小时 · 把复数看成平面上的点，运算像多项式</p></div></div>
+    <article class="topic" id="k7-1">
+      <div class="topic-head"><div class="topic-no">7.1</div><div><h3>复数的概念：点在平面上的位置</h3><p class="topic-sub">复数的概念与几何意义 · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>实数的平方不可能是负数，于是引入新数 i，规定 i² = −1。形如 a + bi（a、b 是实数）的数叫<b>复数</b>，a 是实部，b 是虚部。复数可以看成平面上的点 (a, b)：横轴是实轴，纵轴是虚轴。</div>
+      <div class="diagram">
+        <svg id="cxsvg" viewBox="0 0 360 230" role="img" aria-label="复数的几何意义，拖动滑块改变实部与虚部">
+          <line class="ln ax" x1="20" y1="115" x2="340" y2="115" marker-end="url(#ak)"/>
+          <line class="ln ax" x1="180" y1="222" x2="180" y2="8" marker-end="url(#ak)"/>
+          <text class="lb s" x="322" y="108">实轴</text>
+          <text class="lb s" x="186" y="16">虚轴</text>
+          <line id="zline" class="ln" x1="180" y1="115" x2="246" y2="27"/>
+          <line id="cline" class="ln d" x1="180" y1="115" x2="246" y2="203"/>
+          <circle id="zpt" class="dot" cx="246" cy="27" r="5"/>
+          <circle id="cpt" class="dot g" cx="246" cy="203" r="5"/>
+          <text id="zlb" class="lb a" x="254" y="19">z = 3+4i</text>
+          <text id="clb" class="lb g" x="254" y="219">z̄ = 3−4i</text>
+        </svg>
+        <div class="widget">
+          <label>实部 a <input type="range" id="ra" min="-4" max="4" step="0.5" value="3"></label>
+          <label>虚部 b <input type="range" id="rb" min="-4" max="4" step="0.5" value="4"></label>
+        </div>
+        <p id="cxout" class="widget-note"></p>
+        <p class="cap">图 16　拖动滑块：实线是 z 对应的点与原点的连线，它的长度就是模 |z|；虚线指向共轭复数 z̄（虚部取相反数，关于实轴对称）。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>类型</th><th>条件</th><th>例子</th></tr></thead>
+          <tbody>
+            <tr><td>实数</td><td>虚部 b = 0</td><td>3，−2</td></tr>
+            <tr><td>纯虚数</td><td>实部 a = 0 且 b ≠ 0</td><td>2i，−5i</td></tr>
+            <tr><td>虚数</td><td>虚部 b ≠ 0</td><td>1 + 2i</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="formula">
+        <b>虚数单位</b>：i² = −1<br>
+        <b>复数</b>：z = a + bi，a = Re z 为实部，b = Im z 为虚部<br>
+        <b>共轭复数</b>：z̄ = a − bi（实部相同，虚部互为相反数）<br>
+        <b>模</b>：|z| = √(a² + b²)，即原点到点 (a, b) 的距离<br>
+        <b>相等</b>：a + bi = c + di ⇔ a = c 且 b = d
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　已知 z = 3 − 4i，求 |z| 与 z̄。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">|z| = √(9 + 16) = 5。</span>
+            <span class="step">z̄ = 3 + 4i。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 2</b>　实数 m 使 z = (m² − 1) + (m + 1)i 为纯虚数，求 m。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">实部为 0：m² − 1 = 0，得 m = ±1。</span>
+            <span class="step">虚部不为 0：m + 1 ≠ 0，即 m ≠ −1。</span>
+            <span class="step">所以 m = 1。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>复数一般不能比较大小（只有都是实数时才能比）。i² = −1，不是 1。纯虚数的虚部是 b，不是 bi。</div>
+    </article>
+    <article class="topic" id="k7-2">
+      <div class="topic-head"><div class="topic-no">7.2</div><div><h3>四则运算：像多项式一样算，遇到 i² 换成 −1</h3><p class="topic-sub">复数的四则运算 · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>复数加减，就是“实部对实部、虚部对虚部”。乘法像多项式相乘，遇到 i² 就换成 −1。在图上，复数加法和向量加法一样，是平行四边形法则。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 360 200" role="img" aria-label="复数加法的平行四边形示意图">
+            <line class="ln ax" x1="30" y1="170" x2="340" y2="170" marker-end="url(#ak)"/>
+            <line class="ln ax" x1="60" y1="195" x2="60" y2="20" marker-end="url(#ak)"/>
+            <line class="ln d" x1="120" y1="140" x2="150" y2="80"/>
+            <line class="ln d" x1="90" y1="110" x2="150" y2="80"/>
+            <line class="ln" x1="60" y1="170" x2="120" y2="140" marker-end="url(#ap)"/>
+            <line class="ln g" x1="60" y1="170" x2="90" y2="110" marker-end="url(#ag)"/>
+            <line class="ln gr" x1="60" y1="170" x2="150" y2="80" marker-end="url(#agr)"/>
+            <text class="lb a" x="128" y="156">z₁ = 2 + i</text>
+            <text class="lb g" x="46" y="104">z₂ = 1 + 2i</text>
+            <text class="lb gr" x="156" y="76">z₁ + z₂ = 3 + 3i</text>
+          </svg>
+          <p class="cap">图 17　复数加法：z₁ + z₂ 对应平行四边形的对角线，与向量加法相同。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 360 230" role="img" aria-label="i 的幂的四次循环示意图">
+            <circle cx="180" cy="115" r="80" fill="none" stroke="#e3dcec" stroke-width="1.5"/>
+            <path class="ln g" d="M260,115 A80,80 0 0 0 180,35" fill="none" marker-end="url(#ag)"/>
+            <path class="ln g" d="M180,35 A80,80 0 0 0 100,115" fill="none" marker-end="url(#ag)"/>
+            <path class="ln g" d="M100,115 A80,80 0 0 0 180,195" fill="none" marker-end="url(#ag)"/>
+            <path class="ln g" d="M180,195 A80,80 0 0 0 260,115" fill="none" marker-end="url(#ag)"/>
+            <circle class="dot fill" cx="260" cy="115" r="5"/>
+            <circle class="dot fill" cx="180" cy="35" r="5"/>
+            <circle class="dot fill" cx="100" cy="115" r="5"/>
+            <circle class="dot fill" cx="180" cy="195" r="5"/>
+            <text class="lb b" x="270" y="108">1</text>
+            <text class="lb b" x="186" y="28">i</text>
+            <text class="lb b" x="60" y="108">−1</text>
+            <text class="lb b" x="186" y="214">−i</text>
+            <text class="lb g" x="244" y="48">×i</text>
+            <text class="lb g" x="98" y="48">×i</text>
+            <text class="lb g" x="98" y="190">×i</text>
+            <text class="lb g" x="244" y="190">×i</text>
+            <text class="lb" x="148" y="112">每乘一次 i</text>
+            <text class="lb" x="136" y="130">逆时针转 90°</text>
+          </svg>
+          <p class="cap">图 18　i 的幂：1 → i → −1 → −i → 1，每乘一次 i 转 90°，每 4 次循环一次。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>加减</b>：(a + bi) ± (c + di) = (a ± c) + (b ± d)i<br>
+        <b>乘法</b>：(a + bi)(c + di) = (ac − bd) + (ad + bc)i<br>
+        <b>除法</b>：分子分母同乘分母的共轭 c − di，再化简<br>
+        <b>i 的周期</b>：i¹ = i，i² = −1，i³ = −i，i⁴ = 1，每 4 次一循环
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　计算 (1 + 2i)(3 − i)。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">= 3 − i + 6i − 2i² = 3 + 5i + 2 = 5 + 5i。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 2</b>　化简 (3 + 4i) / (1 + 2i)。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">分子分母同乘 1 − 2i：分子 = (3 + 4i)(1 − 2i) = 3 − 6i + 4i − 8i² = 11 − 2i；分母 = 1 + 4 = 5。</span>
+            <span class="step">所以结果 = (11 − 2i) / 5 = 11/5 − (2/5)i。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 3</b>　求 i²⁰²⁶。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">2026 = 4 × 506 + 2，余数为 2，所以 i²⁰²⁶ = i² = −1。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>除法不能“上下约”，必须乘分母的共轭。i 的高次幂要先除以 4 看余数，不要硬算。</div>
+    </article>
+
+    <article class="topic" id="k7-3">
+      <div class="topic-head"><div class="topic-no">7.3</div><div><h3>三角形式：用长度和角度描述复数</h3><p class="topic-sub">复数的三角表示（了解即可） · 建议用时 20 分钟</p></div><div class="tagrow"><span class="tag must">了解</span></div></div>
+      <div class="plain"><b>大白话：</b>复数对应的点到原点的距离叫<b>模</b> r，从正实轴逆时针转到原点与该点连线的角叫<b>辐角</b> θ。于是 z 可以写成 r(cosθ + i sinθ)，这就是三角形式。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 200" role="img" aria-label="复数的模与辐角示意图">
+          <line class="ln ax" x1="30" y1="170" x2="340" y2="170" marker-end="url(#ak)"/>
+          <line class="ln ax" x1="60" y1="190" x2="60" y2="20" marker-end="url(#ak)"/>
+          <line class="ln" x1="60" y1="170" x2="120" y2="66" marker-end="url(#ap)"/>
+          <line class="ln d" x1="120" y1="66" x2="120" y2="170"/>
+          <path d="M95,170 A35,35 0 0 0 77.5,139.7" fill="none" stroke="#8a8197" stroke-width="1.5"/>
+          <circle class="dot" cx="120" cy="66" r="4.5"/>
+          <text class="lb a" x="128" y="60">z = 1 + √3i</text>
+          <text class="lb b" x="66" y="112">r = 2</text>
+          <text class="lb" x="100" y="160">θ = 60°</text>
+          <text class="lb g" x="126" y="124">b = √3</text>
+          <text class="lb s" x="110" y="186">a = 1</text>
+          <text class="lb s" x="322" y="162">实轴</text>
+          <text class="lb s" x="66" y="26">虚轴</text>
+        </svg>
+        <p class="cap">图 19　z = 1 + √3i 的模 r = 2，辐角 θ = 60°。r cosθ 是 a，r sinθ 是 b。</p>
+      </div>
+      <div class="formula">
+        <b>三角形式</b>：z = r(cosθ + i sinθ)，其中 r = √(a² + b²)，cosθ = a / r，sinθ = b / r<br>
+        <b>几何意义</b>：模 r 是长度，辐角 θ 是角度；两复数相乘时，模相乘，辐角相加（了解）
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　把 z = 1 + √3i 化成三角形式。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">r = √(1 + 3) = 2。</span>
+            <span class="step">cosθ = 1/2，sinθ = √3/2，且点在第一象限，所以 θ = 60°（π/3）。</span>
+            <span class="step">z = 2(cos60° + i sin60°)。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>求辐角时要看点所在的象限，不能只用 tan 值硬算角度。</div>
+    </article>
+  </section>
+
+  <section class="chapter" id="ch8">
+    <div class="chapter-band"><span class="num">第八章</span><div><h2>立体几何初步</h2><p>6 个知识点 · 约 4 小时 · 先学会看图、画图，再学平行与垂直</p></div></div>
+    <article class="topic" id="k8-1">
+      <div class="topic-head"><div class="topic-no">8.1</div><div><h3>基本立体图形：认出它们的“骨架”</h3><p class="topic-sub">棱柱、棱锥、圆柱、圆锥、圆台、球 · 建议用时 25 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>立体图形看不全，要靠“骨架”去想象。棱柱的上下底面全等且平行，侧棱互相平行；棱锥只有一个底面，侧面都是三角形，侧棱交于一点。圆柱、圆锥、球都由旋转得到。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 200 200" role="img" aria-label="棱柱示意图">
+            <polygon class="sf" points="30,110 110,110 110,170 30,170"/>
+            <line class="ln" x1="60" y1="85" x2="140" y2="85"/>
+            <line class="ln" x1="140" y1="85" x2="140" y2="145"/>
+            <line class="ln d" x1="140" y1="145" x2="60" y2="145"/>
+            <line class="ln d" x1="60" y1="145" x2="60" y2="85"/>
+            <line class="ln" x1="30" y1="110" x2="60" y2="85"/>
+            <line class="ln" x1="110" y1="110" x2="140" y2="85"/>
+            <line class="ln" x1="110" y1="170" x2="140" y2="145"/>
+            <line class="ln d" x1="30" y1="170" x2="60" y2="145"/>
+            <text class="lb b" x="62" y="194">棱柱：上下底面平行全等</text>
+          </svg>
+          <p class="cap">图 20　棱柱：侧棱互相平行且相等（虚线为看不见的棱）。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 200 200" role="img" aria-label="棱锥示意图">
+            <polygon class="sf" points="90,40 30,170 120,170"/>
+            <line class="ln" x1="90" y1="40" x2="170" y2="130"/>
+            <line class="ln" x1="120" y1="170" x2="170" y2="130"/>
+            <line class="ln d" x1="170" y1="130" x2="30" y2="170"/>
+            <text class="lb b" x="96" y="32">S</text>
+            <text class="lb b" x="14" y="186">X</text>
+            <text class="lb b" x="124" y="186">Y</text>
+            <text class="lb b" x="176" y="128">Z</text>
+            <text class="lb b" x="20" y="194">棱锥：一个底面 + 三角形侧面</text>
+          </svg>
+          <p class="cap">图 21　棱锥：所有侧面都是三角形，它们交于顶点 S。</p>
+        </div>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 210" role="img" aria-label="圆柱、圆锥、球示意图">
+          <path d="M40,70 L40,140 A30,8 0 0 0 100,140 L100,70" class="sf" fill="rgba(107,63,140,.13)"/>
+          <ellipse cx="70" cy="70" rx="30" ry="8" class="sf"/>
+          <line class="ln" x1="180" y1="40" x2="145" y2="140"/>
+          <line class="ln" x1="180" y1="40" x2="215" y2="140"/>
+          <ellipse cx="180" cy="140" rx="35" ry="9" class="sf g"/>
+          <circle cx="290" cy="105" r="42" class="sf gr"/>
+          <ellipse cx="290" cy="105" rx="42" ry="10" fill="none" stroke="#2f6b4f" stroke-width="1.4" stroke-dasharray="4 3"/>
+          <text class="lb b" x="48" y="186">圆柱</text>
+          <text class="lb b" x="160" y="186">圆锥</text>
+          <text class="lb b" x="282" y="172">球</text>
+          <text class="lb s" x="150" y="92">母线</text>
+        </svg>
+        <p class="cap">图 22　圆柱由矩形绕一边旋转得到；圆锥由直角三角形绕一条直角边旋转得到；球由半圆绕直径旋转得到。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>几何体</th><th>怎么得到</th><th>关键特征</th></tr></thead>
+          <tbody>
+            <tr><td>棱柱</td><td>多边形沿不共面的方向平移</td><td>两底面全等且平行，侧棱平行且相等</td></tr>
+            <tr><td>棱锥</td><td>一个点与多边形底面相连</td><td>侧面都是三角形，侧棱交于一点</td></tr>
+            <tr><td>圆柱</td><td>矩形绕一边旋转一周</td><td>两底是全等的圆，母线与轴平行</td></tr>
+            <tr><td>圆锥</td><td>直角三角形绕一条直角边旋转</td><td>顶点到底面圆周的线段叫母线</td></tr>
+            <tr><td>圆台</td><td>用平行于底面的平面截圆锥，去掉小锥</td><td>上、下两底面是平行的圆</td></tr>
+            <tr><td>球</td><td>半圆绕直径旋转一周</td><td>球面上每点到球心距离相等</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　一个棱柱共有 12 条棱，它的底面是几边形？</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">底面是 n 边形时，上底、下底各有 n 条棱，侧棱有 n 条，共 3n 条。</span>
+            <span class="step">3n = 12，得 n = 4，底面是四边形（这是四棱柱）。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>“两个面平行”不等于棱柱，还要看侧棱是否平行。圆锥的轴截面是等腰三角形，不是圆。</div>
+    </article>
+
+    <article class="topic" id="k8-2">
+      <div class="topic-head"><div class="topic-no">8.2</div><div><h3>直观图：把立体感画在纸上</h3><p class="topic-sub">斜二测画法 · 建议用时 25 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag hot">常考</span></div></div>
+      <div class="plain"><b>大白话：</b>画水平放置的图形时，有一套固定的“偷懒”规则（斜二测画法）：水平方向长度不变，竖直方向长度减半，两条轴的夹角画成 45°。按这个规则画，纸上的图看起来就有立体感。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 200" role="img" aria-label="斜二测画法示意图">
+          <line class="ln ax" x1="20" y1="180" x2="150" y2="180" marker-end="url(#ak)"/>
+          <line class="ln ax" x1="40" y1="190" x2="40" y2="70" marker-end="url(#ak)"/>
+          <polygon class="sf" points="40,180 120,180 40,100"/>
+          <text class="lb b" x="26" y="196">O</text>
+          <text class="lb b" x="126" y="198">A(4,0)</text>
+          <text class="lb b" x="48" y="98">B(0,4)</text>
+          <text class="lb b" x="46" y="30">原图（直角）</text>
+          <line class="ln ax" x1="210" y1="180" x2="345" y2="180" marker-end="url(#ak)"/>
+          <line class="ln ax" x1="230" y1="180" x2="280" y2="130" marker-end="url(#ak)"/>
+          <polygon class="sf g" points="230,180 310,180 258.3,151.7"/>
+          <text class="lb b" x="214" y="196">O′</text>
+          <text class="lb b" x="314" y="198">A′</text>
+          <text class="lb b" x="236" y="146">B′</text>
+          <text class="lb s" x="330" y="172">x′</text>
+          <text class="lb s" x="286" y="124">y′</text>
+          <text class="lb b" x="226" y="30">直观图（斜二测）</text>
+        </svg>
+        <p class="cap">图 23　左：原图是直角三角形，OA = 4，OB = 4。右：水平方向长度不变，OA′ = 4；竖直方向长度减半，OB′ 的长度为 2，画在与 x′ 轴成 45° 的方向上。</p>
+      </div>
+      <div class="formula">
+        <b>画法规则</b>：x 轴与 y 轴成 45°；与 x 轴平行的线段长度不变；与 y 轴平行的线段长度减半<br>
+        <b>面积关系</b>：直观图面积 = 原图面积 × √2 / 4<br>
+        <b>用途</b>：考试中常见“画出水平放置的图形”，或由直观图求原图面积
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　水平放置的正方形边长为 2，求它的直观图面积。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">原图面积 S = 2 × 2 = 4。</span>
+            <span class="step">直观图面积 = 4 × √2 / 4 = √2。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>减半的是与 y 轴平行的线段，不是“斜线”。直观图的夹角是 45°（或 135°），不要画成 90°。</div>
+    </article>
+    <article class="topic" id="k8-3">
+      <div class="topic-head"><div class="topic-no">8.3</div><div><h3>表面积与体积：剥皮和装水</h3><p class="topic-sub">简单几何体的表面积与体积 · 建议用时 35 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag exam">常考</span></div></div>
+      <div class="plain"><b>大白话：</b>表面积是“把外皮剥下来铺平”的面积，体积是“装满需要多少水”。圆锥的侧面展开后是一个扇形：扇形半径等于母线 l，扇形弧长等于底面圆的周长 2πr。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 230" role="img" aria-label="圆锥侧面展开成扇形示意图">
+          <path d="M120,120 L120,20 A100,100 0 1 1 61.2,200.9 Z" class="sf"/>
+          <text class="lb a" x="128" y="72">l = 5</text>
+          <text class="lb b" x="232" y="112">弧长 2πr = 6π</text>
+          <text class="lb b" x="232" y="134">圆心角 = 6π / 5</text>
+          <text class="lb b" x="232" y="156">= 216°</text>
+          <text class="lb s" x="20" y="20">侧面展开图</text>
+        </svg>
+        <p class="cap">图 24　圆锥底面半径 r = 3，母线 l = 5：扇形半径为 5，弧长为 6π，圆心角 6π ÷ 5 弧度 = 216°。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>几何体</th><th>侧面积</th><th>表面积</th><th>体积</th></tr></thead>
+          <tbody>
+            <tr><td>圆柱（半径 r，高 h）</td><td>2πrh</td><td>2πr² + 2πrh</td><td>πr²h</td></tr>
+            <tr><td>圆锥（半径 r，高 h，母线 l）</td><td>πrl</td><td>πr² + πrl</td><td>⅓πr²h</td></tr>
+            <tr><td>圆台（上下半径 r₁、r₂）</td><td>π(r₁ + r₂)l</td><td>π(r₁² + r₂²) + π(r₁ + r₂)l</td><td>⅓πh(r₁² + r₁r₂ + r₂²)</td></tr>
+            <tr><td>球（半径 R）</td><td>—</td><td>4πR²</td><td>⁴⁄₃πR³</td></tr>
+            <tr><td>棱柱 / 棱锥</td><td>各侧面面积之和</td><td>侧面积 + 底面积（棱锥的底面只算一次）</td><td>棱柱：底面积 × 高<br>棱锥：⅓ × 底面积 × 高</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="formula">
+        <b>圆锥的三条边</b>：l² = r² + h²（半径、高、母线组成直角三角形）
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　圆柱底面半径为 1，高为 2，求表面积。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">表面积 = 2πr² + 2πrh = 2π + 4π = 6π。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 2</b>　圆锥母线长 5，底面半径 3，求侧面积与体积。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">侧面积 = πrl = π × 3 × 5 = 15π。</span>
+            <span class="step">高 h = √(5² − 3²) = 4，体积 = ⅓π × 9 × 4 = 12π。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>圆锥的高和母线不同：高是顶点到底面圆心的距离，母线是顶点到圆周上一点的距离。算体积用高，算侧面积用母线。</div>
+    </article>
+
+    <article class="topic" id="k8-4">
+      <div class="topic-head"><div class="topic-no">8.4</div><div><h3>点、线、面的位置关系：三条“基本事实”</h3><p class="topic-sub">基本事实与异面直线 · 建议用时 25 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>立体几何的推理从几条“不用证明的基本事实”出发。最常用的三条：①一条直线上有两点在平面内，这条直线就在平面内；②不共线的三点确定一个平面；③两个平面有公共点，它们相交于过这点的一条直线。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 175" role="img" aria-label="直线在平面内与两平面相交示意图">
+          <polygon class="sf" points="20,120 160,120 190,60 50,60"/>
+          <text class="lb a" x="56" y="52">平面 α</text>
+          <circle class="dot" cx="80" cy="95" r="4"/>
+          <circle class="dot" cx="140" cy="90" r="4"/>
+          <line class="ln" x1="80" y1="95" x2="140" y2="90"/>
+          <text class="lb b" x="66" y="112">A</text>
+          <text class="lb b" x="144" y="84">B</text>
+          <text class="lb" x="22" y="156">① 直线 AB 在平面 α 内</text>
+          <polygon class="sf g" points="215,115 335,115 355,80 235,80"/>
+          <polygon class="sf gr" points="262,100 322,100 322,38 262,38"/>
+          <line class="ln c" x1="262" y1="100" x2="322" y2="100" style="stroke-width:3.2"/>
+          <text class="lb g" x="290" y="30">平面 β</text>
+          <text class="lb g" x="240" y="76">α</text>
+          <text class="lb c" x="326" y="118">l</text>
+          <text class="lb" x="216" y="156">③ α 与 β 相交于一条直线 l</text>
+        </svg>
+        <p class="cap">图 25　左：直线上两点在平面内，整条直线都在平面内。右：两平面的公共直线 l 就是它们的交线。</p>
+      </div>
+      <div class="formula">
+        <b>符号</b>：A ∈ l（点在线上），l ⊂ α（线在面内），α ∩ β = l（面与面的交线）<br>
+        <b>三种位置</b>：两直线可以相交、平行或异面；直线与平面可以在内、相交或平行；两平面可以相交或平行<br>
+        <b>异面直线</b>：不同在任何一个平面内的两条直线（既不平行，也不相交）
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　证明：两条相交直线确定一个平面。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">设 a ∩ b = P。在 a 上取异于 P 的点 A，在 b 上取异于 P 的点 B。</span>
+            <span class="step">P、A、B 不共线（A、B 分别在两条不同的直线上），由基本事实②，它们确定唯一平面 α。</span>
+            <span class="step">因为 P、A 在 α 内，由基本事实①，直线 a ⊂ α；同理 b ⊂ α。所以 a、b 确定平面 α。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>两条直线“没有公共点”不一定平行，还可能是异面直线。异面直线不能画在同一个平面里，画图时要靠“一条实线、一条虚线”来表示前后关系。</div>
+    </article>
+    <article class="topic" id="k8-5">
+      <div class="topic-head"><div class="topic-no">8.5</div><div><h3>线面平行：找到一条“平行线”就够了</h3><p class="topic-sub">直线与平面平行的判定 · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag hot">常考</span></div></div>
+      <div class="plain"><b>大白话：</b>想象桌面上有一根直线，它和桌面上另一根直线平行，而且它自己不在桌面上，那它就不会碰到桌面，于是整条线和桌面平行。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 360 175" role="img" aria-label="线面平行判定示意图">
+            <polygon class="sf" points="20,130 200,130 240,80 60,80"/>
+            <text class="lb a" x="252" y="76">平面 α</text>
+            <line class="ln g" x1="80" y1="112" x2="180" y2="112"/>
+            <text class="lb g" x="184" y="108">b</text>
+            <line class="ln" x1="90" y1="40" x2="250" y2="40"/>
+            <text class="lb a" x="256" y="44">a</text>
+            <text class="lb" x="20" y="164">a ∥ b，b ⊂ α，a ⊄ α ⇒ a ∥ α</text>
+          </svg>
+          <p class="cap">图 26　a 在平面外，且与平面内的直线 b 平行，则 a 与平面 α 平行。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 360 200" role="img" aria-label="三角形中位线平行于底边示意图">
+            <polygon class="sf" points="180,30 60,170 300,170"/>
+            <line class="ln gr" x1="120" y1="100" x2="240" y2="100" style="stroke-width:3.4"/>
+            <circle class="dot" cx="180" cy="30" r="4"/>
+            <circle class="dot" cx="60" cy="170" r="4"/>
+            <circle class="dot" cx="300" cy="170" r="4"/>
+            <circle class="dot gr" cx="120" cy="100" r="4"/>
+            <circle class="dot gr" cx="240" cy="100" r="4"/>
+            <text class="lb b" x="186" y="26">A</text>
+            <text class="lb b" x="40" y="188">B</text>
+            <text class="lb b" x="306" y="188">C</text>
+            <text class="lb gr" x="96" y="96">D</text>
+            <text class="lb gr" x="246" y="96">E</text>
+            <text class="lb gr" x="130" y="126">DE ∥ BC</text>
+          </svg>
+          <p class="cap">图 27　D、E 分别是 AB、AC 的中点，DE 是中位线，所以 DE ∥ BC。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>判定定理</b>：a ⊄ α，b ⊂ α，a ∥ b ⇒ a ∥ α<br>
+        <b>性质定理</b>：a ∥ α，a ⊂ β，α ∩ β = b ⇒ a ∥ b<br>
+        <b>面面平行判定</b>（了解）：一个平面内两条相交直线分别平行于另一个平面，则两平面平行
+      </div>
+      <div class="steps"><span>① 找平面内的直线 b</span><i>→</i><span>② 找与 b 平行的直线 a</span><i>→</i><span>③ 说明 a 不在平面内</span><i>→</i><span>④ 下结论 a ∥ α</span></div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　在 △ABC 中，D、E 分别是 AB、AC 的中点。平面 α 经过 BC，点 A 不在 α 内。求证：DE ∥ α。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">DE 是中位线，所以 DE ∥ BC；又 BC ⊂ α。</span>
+            <span class="step">假设 DE ⊂ α，因为 B ∈ α，D ∈ α，所以直线 BD（即 AB）⊂ α，从而 A ∈ α，与 A ∉ α 矛盾。</span>
+            <span class="step">所以 DE ⊄ α，由判定定理得 DE ∥ α。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>只说“两条直线平行”不够，必须说明“那条直线不在平面内”。平面内的直线也不能作为“线在面外”的证据。</div>
+    </article>
+    <article class="topic" id="k8-6">
+      <div class="topic-head"><div class="topic-no">8.6</div><div><h3>线面垂直：直直地立在平面上</h3><p class="topic-sub">直线与平面垂直的判定 · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag exam">易丢分</span></div></div>
+      <div class="plain"><b>大白话：</b>直线和平面垂直，就是它直直地“立”在平面上。判断时不用检查平面里的每一条线，只要找到平面内<b>两条相交的直线</b>，证明它与两条都垂直，就够了。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 220" role="img" aria-label="正方体中侧棱与底面垂直示意图">
+          <polygon fill="rgba(107,63,140,.05)" points="40,180 140,180 140,80 40,80"/>
+          <polygon class="sf" points="40,80 140,80 180,30 80,30"/>
+          <line class="ln" x1="40" y1="180" x2="140" y2="180"/>
+          <line class="ln" x1="140" y1="180" x2="180" y2="130"/>
+          <line class="ln d" x1="180" y1="130" x2="80" y2="130"/>
+          <line class="ln d" x1="80" y1="130" x2="40" y2="180"/>
+          <line class="ln" x1="180" y1="130" x2="180" y2="30"/>
+          <line class="ln" x1="140" y1="180" x2="140" y2="80"/>
+          <line class="ln d" x1="80" y1="130" x2="80" y2="30"/>
+          <line class="ln gr" x1="40" y1="180" x2="40" y2="80" style="stroke-width:5"/>
+          <text class="lb gr" x="18" y="134">AA₁</text>
+          <text class="lb b" x="24" y="198">A</text>
+          <text class="lb b" x="146" y="198">B</text>
+          <text class="lb b" x="186" y="134">C</text>
+          <text class="lb b" x="60" y="124">D</text>
+          <text class="lb b" x="22" y="78">A₁</text>
+          <text class="lb b" x="146" y="78">B₁</text>
+          <text class="lb b" x="186" y="26">C₁</text>
+          <text class="lb b" x="62" y="26">D₁</text>
+          <text class="lb" x="200" y="100">AA₁ ⊥ AB，AA₁ ⊥ AD</text>
+          <text class="lb b" x="90" y="212">底面 ABCD（虚线为看不见的棱）</text>
+        </svg>
+        <p class="cap">图 28　正方体 ABCD−A₁B₁C₁D₁：侧棱 AA₁ 与底面中两条相交直线 AB、AD 都垂直，所以 AA₁ ⊥ 底面 ABCD。</p>
+      </div>
+      <div class="formula">
+        <b>判定定理</b>：a ⊥ m，a ⊥ n，m、n ⊂ α，m ∩ n = P ⇒ a ⊥ α<br>
+        <b>面面垂直判定</b>：一个平面经过另一个平面的一条垂线 ⇒ 两平面互相垂直<br>
+        <b>性质</b>：a ⊥ α，b ⊂ α ⇒ a ⊥ b
+      </div>
+      <div class="steps"><span>① 在平面内找两条相交线</span><i>→</i><span>② 证线与两线分别垂直</span><i>→</i><span>③ 指出两线相交</span><i>→</i><span>④ 下结论线面垂直</span></div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　在正方体 ABCD−A₁B₁C₁D₁ 中，求证：AA₁ ⊥ 平面 ABCD。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">正方体的侧面都是正方形，所以 AA₁ ⊥ AB，AA₁ ⊥ AD。</span>
+            <span class="step">AB、AD 是底面 ABCD 内相交于 A 的两条直线。</span>
+            <span class="step">由判定定理，AA₁ ⊥ 平面 ABCD。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>只垂直平面内一条直线，不能判定线面垂直，必须是两条相交直线。线线垂直不等于线面垂直。</div>
+    </article>
+  </section>
+
+  <section class="chapter" id="ch9">
+    <div class="chapter-band second"><span class="num">第九章</span><div><h2>统计</h2><p>3 个知识点 · 约 2 小时 · 会读图、会算平均数与方差</p></div></div>
+    <article class="topic" id="k9-1">
+      <div class="topic-head"><div class="topic-no">9.1</div><div><h3>随机抽样：抽一部分，代表全部</h3><p class="topic-sub">简单随机、系统、分层抽样 · 建议用时 20 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>想知道全校的情况，不必问每个人，抽一部分有代表性的人就行。关键是每个人被抽到的机会要一样。如果总体分成几个差别明显的“层”（如各年级），就按每层的比例抽，这叫<b>分层抽样</b>。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 225" role="img" aria-label="分层抽样示意图：各年级人数与抽取人数">
+          <text class="lb b" x="8" y="18">总体 200 人（80 : 70 : 50）</text>
+          <text class="lb b" x="8" y="46">高一 80 人</text>
+          <rect x="100" y="30" width="128" height="22" class="sf"/>
+          <text class="lb b" x="8" y="78">高二 70 人</text>
+          <rect x="100" y="62" width="112" height="22" class="sf g"/>
+          <text class="lb b" x="8" y="110">高三 50 人</text>
+          <rect x="100" y="94" width="80" height="22" class="sf gr"/>
+          <text class="lb b" x="8" y="142">抽 20 人（按 1/10）：</text>
+          <text class="lb" x="8" y="164">高一 8 人</text>
+          <g class="dot g">
+            <circle cx="104" cy="160" r="6"/><circle cx="120" cy="160" r="6"/><circle cx="136" cy="160" r="6"/><circle cx="152" cy="160" r="6"/><circle cx="168" cy="160" r="6"/><circle cx="184" cy="160" r="6"/><circle cx="200" cy="160" r="6"/><circle cx="216" cy="160" r="6"/>
+          </g>
+          <text class="lb" x="8" y="190">高二 7 人</text>
+          <g class="dot g">
+            <circle cx="104" cy="186" r="6"/><circle cx="120" cy="186" r="6"/><circle cx="136" cy="186" r="6"/><circle cx="152" cy="186" r="6"/><circle cx="168" cy="186" r="6"/><circle cx="184" cy="186" r="6"/><circle cx="200" cy="186" r="6"/>
+          </g>
+          <text class="lb" x="8" y="216">高三 5 人</text>
+          <g class="dot g">
+            <circle cx="104" cy="212" r="6"/><circle cx="120" cy="212" r="6"/><circle cx="136" cy="212" r="6"/><circle cx="152" cy="212" r="6"/><circle cx="168" cy="212" r="6"/>
+          </g>
+        </svg>
+        <p class="cap">图 29　上：三个年级的人数按比例画成长条。下：每层按 1/10 抽取，金色圆点为抽中的人。</p>
+      </div>
+      <div class="formula">
+        <b>简单随机抽样</b>：每个个体被抽到的概率都是 n / N（n 为样本量，N 为总体量）<br>
+        <b>分层抽样</b>：每层抽取人数 = 该层人数 × (样本量 ÷ 总体量)<br>
+        <b>系统抽样</b>：先把总体按顺序分成若干段，每段抽同一编号（如每 10 人抽 1 人）
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　某校 200 名学生中，高一 80 人、高二 70 人、高三 50 人。用分层抽样抽 20 人，各年级各抽多少人？</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">抽样比 = 20 / 200 = 1/10。</span>
+            <span class="step">高一抽 80 × 1/10 = 8 人，高二抽 70 × 1/10 = 7 人，高三抽 50 × 1/10 = 5 人。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>分层抽样不是“每层抽同样多”，而是“每层按比例抽”。只抽身边方便找到的人，样本会有偏差，不能代表全体。</div>
+    </article>
+    <article class="topic" id="k9-2">
+      <div class="topic-head"><div class="topic-no">9.2</div><div><h3>用样本估计总体：看图、算平均数和方差</h3><p class="topic-sub">频率分布直方图、平均数、方差 · 建议用时 40 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag hot">常考</span></div></div>
+      <div class="plain"><b>大白话：</b>直方图看“形状”，众数看“最高的一组在哪”，中位数看“正好一半在哪”，平均数看“中心”，方差看“数据散不散”。直方图里每个矩形的<b>面积</b>就是那一组的频率。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 300 245" role="img" aria-label="频率分布直方图示意图">
+            <text class="lb s" x="8" y="12">频率/组距</text>
+            <line class="ln ax" x1="50" y1="200" x2="50" y2="20"/>
+            <line class="ln ax" x1="50" y1="200" x2="290" y2="200"/>
+            <text class="lb s" x="46" y="44" text-anchor="end">0.040</text>
+            <text class="lb s" x="46" y="84" text-anchor="end">0.030</text>
+            <text class="lb s" x="46" y="124" text-anchor="end">0.020</text>
+            <text class="lb s" x="46" y="164" text-anchor="end">0.010</text>
+            <rect x="60" y="160" width="40" height="40" class="sf"/>
+            <rect x="100" y="140" width="40" height="60" class="sf"/>
+            <rect x="140" y="40" width="40" height="160" class="sf g"/>
+            <rect x="180" y="100" width="40" height="100" class="sf"/>
+            <rect x="220" y="160" width="40" height="40" class="sf"/>
+            <text class="lb s" x="80" y="154" text-anchor="middle">0.10</text>
+            <text class="lb s" x="120" y="134" text-anchor="middle">0.15</text>
+            <text class="lb s" x="160" y="34" text-anchor="middle">0.40</text>
+            <text class="lb s" x="200" y="94" text-anchor="middle">0.25</text>
+            <text class="lb s" x="240" y="154" text-anchor="middle">0.10</text>
+            <text class="lb s" x="60" y="216" text-anchor="middle">50</text>
+            <text class="lb s" x="100" y="216" text-anchor="middle">60</text>
+            <text class="lb s" x="140" y="216" text-anchor="middle">70</text>
+            <text class="lb s" x="180" y="216" text-anchor="middle">80</text>
+            <text class="lb s" x="220" y="216" text-anchor="middle">90</text>
+            <text class="lb s" x="260" y="216" text-anchor="middle">100</text>
+            <line class="ln d" x1="165" y1="30" x2="165" y2="200" style="stroke:#a97711"/>
+            <text class="lb g" x="172" y="26">中位数≈76.25</text>
+            <text class="lb s" x="150" y="238" text-anchor="middle">成绩（分）</text>
+          </svg>
+          <p class="cap">图 30　某次测试 100 个样本的成绩（示意数据）。矩形面积 = 频率；众数 = 75；中位数 ≈ 76.25。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 340 150" role="img" aria-label="两组数据的平均数与波动示意图">
+            <line class="ln ax" x1="40" y1="120" x2="330" y2="120"/>
+            <text class="lb s" x="40" y="138" text-anchor="middle">4</text>
+            <text class="lb s" x="84" y="138" text-anchor="middle">6</text>
+            <text class="lb s" x="128" y="138" text-anchor="middle">8</text>
+            <text class="lb s" x="172" y="138" text-anchor="middle">10</text>
+            <text class="lb s" x="216" y="138" text-anchor="middle">12</text>
+            <text class="lb s" x="260" y="138" text-anchor="middle">14</text>
+            <text class="lb s" x="304" y="138" text-anchor="middle">16</text>
+            <line class="ln d" x1="172" y1="40" x2="172" y2="120"/>
+            <text class="lb s" x="180" y="46">平均数 10</text>
+            <text class="lb a" x="8" y="74">甲</text>
+            <circle class="dot fill" cx="128" cy="70" r="6"/>
+            <circle class="dot fill" cx="150" cy="70" r="6"/>
+            <circle class="dot fill" cx="172" cy="70" r="6"/>
+            <circle class="dot fill" cx="194" cy="70" r="6"/>
+            <circle class="dot fill" cx="216" cy="70" r="6"/>
+            <text class="lb g" x="8" y="104">乙</text>
+            <circle class="dot g" cx="84" cy="100" r="6"/>
+            <circle class="dot g" cx="128" cy="100" r="6"/>
+            <circle class="dot g" cx="172" cy="100" r="6"/>
+            <circle class="dot g" cx="216" cy="100" r="6"/>
+            <circle class="dot g" cx="260" cy="100" r="6"/>
+            <text class="lb a" x="40" y="20">甲：s² = 2，数据集中</text>
+            <text class="lb g" x="40" y="36">乙：s² = 8，数据分散</text>
+          </svg>
+          <p class="cap">图 31　甲、乙平均数都是 10。甲的数据集中在 8—12，方差 s² = 2；乙的数据分散，方差 s² = 8，因此甲更稳定。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>众数</b>：最高矩形底边的中点<br>
+        <b>中位数</b>：把面积分成左右各 0.5 的那个数<br>
+        <b>平均数（分组）</b>：Σ(组中值 × 频率)<br>
+        <b>方差</b>：s² = [(x₁ − x̄)² + … + (xₙ − x̄)²] / n；标准差 s = √s²
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　上图中，估计众数、中位数、平均数，并求成绩不低于 80 分的频率。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">众数：最高矩形在 [70, 80)，众数约为 75。</span>
+            <span class="step">中位数：前两组频率和为 0.25，还差 0.25，在 [70, 80) 中需要 0.25 ÷ 0.04 = 6.25，所以中位数为 76.25。</span>
+            <span class="step">平均数 = 55×0.10 + 65×0.15 + 75×0.40 + 85×0.25 + 95×0.10 = 76。</span>
+            <span class="step">成绩不低于 80 分的频率 = 0.25 + 0.10 = 0.35。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 2</b>　甲的数据为 8、9、10、11、12，乙的数据为 6、8、10、12、14。求各自的方差，并比较稳定性。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">两组平均数都是 10。</span>
+            <span class="step">甲：s² = (4 + 1 + 0 + 1 + 4) / 5 = 2；乙：s² = (16 + 4 + 0 + 4 + 16) / 5 = 8。</span>
+            <span class="step">方差越小越稳定，所以甲更稳定。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>直方图的纵轴是“频率 ÷ 组距”，不是频率，读数时要乘以组距。方差的单位是原单位的平方，标准差才和原数据单位一致。</div>
+    </article>
+    <article class="topic" id="k9-3">
+      <div class="topic-head"><div class="topic-no">9.3</div><div><h3>变量的相关性：点的走势与回归直线</h3><p class="topic-sub">散点图与线性回归（了解为主） · 建议用时 25 分钟</p></div><div class="tagrow"><span class="tag must">了解</span></div></div>
+      <div class="plain"><b>大白话：</b>把两组数据画成散点图。如果点大致沿一条向上斜的线分布，叫<b>正相关</b>；向下斜，叫<b>负相关</b>。画一条最贴近这些点的直线（回归直线），就可以用它做预测。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 340 210" role="img" aria-label="散点图与回归直线示意图">
+          <line class="ln ax" x1="50" y1="190" x2="330" y2="190"/>
+          <line class="ln ax" x1="50" y1="190" x2="50" y2="10"/>
+          <text class="lb s" x="100" y="206" text-anchor="middle">1</text>
+          <text class="lb s" x="150" y="206" text-anchor="middle">2</text>
+          <text class="lb s" x="200" y="206" text-anchor="middle">3</text>
+          <text class="lb s" x="250" y="206" text-anchor="middle">4</text>
+          <text class="lb s" x="300" y="206" text-anchor="middle">5</text>
+          <text class="lb s" x="44" y="134" text-anchor="end">2</text>
+          <text class="lb s" x="44" y="74" text-anchor="end">4</text>
+          <text class="lb s" x="44" y="14" text-anchor="end">6</text>
+          <line class="ln g" x1="75" y1="137.5" x2="325" y2="2.5"/>
+          <circle class="dot fill" cx="100" cy="130" r="5"/>
+          <circle class="dot fill" cx="150" cy="100" r="5"/>
+          <circle class="dot fill" cx="200" cy="40" r="5"/>
+          <circle class="dot fill" cx="250" cy="70" r="5"/>
+          <circle class="dot fill" cx="300" cy="10" r="5"/>
+          <circle class="dot gr" cx="200" cy="70" r="5"/>
+          <text class="lb gr" x="208" y="90">样本中心 (3, 4)</text>
+          <text class="lb a" x="60" y="22">回归直线 ŷ = 0.9x + 1.3</text>
+        </svg>
+        <p class="cap">图 32　散点图：红点为样本中心 (x̄, ȳ)，回归直线一定经过这个点。直线向上倾斜，说明两个变量正相关。</p>
+      </div>
+      <div class="formula">
+        <b>回归直线</b>：ŷ = b̂x + â，其中 b̂ = Σ(xᵢ − x̄)(yᵢ − ȳ) / Σ(xᵢ − x̄)²，â = ȳ − b̂x̄<br>
+        <b>关键性质</b>：回归直线一定经过样本中心 (x̄, ȳ)<br>
+        <b>判断</b>：b̂ &gt; 0 为正相关，b̂ &lt; 0 为负相关
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　五组数据为 (1, 2)、(2, 3)、(3, 5)、(4, 4)、(5, 6)。求回归直线，并预测 x = 6 时的 ŷ。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">x̄ = 3，ȳ = 4。</span>
+            <span class="step">Σ(xᵢ − 3)(yᵢ − 4) = (−2)(−2) + (−1)(−1) + 0 + 0 + 2×2 = 9；Σ(xᵢ − 3)² = 4 + 1 + 0 + 1 + 4 = 10。</span>
+            <span class="step">b̂ = 9 / 10 = 0.9，â = 4 − 0.9 × 3 = 1.3，所以 ŷ = 0.9x + 1.3。</span>
+            <span class="step">x = 6 时，ŷ = 0.9 × 6 + 1.3 = 6.7。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>相关不等于因果。回归直线只适合在数据范围内预测，超出范围的预测可能很不可靠。</div>
+    </article>
+  </section>
+
+  <section class="chapter" id="ch10">
+    <div class="chapter-band second"><span class="num">第十章</span><div><h2>概率</h2><p>5 个知识点 · 约 3 小时 · 先学会数清所有结果，再算概率</p></div></div>
+    <article class="topic" id="k10-1">
+      <div class="topic-head"><div class="topic-no">10.1</div><div><h3>随机事件：并、交、互斥、对立</h3><p class="topic-sub">事件的关系与运算 · 建议用时 25 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>掷一次骰子，“点数是偶数”“点数大于 4”都是事件。事件之间有四种常见关系：<b>并</b>（至少一个发生）、<b>交</b>（同时发生）、<b>互斥</b>（不能同时发生）、<b>对立</b>（一个不发生，另一个就一定发生）。用圈图（Venn 图）最直观。</div>
+      <div class="grid2">
+        <div class="diagram">
+          <svg viewBox="0 0 170 150" role="img" aria-label="互斥事件的圈图">
+            <rect x="8" y="8" width="154" height="124" rx="6" class="box"/>
+            <circle cx="50" cy="70" r="28" class="sf"/>
+            <circle cx="120" cy="70" r="28" class="sf g"/>
+            <text class="lb b" x="42" y="75">A</text>
+            <text class="lb b" x="112" y="75">B</text>
+            <text class="lb s" x="16" y="26">Ω</text>
+          </svg>
+          <p class="cap">图 33　互斥：A、B 两圈不相交，A 与 B 不能同时发生。</p>
+        </div>
+        <div class="diagram">
+          <svg viewBox="0 0 170 150" role="img" aria-label="对立事件的圈图">
+            <rect x="8" y="8" width="154" height="124" rx="6" class="box"/>
+            <circle cx="80" cy="70" r="44" class="sf"/>
+            <text class="lb b" x="74" y="75">A</text>
+            <text class="lb gr" x="122" y="104">Ā</text>
+            <text class="lb s" x="16" y="26">Ω</text>
+          </svg>
+          <p class="cap">图 34　对立：Ā 是圈外的部分。A 与 Ā 互斥，且合起来就是全部结果 Ω。</p>
+        </div>
+      </div>
+      <div class="formula">
+        <b>样本空间 Ω</b>：所有可能结果组成的集合<br>
+        <b>并 A∪B</b>：A 或 B 至少一个发生；<b>交 A∩B</b>：A 与 B 同时发生<br>
+        <b>互斥</b>：A∩B = ∅；<b>对立</b>：A∩B = ∅ 且 A∪B = Ω，记作 Ā
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　掷一颗骰子，A = {2, 4, 6}（点数为偶数），B = {5, 6}（点数大于 4）。求 A∩B、A∪B，并写出 A 的对立事件。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">A∩B = {6}；A∪B = {2, 4, 5, 6}。</span>
+            <span class="step">A 的对立事件 Ā = {1, 3, 5}（点数为奇数）。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>互斥不一定对立。掷骰子时“点数是 1”和“点数是 2”互斥，但不对立，因为还有 3 到 6 的情况。</div>
+    </article>
+    <article class="topic" id="k10-2">
+      <div class="topic-head"><div class="topic-no">10.2</div><div><h3>古典概型：数清结果，再相除</h3><p class="topic-sub">等可能事件的概率 · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag hot">常考</span></div></div>
+      <div class="plain"><b>大白话：</b>如果每种结果出现的机会相同，那么概率 = 你关心的结果个数 ÷ 所有结果个数。难点在于“一个不漏地数清楚”。下图列出了掷两颗骰子的全部 36 种结果，格子里的数是两颗点数之和，金色的是和为 7 的 6 种。</div>
+      <div class="diagram">
+        <svg id="dice" viewBox="0 0 320 280" role="img" aria-label="掷两颗骰子的 36 种结果及点数之和"></svg>
+        <p class="cap">图 35　横向是第二颗骰子的点数，纵向是第一颗的点数，格子中是点数之和。和为 7 的有 6 个，概率为 6/36 = 1/6。</p>
+      </div>
+      <div class="formula">
+        <b>古典概型</b>：结果有限，且每个结果出现的机会均等<br>
+        <b>概率公式</b>：P(A) = 事件 A 包含的结果数 ÷ 所有结果数<br>
+        <b>组合数</b>：C(n, k) 表示从 n 个中取 k 个的取法数
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　掷两颗骰子，点数之和为 7 的概率是多少？</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">所有结果 6 × 6 = 36 种，和为 7 的有 6 种。</span>
+            <span class="step">P = 6 / 36 = 1/6。</span>
+          </div>
+        </details>
+      </div>
+      <div class="example">
+        <p class="q"><b>例 2</b>　袋中有 3 个红球、2 个白球，任取 2 个，求两个都是红球的概率。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">总取法 C(5, 2) = 10，两个都红的取法 C(3, 2) = 3。</span>
+            <span class="step">P = 3 / 10。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>先检查“机会是否均等”。“两个球颜色相同”只有 2 种结果，但它们的机会并不相等，不能直接算 1/2。</div>
+    </article>
+    <article class="topic" id="k10-3">
+      <div class="topic-head"><div class="topic-no">10.3</div><div><h3>概率的基本性质：把概率看成一根长 1 的棒</h3><p class="topic-sub">互斥事件与对立事件的概率 · 建议用时 25 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>把“全部可能”看成一根长度为 1 的棒子。每个事件占一段，互斥事件的段互不重叠，所以加起来就是它们并的概率。对立事件的两段合起来正好是整根棒子。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 360 120" role="img" aria-label="概率条形图">
+          <path d="M30,44 L30,38 L270,38 L270,44" fill="none" stroke="#6b3f8c" stroke-width="1.6"/>
+          <text class="lb a" x="150" y="30" text-anchor="middle">甲不输 = 甲胜 + 和棋 = 0.8</text>
+          <rect x="30" y="50" width="90" height="44" class="sf"/>
+          <rect x="120" y="50" width="150" height="44" class="sf g"/>
+          <rect x="270" y="50" width="60" height="44" class="sf c"/>
+          <text class="lb b" x="75" y="78" text-anchor="middle">甲胜 0.3</text>
+          <text class="lb b" x="195" y="78" text-anchor="middle">和棋 0.5</text>
+          <text class="lb b" x="300" y="78" text-anchor="middle">甲负 0.2</text>
+          <text class="lb s" x="30" y="112">0</text>
+          <text class="lb s" x="330" y="112" text-anchor="end">1</text>
+        </svg>
+        <p class="cap">图 36　甲与乙下棋的三种结果：甲胜 0.3，和棋 0.5，甲负 0.2，合计为 1。</p>
+      </div>
+      <div class="formula">
+        <b>范围</b>：0 ≤ P(A) ≤ 1，P(Ω) = 1，P(∅) = 0<br>
+        <b>互斥事件</b>：P(A ∪ B) = P(A) + P(B)<br>
+        <b>对立事件</b>：P(Ā) = 1 − P(A)
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　甲、乙下棋，甲胜的概率是 0.3，和棋的概率是 0.5。求甲不输的概率和甲输的概率。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">甲胜与和棋互斥，甲不输 = 甲胜 ∪ 和棋，P = 0.3 + 0.5 = 0.8。</span>
+            <span class="step">甲输与甲不输互为对立，P = 1 − 0.8 = 0.2。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>用 P(A ∪ B) = P(A) + P(B) 之前，必须先确认 A、B 互斥。求“至少一个发生”时，常先算对立事件更快。</div>
+    </article>
+    <article class="topic" id="k10-4">
+      <div class="topic-head"><div class="topic-no">10.4</div><div><h3>相互独立事件：互不影响，概率相乘</h3><p class="topic-sub">事件的相互独立性 · 建议用时 30 分钟</p></div><div class="tagrow"><span class="tag must">必会</span><span class="tag exam">易丢分</span></div></div>
+      <div class="plain"><b>大白话：</b>甲投篮进不进，不影响乙投篮进不进，这两件事就“相互独立”。这时两件事都发生的概率等于两个概率相乘。树状图能把所有结果一个个列出来。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 430 200" role="img" aria-label="甲乙投篮的树状图">
+          <line class="ln" x1="30" y1="100" x2="130" y2="50"/>
+          <line class="ln" x1="30" y1="100" x2="130" y2="150"/>
+          <text class="lb a" x="62" y="66">0.6</text>
+          <text class="lb a" x="62" y="140">0.4</text>
+          <text class="lb b" x="100" y="36" text-anchor="end">甲成功</text>
+          <text class="lb b" x="100" y="168" text-anchor="end">甲失败</text>
+          <line class="ln" x1="130" y1="50" x2="240" y2="30"/>
+          <line class="ln" x1="130" y1="50" x2="240" y2="70"/>
+          <line class="ln" x1="130" y1="150" x2="240" y2="130"/>
+          <line class="ln" x1="130" y1="150" x2="240" y2="170"/>
+          <text class="lb g" x="180" y="30">0.5</text>
+          <text class="lb g" x="180" y="82">0.5</text>
+          <text class="lb g" x="180" y="128">0.5</text>
+          <text class="lb g" x="180" y="182">0.5</text>
+          <circle class="dot" cx="30" cy="100" r="4"/>
+          <circle class="dot" cx="130" cy="50" r="4"/>
+          <circle class="dot" cx="130" cy="150" r="4"/>
+          <text class="lb b" x="248" y="34">乙成功</text>
+          <text class="lb b" x="248" y="74">乙失败</text>
+          <text class="lb b" x="248" y="134">乙成功</text>
+          <text class="lb b" x="248" y="174">乙失败</text>
+          <text class="lb a" x="326" y="34">都成功 0.3</text>
+          <text class="lb a" x="326" y="74">甲成乙败 0.3</text>
+          <text class="lb a" x="326" y="134">甲败乙成 0.2</text>
+          <text class="lb a" x="326" y="174">都失败 0.2</text>
+        </svg>
+        <p class="cap">图 37　树状图：沿着路径把概率相乘。甲成功 0.6，乙成功 0.5，两者独立，所以都成功 0.6 × 0.5 = 0.3。四条路径的概率之和为 1。</p>
+      </div>
+      <div class="formula">
+        <b>独立事件</b>：P(AB) = P(A) · P(B)<br>
+        <b>至少一个发生</b>：1 − P(Ā) · P(B̄)（两个都不发生的对立）<br>
+        <b>恰好一个发生</b>：P(A) · P(B̄) + P(Ā) · P(B)
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　甲投中的概率为 0.6，乙投中的概率为 0.5，两人各投一次且相互独立。求 (1) 两人都投中的概率；(2) 至少一人投中的概率；(3) 恰好一人投中的概率。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">(1) 0.6 × 0.5 = 0.3。</span>
+            <span class="step">(2) 1 − 0.4 × 0.5 = 0.8。</span>
+            <span class="step">(3) 0.6 × 0.5 + 0.4 × 0.5 = 0.3 + 0.2 = 0.5。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>互斥不等于独立。互斥的两件事（如“正面”与“反面”）一件发生，另一件就不可能发生，它们通常不独立。判断独立要看“一件事是否影响另一件”。</div>
+    </article>
+    <article class="topic" id="k10-5">
+      <div class="topic-head"><div class="topic-no">10.5</div><div><h3>频率与概率：多做几次，结果会稳定</h3><p class="topic-sub">用频率估计概率 · 建议用时 20 分钟</p></div><div class="tagrow"><span class="tag must">必会</span></div></div>
+      <div class="plain"><b>大白话：</b>掷一枚硬币，一次结果是随机的；但掷很多次，正面所占的比例会越来越稳定在 0.5 附近。这个稳定的数就是概率。我们用“做很多次试验得到的频率”去估计概率。</div>
+      <div class="diagram">
+        <svg viewBox="0 0 350 240" role="img" aria-label="试验次数增加时频率趋于稳定的示意图">
+          <line class="ln ax" x1="40" y1="20" x2="40" y2="200"/>
+          <line class="ln ax" x1="40" y1="200" x2="335" y2="200"/>
+          <text class="lb s" x="34" y="84" text-anchor="end">0.7</text>
+          <text class="lb s" x="34" y="164" text-anchor="end">0.5</text>
+          <text class="lb s" x="34" y="204" text-anchor="end">0.4</text>
+          <line class="ln d" x1="40" y1="160" x2="335" y2="160" style="stroke:#a97711"/>
+          <polyline class="ln" points="60,80 110,176 160,152 210,162.4 260,158.8 310,160.8" fill="none"/>
+          <circle class="dot fill" cx="60" cy="80" r="4.5"/>
+          <circle class="dot fill" cx="110" cy="176" r="4.5"/>
+          <circle class="dot fill" cx="160" cy="152" r="4.5"/>
+          <circle class="dot fill" cx="210" cy="162.4" r="4.5"/>
+          <circle class="dot fill" cx="260" cy="158.8" r="4.5"/>
+          <circle class="dot fill" cx="310" cy="160.8" r="4.5"/>
+          <text class="lb s" x="60" y="70" text-anchor="middle">0.70</text>
+          <text class="lb s" x="110" y="192" text-anchor="middle">0.46</text>
+          <text class="lb s" x="160" y="142" text-anchor="middle">0.52</text>
+          <text class="lb s" x="210" y="180" text-anchor="middle">0.49</text>
+          <text class="lb s" x="260" y="148" text-anchor="middle">0.50</text>
+          <text class="lb s" x="310" y="150" text-anchor="middle">0.50</text>
+          <text class="lb s" x="60" y="218" text-anchor="middle">10</text>
+          <text class="lb s" x="110" y="218" text-anchor="middle">50</text>
+          <text class="lb s" x="160" y="218" text-anchor="middle">100</text>
+          <text class="lb s" x="210" y="218" text-anchor="middle">500</text>
+          <text class="lb s" x="260" y="218" text-anchor="middle">1000</text>
+          <text class="lb s" x="310" y="218" text-anchor="middle">2000</text>
+          <text class="lb s" x="180" y="236" text-anchor="middle">试验次数 n</text>
+          <text class="lb s" x="8" y="14">频率 m/n</text>
+        </svg>
+        <p class="cap">图 38　掷硬币“正面朝上”的频率（示意数据）。次数越少波动越大；次数越多，频率越接近金色虚线 0.5。</p>
+      </div>
+      <div class="formula">
+        <b>频率</b>：n 次试验中事件 A 发生了 m 次，频率 = m / n<br>
+        <b>用频率估计概率</b>：试验次数越多，频率越稳定，P(A) ≈ m / n
+      </div>
+      <div class="example">
+        <p class="q"><b>例 1</b>　某种种子做发芽试验，取 1000 粒，其中 920 粒发芽。估计这种种子的发芽概率。</p>
+        <details class="qa"><summary>看解析</summary>
+          <div class="ans">
+            <span class="step">频率 = 920 / 1000 = 0.92，所以发芽概率约为 0.92。</span>
+          </div>
+        </details>
+      </div>
+      <div class="pitfall"><strong>易错：</strong>试验次数少时，频率很不稳定，不能用来估计概率。频率会随试验变化，概率是一个固定的数。</div>
+    </article>
+  </section>
+
+  <section id="cheat" class="card">
+    <h2>考前速查</h2>
+    <p class="lead">考前只看这一张表，每一行都对应前面一个知识点。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>知识点</th><th>关键式子</th><th>最常见的错</th></tr></thead>
+        <tbody>
+          <tr><td>向量加减</td><td>AB + BC = AC；AB − AC = CB</td><td>减法没有共起点</td></tr>
+          <tr><td>数量积</td><td>a·b = |a||b|cosθ = x₁x₂ + y₁y₂</td><td>结果当成了向量</td></tr>
+          <tr><td>正弦定理</td><td>a / sinA = 2R</td><td>SSA 忘记检查两解</td></tr>
+          <tr><td>余弦定理</td><td>c² = a² + b² − 2ab·cosC</td><td>角不是夹在两边之间的角</td></tr>
+          <tr><td>复数</td><td>i² = −1；z̄ = a − bi；|z| = √(a² + b²)</td><td>复数之间比大小</td></tr>
+          <tr><td>圆锥</td><td>V = ⅓πr²h；侧面积 = πrl；l² = r² + h²</td><td>把母线当成高</td></tr>
+          <tr><td>直观图</td><td>面积 × √2 / 4；竖直长度减半</td><td>竖直方向也没减半</td></tr>
+          <tr><td>直方图</td><td>纵轴 = 频率 ÷ 组距；面积 = 频率</td><td>把纵轴当成频率</td></tr>
+          <tr><td>概率</td><td>P(A∪B) = P(A) + P(B)（互斥）；P(Ā) = 1 − P(A)</td><td>没确认互斥就相加</td></tr>
+          <tr><td>独立事件</td><td>P(AB) = P(A)P(B)</td><td>把互斥当成独立</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="quiz" class="card">
+    <h2>末尾自测（8 题）</h2>
+    <p class="lead">先不看答案独立做完，再点开解析对照。全部做对，说明这份课件的基础已经过关。</p>
+    <div class="quiz">
+      <ol>
+        <li>化简：AB − CB。</li>
+        <li>已知 |a| = 3，|b| = 2，a·b = 3，求 a 与 b 的夹角。</li>
+        <li>△ABC 中，a = 3，b = 4，C = 60°，求 c。</li>
+        <li>计算：(1 + i)²。</li>
+        <li>正方体的表面积为 24，求它的体积。</li>
+        <li>数据 2、4、6 的方差是多少？</li>
+        <li>事件 A、B 相互独立，P(A) = 0.3，P(B) = 0.4，求 P(A ∪ B)。</li>
+        <li>△ABC 中，A = 60°，B = 45°，a = √3，求 b。</li>
+      </ol>
+    </div>
+    <details class="qa"><summary>查看答案</summary>
+      <div class="ans">
+        <span class="step">1. AB − CB = AB + BC = AC。</span>
+        <span class="step">2. cosθ = a·b / (|a||b|) = 3 / 6 = ½，夹角为 60°。</span>
+        <span class="step">3. c² = 9 + 16 − 2 × 3 × 4 × ½ = 13，c = √13。</span>
+        <span class="step">4. (1 + i)² = 1 + 2i + i² = 2i。</span>
+        <span class="step">5. 6a² = 24，a = 2，体积 V = 8。</span>
+        <span class="step">6. 平均数为 4，方差 = [(2 − 4)² + 0 + (6 − 4)²] / 3 = 8/3。</span>
+        <span class="step">7. P(AB) = 0.3 × 0.4 = 0.12，P(A ∪ B) = 0.3 + 0.4 − 0.12 = 0.58。</span>
+        <span class="step">8. 由正弦定理 b = a·sinB / sinA = √3 × (√2/2) / (√3/2) = √2。</span>
+      </div>
+    </details>
+  </section>
+
+  <div class="plain"><b>最后说一句：</b>图看懂了，公式就有了来路；每个知识点的“易错”都做过一次，丢分就会少很多。慢一点没关系，别停下。</div>
+
+  </main>
+
+  <footer>
+    <p>菏泽一中 · 高一下学期数学自学课件（图示版）　|　教材：人教 A 版《普通高中教科书·数学》必修第二册</p>
+    <p style="margin-top:.35rem">目标得分 80/100　·　仅供自学梳理，具体以教材与老师要求为准</p>
+    <p style="margin-top:.35rem"><a href="index.html">← 返回课件首页</a></p>
+  </footer>
+
+<script>
+(function () {
+  function setDetailsOpen(open) {
+    document.querySelectorAll("details").forEach(function (d) {
+      if (open) {
+        if (!("wasOpen" in d.dataset)) d.dataset.wasOpen = d.open ? "1" : "0";
+        d.open = true;
+      } else if ("wasOpen" in d.dataset) {
+        d.open = d.dataset.wasOpen === "1";
+        delete d.dataset.wasOpen;
+      }
+    });
+  }
+  window.addEventListener("beforeprint", function () { setDetailsOpen(true); });
+  window.addEventListener("afterprint", function () { setDetailsOpen(false); });
+})();
+(function () {
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll(".view-switch [data-view]");
+  function sync() {
+    var isA4 = root.classList.contains("a4");
+    buttons.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", String((btn.getAttribute("data-view") === "a4") === isA4));
+    });
+  }
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var isA4 = btn.getAttribute("data-view") === "a4";
+      root.classList.toggle("a4", isA4);
+      try {
+        localStorage.setItem("hs-view", isA4 ? "a4" : "wide");
+        var url = new URL(location.href);
+        url.searchParams.set("view", isA4 ? "a4" : "wide");
+        history.replaceState(null, "", url);
+      } catch (err) {}
+      sync();
+    });
+  });
+  sync();
+})();
+(function () {
+  var ns = "http://www.w3.org/2000/svg";
+  var lamInput = document.getElementById("lam");
+  if (lamInput) {
+    var lamVec = document.getElementById("lamvec");
+    var lamLabel = document.getElementById("lamlb");
+    var lamValue = document.getElementById("lamval");
+    var lamText = document.getElementById("lamtxt");
+    var updateLam = function () {
+      var k = parseFloat(lamInput.value);
+      var endX = 130 + 50 * k;
+      lamVec.setAttribute("x2", endX);
+      lamLabel.setAttribute("x", k >= 0 ? endX + 8 : endX - 34);
+      lamValue.textContent = k;
+      lamText.textContent = k > 0 ? "λ > 0：λa 与 a 同向，长度是 a 的 " + k + " 倍"
+        : (k < 0 ? "λ < 0：λa 与 a 反向，长度是 a 的 " + Math.abs(k) + " 倍" : "λ = 0：λa 是零向量");
+    };
+    lamInput.addEventListener("input", updateLam);
+    updateLam();
+  }
+  var cxSvg = document.getElementById("cxsvg");
+  if (cxSvg) {
+    for (var step = -4; step <= 4; step++) {
+      if (step === 0) continue;
+      var vline = document.createElementNS(ns, "line");
+      vline.setAttribute("x1", 180 + 22 * step); vline.setAttribute("x2", 180 + 22 * step);
+      vline.setAttribute("y1", 10); vline.setAttribute("y2", 220);
+      vline.setAttribute("class", "ln gl");
+      cxSvg.insertBefore(vline, cxSvg.firstChild);
+      var hline = document.createElementNS(ns, "line");
+      hline.setAttribute("x1", 20); hline.setAttribute("x2", 340);
+      hline.setAttribute("y1", 115 - 22 * step); hline.setAttribute("y2", 115 - 22 * step);
+      hline.setAttribute("class", "ln gl");
+      cxSvg.insertBefore(hline, cxSvg.firstChild);
+    }
+    var reInput = document.getElementById("ra");
+    var imInput = document.getElementById("rb");
+    var fmt = function (re, im) { return re + (im < 0 ? "−" : "+") + Math.abs(im) + "i"; };
+    var updateComplex = function () {
+      var re = parseFloat(reInput.value);
+      var im = parseFloat(imInput.value);
+      var px = 180 + 22 * re, py = 115 - 22 * im, pyConj = 115 + 22 * im;
+      document.getElementById("zline").setAttribute("x2", px);
+      document.getElementById("zline").setAttribute("y2", py);
+      document.getElementById("cline").setAttribute("x2", px);
+      document.getElementById("cline").setAttribute("y2", pyConj);
+      document.getElementById("zpt").setAttribute("cx", px);
+      document.getElementById("zpt").setAttribute("cy", py);
+      document.getElementById("cpt").setAttribute("cx", px);
+      document.getElementById("cpt").setAttribute("cy", pyConj);
+      var zlabel = document.getElementById("zlb"), clabel = document.getElementById("clb");
+      zlabel.setAttribute("x", px + 8); zlabel.setAttribute("y", py - 8);
+      clabel.setAttribute("x", px + 8); clabel.setAttribute("y", pyConj + 16);
+      zlabel.textContent = "z = " + fmt(re, im);
+      clabel.textContent = "z̄ = " + fmt(re, -im);
+      var modSq = re * re + im * im;
+      document.getElementById("cxout").textContent = "z = " + fmt(re, im) + "　　z̄ = " + fmt(re, -im) + "　　|z| = √" + modSq + " ≈ " + Math.sqrt(modSq).toFixed(2);
+    };
+    reInput.addEventListener("input", updateComplex);
+    imInput.addEventListener("input", updateComplex);
+    updateComplex();
+  }
+  var diceSvg = document.getElementById("dice");
+  if (diceSvg) {
+    var makeEl = function (tag, attrs, text) {
+      var node = document.createElementNS(ns, tag);
+      Object.keys(attrs).forEach(function (key) { node.setAttribute(key, attrs[key]); });
+      if (text !== undefined) node.textContent = text;
+      diceSvg.appendChild(node);
+      return node;
+    };
+    for (var col = 1; col <= 6; col++) {
+      makeEl("text", { x: 60 + 40 * (col - 1) + 20, y: 22, "text-anchor": "middle", "class": "lb b" }, String(col));
+    }
+    for (var rowNo = 1; rowNo <= 6; rowNo++) {
+      makeEl("text", { x: 48, y: 30 + 40 * (rowNo - 1) + 25, "text-anchor": "middle", "class": "lb b" }, String(rowNo));
+      for (var colNo = 1; colNo <= 6; colNo++) {
+        var cellX = 60 + 40 * (colNo - 1), cellY = 30 + 40 * (rowNo - 1);
+        makeEl("rect", { x: cellX + 2, y: cellY + 2, width: 36, height: 36, rx: 4, "class": rowNo + colNo === 7 ? "cell hit" : "cell" });
+        makeEl("text", { x: cellX + 20, y: cellY + 25, "text-anchor": "middle", "class": rowNo + colNo === 7 ? "lb g" : "lb" }, String(rowNo + colNo));
+      }
+    }
+  }
+})();
+</script>
+</body>
+</html>
