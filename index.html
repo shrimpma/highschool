@@ -95,8 +95,8 @@
       radial-gradient(ellipse at 8% -5%, rgba(103,80,164,.10), transparent 44%),
       radial-gradient(ellipse at 92% 0%, rgba(125,82,96,.08), transparent 40%),
       linear-gradient(180deg, var(--md-surface-container-low) 0%, var(--md-surface) 48%, var(--md-surface-container-low) 100%);
-    line-height: 1.6;
-    font-size: 14px;
+    line-height: 1.45;
+    font-size: 13.5px;
     letter-spacing: .01em;
     min-height: 100vh;
   }
@@ -110,151 +110,115 @@
     box-shadow: var(--md-elev-0);
   }
   .topbar-inner {
-    max-width: 1440px; margin: 0 auto; padding: .5rem 1rem;
-    display: flex; flex-wrap: wrap; gap: .5rem; align-items: center;
+    max-width: 1440px; margin: 0 auto; padding: .38rem .9rem;
+    display: flex; flex-wrap: wrap; gap: .45rem; align-items: center;
     justify-content: space-between;
   }
-  .brand { font-weight: 700; letter-spacing: .01em; font-size: 1rem; }
-  .brand small { color: var(--md-primary); font-weight: 500; margin-left: .45rem; font-size: .8em; }
+  .brand { font-weight: 700; letter-spacing: .01em; font-size: .95rem; }
+  .brand small { color: var(--md-primary); font-weight: 500; margin-left: .4rem; font-size: .8em; }
   .badge {
     background: var(--md-primary-container); color: var(--md-on-primary-container);
-    font-size: .74rem; font-weight: 700;
-    padding: .28rem .7rem; border-radius: var(--md-shape-full); white-space: nowrap;
+    font-size: .72rem; font-weight: 700;
+    padding: .2rem .6rem; border-radius: var(--md-shape-full); white-space: nowrap;
   }
 
-  .wrap { max-width: 1440px; margin: 0 auto; padding: 1.1rem 1rem 2.4rem; }
+  .wrap { max-width: 1440px; margin: 0 auto; padding: .65rem .9rem 1.4rem; }
 
   .hero {
     background: linear-gradient(135deg, #21005d 0%, #4b3c95 52%, #6750a4 100%);
     color: var(--md-on-primary);
-    border-radius: var(--md-shape-xl);
-    padding: 1.3rem 1.4rem 1.35rem;
-    margin-bottom: 1rem; position: relative; overflow: hidden;
+    border-radius: var(--md-shape-lg);
+    padding: .65rem 1rem;
+    margin-bottom: .75rem; position: relative; overflow: hidden;
     box-shadow: var(--md-elev-1);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .55rem 1rem;
   }
   .hero::after {
     content: ""; position: absolute; right: -60px; top: -70px;
-    width: 260px; height: 260px; border-radius: 50%;
-    background: radial-gradient(circle, rgba(208,188,255,.28), transparent 70%);
+    width: 220px; height: 220px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(208,188,255,.26), transparent 70%);
     pointer-events: none;
   }
-  .hero .k {
-    color: var(--md-inverse-primary); font-size: .82rem; letter-spacing: .14em;
-    margin-bottom: .4rem; font-family: var(--mono);
-  }
+  .hero-main { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .75rem; }
   .hero h1 {
-    font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.22;
-    margin-bottom: .45rem; position: relative; z-index: 1; font-weight: 600;
-    letter-spacing: .01em;
+    font-size: 1.15rem; line-height: 1.25; font-weight: 700; letter-spacing: .01em;
   }
-  .hero p {
-    color: #eaddff; max-width: 42rem; position: relative; z-index: 1;
-    font-size: .88rem;
-  }
-  .stats {
-    display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .85rem;
-    position: relative; z-index: 1;
-  }
-  .stat {
-    background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.18);
-    padding: .24rem .62rem; border-radius: var(--md-shape-sm); font-size: .78rem; color: #eadfff;
-  }
-  .stat b { color: #fff; font-weight: 800; margin-right: .2rem; }
+  .hero p { color: #eaddff; font-size: .8rem; }
   .term-nav {
-    display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .8rem;
-    position: relative; z-index: 1;
+    display: flex; flex-wrap: wrap; gap: .35rem; position: relative; z-index: 1;
   }
   .term-nav a {
-    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.24);
-    color: #fff; padding: .3rem .74rem; border-radius: var(--md-shape-full);
-    font-size: .78rem; font-weight: 700; transition: background .15s;
+    background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.24);
+    color: #fff; padding: .2rem .6rem; border-radius: var(--md-shape-full);
+    font-size: .74rem; font-weight: 600; transition: background .15s;
   }
-  .term-nav a:hover { background: rgba(255,255,255,.24); }
+  .term-nav a:hover { background: rgba(255,255,255,.26); }
 
-  section[id] { scroll-margin-top: 72px; }
+  section[id] { scroll-margin-top: 56px; }
   .sem-head {
-    display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
-    gap: .5rem; margin-bottom: .15rem;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: .4rem; margin: 0 0 .4rem;
+    padding-bottom: .22rem; border-bottom: 2px solid var(--md-primary);
   }
-  .sem-head h2 { margin: .2rem 0 .2rem; }
+  .sem-head h2 { margin: 0; border: 0; padding: 0; font-size: 1rem; font-weight: 700; }
   .sem-count {
-    font-family: var(--mono); font-size: .74rem; font-weight: 700;
+    font-family: var(--mono); font-size: .7rem; font-weight: 700;
     color: var(--md-on-secondary-container); background: var(--md-secondary-container);
-    padding: .18rem .58rem; border-radius: var(--md-shape-full); white-space: nowrap;
+    padding: .12rem .5rem; border-radius: var(--md-shape-full); white-space: nowrap;
   }
-  .sem-count.t2 {
-    color: var(--chem); background: var(--chem-soft);
-  }
-  h2 {
-    font-size: 1.15rem; font-weight: 600;
-    color: var(--md-on-surface);
-    border-bottom: 3px solid var(--md-primary);
-    display: inline-block; padding-bottom: .28rem; margin: .2rem 0 .65rem;
-    letter-spacing: .01em;
-  }
-  .lead { color: var(--md-on-surface-variant); margin-bottom: .75rem; font-size: .88rem; }
+  .sem-count.t2 { color: var(--chem); background: var(--chem-soft); }
+  .sem-count.t3 { color: var(--study); background: var(--study-soft); }
 
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(252px, 1fr));
-    gap: .7rem;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: .42rem .55rem;
   }
-  .grid.single { grid-template-columns: 1fr; }
-  .grid.single .card .desc { max-width: 52rem; }
 
   .card {
-    display: flex; flex-direction: column;
+    display: flex; align-items: center; justify-content: space-between; gap: .6rem;
     background: var(--md-surface-container-low);
     border: 1px solid var(--md-outline-variant);
-    border-radius: var(--md-shape-md);
-    padding: .85rem .95rem .95rem;
-    box-shadow: var(--md-elev-1);
-    transition: border-color .18s, box-shadow .18s, transform .18s;
+    border-radius: var(--md-shape-sm);
+    padding: .48rem .68rem .48rem .78rem;
+    box-shadow: none;
+    transition: border-color .15s, background .15s, box-shadow .15s;
     position: relative; overflow: hidden;
   }
   .card::before {
-    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3.5px;
     background: var(--subj);
   }
   .card:hover {
     border-color: var(--subj);
-    box-shadow: var(--md-elev-2);
-    transform: translateY(-2px);
+    background: var(--md-surface-container-lowest);
+    box-shadow: var(--md-elev-0);
   }
-  .card:hover .go { background: var(--subj); color: #fff; }
-
-  .card-top {
-    display: flex; align-items: flex-start; justify-content: space-between;
-    gap: .5rem; margin-bottom: .35rem;
+  .card-body { min-width: 0; flex: 1; }
+  .card-head {
+    display: flex; align-items: center; gap: .4rem;
+    min-width: 0; margin-bottom: .1rem;
   }
   .subj-tag {
-    font-family: var(--mono); font-size: .72rem; font-weight: 700;
+    flex: none;
+    font-family: var(--mono); font-size: .68rem; font-weight: 700;
     color: var(--subj); background: var(--subj-soft);
-    padding: .16rem .46rem; border-radius: var(--md-shape-sm); letter-spacing: .04em;
+    padding: .08rem .38rem; border-radius: var(--md-shape-xs); letter-spacing: .02em;
   }
-  .edition { font-size: .72rem; color: var(--md-on-surface-variant); white-space: nowrap; }
   .card h3 {
-    font-size: 1rem; line-height: 1.32; font-weight: 600;
-    margin-bottom: .28rem; color: var(--md-on-surface);
+    font-size: .88rem; line-height: 1.3; font-weight: 600;
+    color: var(--md-on-surface);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
   .card .desc {
-    color: var(--md-on-surface-variant); font-size: .84rem; flex: 1; margin-bottom: .6rem;
+    color: var(--md-on-surface-variant); font-size: .76rem; line-height: 1.32;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
-  .meta { display: flex; flex-wrap: wrap; gap: .3rem; margin-bottom: .65rem; }
-  .meta span {
-    font-size: .72rem; color: var(--md-on-surface-variant);
-    background: var(--md-surface-container-highest); border: 1px solid var(--md-outline-variant);
-    padding: .14rem .42rem; border-radius: var(--md-shape-sm);
+  .arrow {
+    flex: none; font-size: .85rem; font-weight: 700;
+    color: var(--subj); opacity: .72; transition: transform .15s, opacity .15s;
   }
-  .go {
-    display: inline-flex; align-items: center; gap: .35rem;
-    align-self: flex-start;
-    font-size: .8rem; font-weight: 700;
-    color: var(--subj); background: var(--subj-soft);
-    padding: .34rem .72rem; border-radius: var(--md-shape-full);
-    transition: background .15s, color .15s;
-  }
-  .go::after { content: "→"; }
+  .card:hover .arrow { opacity: 1; transform: translateX(2px); }
 
   .card.math { --subj: var(--math); --subj-soft: var(--math-soft); }
   .card.math2 { --subj: var(--math2); --subj-soft: var(--math2-soft); }
@@ -266,13 +230,13 @@
   .card.tool { --subj: var(--tool); --subj-soft: var(--tool-soft); }
   .card.univ { --subj: var(--md-tertiary); --subj-soft: var(--md-tertiary-container); }
 
-  .extra { margin-top: 1.15rem; }
+  .extra { margin-top: .85rem; }
 
   .group-label {
     grid-column: 1 / -1;
-    font-size: .78rem; font-weight: 700; color: var(--md-on-surface-variant);
-    letter-spacing: .08em; margin-top: .25rem;
-    padding-bottom: .3rem; border-bottom: 1px solid var(--md-outline-variant);
+    font-size: .72rem; font-weight: 700; color: var(--md-on-surface-variant);
+    letter-spacing: .06em; margin-top: .2rem;
+    padding: .1rem 0 .12rem; border-bottom: 1px dashed var(--md-outline-variant);
   }
   .group-label:first-child { margin-top: 0; }
   .group-label.math { color: var(--math); border-bottom-color: var(--math); }
@@ -281,13 +245,14 @@
   .group-label.bio { color: var(--bio); border-bottom-color: var(--bio); }
 
   footer {
-    text-align: center; color: var(--md-on-surface-variant); font-size: .8rem;
-    margin-top: 1.4rem; padding-top: .9rem; border-top: 1px solid var(--md-outline-variant);
+    text-align: center; color: var(--md-on-surface-variant); font-size: .74rem;
+    margin-top: 1rem; padding-top: .6rem; border-top: 1px solid var(--md-outline-variant);
   }
 
   @media (max-width: 640px) {
-    .hero { padding: 1.3rem 1.1rem; }
+    .hero { padding: .6rem .8rem; }
     .grid { grid-template-columns: 1fr; }
+    .card h3, .card .desc { white-space: normal; }
   }
 
   .view-switch {
@@ -298,17 +263,15 @@
   .view-switch button {
     appearance: none; background: transparent; color: var(--md-on-surface-variant);
     border: 0; cursor: pointer; font-family: inherit;
-    font-size: .75rem; font-weight: 700; padding: .3rem .72rem; white-space: nowrap;
-    letter-spacing: .01em;
+    font-size: .72rem; font-weight: 700; padding: .22rem .6rem; white-space: nowrap;
   }
   html:not(.a4) .view-switch [data-view="wide"],
   html.a4 .view-switch [data-view="a4"] {
     background: var(--md-secondary-container); color: var(--md-on-secondary-container);
-    box-shadow: var(--md-elev-0);
   }
   .print-btn {
     background: transparent; color: var(--md-primary); border: 1px solid var(--md-outline);
-    cursor: pointer; font-size: .75rem; font-weight: 700; padding: .3rem .72rem;
+    cursor: pointer; font-size: .72rem; font-weight: 700; padding: .22rem .6rem;
     border-radius: var(--md-shape-full); font-family: inherit; white-space: nowrap;
   }
   .print-btn:hover { background: rgba(103,80,164,.10); }
@@ -318,36 +281,30 @@
   @media print {
     html, body {
       background: #fff !important; color: #000 !important;
-      font-size: 11pt; line-height: 1.45;
+      font-size: 9.5pt; line-height: 1.35;
       -webkit-print-color-adjust: exact; print-color-adjust: exact;
     }
-    .topbar, .badge, .print-btn, .view-switch, .term-nav { display: none !important; }
+    .topbar, .badge, .print-btn, .view-switch, .term-nav, .arrow { display: none !important; }
     .wrap { max-width: none; margin: 0; padding: 0; }
     .hero {
       background: #fff !important; color: #000 !important;
-      border: 1.5pt solid #333; border-radius: 0; padding: 10pt;
-      margin: 0 0 10pt; box-shadow: none;
+      border: 1pt solid #333; border-radius: 0; padding: 6pt 8pt;
+      margin: 0 0 8pt; box-shadow: none;
     }
     .hero::after { display: none !important; }
-    .hero .k, .hero p, .stat { color: #222 !important; }
-    .hero h1 { color: #000 !important; font-size: 16pt; }
-    .hero h1 br { display: none; }
-    .stats .stat {
-      background: #f5f5f5 !important; border: 0.5pt solid #666; color: #000 !important;
-    }
-    h2 { color: #000; border-bottom: 1.2pt solid #000; }
-    .lead, .muted { color: #333 !important; }
-    .grid { grid-template-columns: 1fr 1fr; gap: 6pt; }
-    .grid.single { grid-template-columns: 1fr; }
+    .hero h1 { color: #000 !important; font-size: 13pt; }
+    .hero p { color: #333 !important; font-size: 8.5pt; }
+    .sem-head { border-bottom: 1pt solid #000; }
+    .sem-count { background: #f3f3f3 !important; color: #000 !important; border: 0.5pt solid #666; }
+    .grid { grid-template-columns: 1fr 1fr; gap: 4pt; }
     .card {
-      background: #fff !important; border: 0.75pt solid #444; border-radius: 0;
+      background: #fff !important; border: 0.6pt solid #555; border-radius: 0;
       box-shadow: none !important; break-inside: avoid; page-break-inside: avoid;
-      color: #000 !important;
+      padding: 4pt 6pt;
     }
-    .card .subj, .card h3, .card p, .card .meta { color: #000 !important; }
-    .card .go { color: #000 !important; border-color: #666; }
+    .card h3, .card .desc { white-space: normal; color: #000 !important; }
     .group-label { color: #000 !important; border-bottom-color: #666; }
-    footer { border-top: 0.5pt solid #666; color: #333 !important; font-size: 8pt; }
+    footer { border-top: 0.5pt solid #666; color: #333 !important; font-size: 7.5pt; }
     a { color: #000 !important; text-decoration: none !important; }
   }
 
@@ -374,19 +331,14 @@
 <main class="wrap">
 
   <div class="hero">
-    <div class="k">SENIOR ONE · FIRST &amp; SECOND SEMESTER</div>
-    <h1>高一上下学期<br />自学课件总入口</h1>
-    <p>涵盖菏泽一中高一上（必修一）与高一下（必修二）数理化生自学与加强课件。点击卡片进入对应页面，知识点梳理 + 图示 + 分层例题与解析。</p>
-    <div class="stats">
-      <span class="stat"><b>4</b> 学科</span>
-      <span class="stat"><b>14</b> 份课件</span>
-      <span class="stat"><b>高一上</b> 10 份 · 必修一</span>
-      <span class="stat"><b>高一下</b> 4 份 · 必修二</span>
+    <div class="hero-main">
+      <h1>高一自学课件总入口</h1>
+      <p>菏泽一中高一上（必修一）与高一下（必修二）数理化生自学课件，点击进入。</p>
     </div>
-    <nav class="term-nav" aria-label="学期快速跳转">
-      <a href="#term1">↓ 高一上学期（必修一）</a>
-      <a href="#term2">↓ 高一下学期（必修二）</a>
-      <a href="#methods">↓ 学习技巧与工具</a>
+    <nav class="term-nav" aria-label="快速跳转">
+      <a href="#term1">高一上 · 10 份</a>
+      <a href="#term2">高一下 · 4 份</a>
+      <a href="#methods">方法与参考 · 4 份</a>
     </nav>
   </div>
 
@@ -395,169 +347,96 @@
       <h2>高一上学期（必修一）</h2>
       <span class="sem-count">4 科 · 10 份课件</span>
     </div>
-    <p class="lead">按「年级 → 上下学期 → 科目」进入。高一上学期为必修一：数学五份（图示版、教学课件、知识梳理、函数图解、期中自测），物理一份，化学两份（知识梳理、易混辨析），生物两份（整体自学、专题突破）。</p>
 
-  <div class="grid">
+    <div class="grid">
+      <div class="group-label math">数学 · 人教 A 版</div>
 
-    <div class="group-label">数学</div>
+      <a class="card math2" href="math-pep-a-diagram.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">图示版</span><h3>数学必修第一册 · 图示版</h3></div>
+          <p class="desc">11 个专题，手绘图解 + 例题 + 自测，目标 80/100</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
 
-    <a class="card math2" href="math-pep-a-diagram.html">
-      <div class="card-top">
-        <span class="subj-tag">数学 · 图示版</span>
-        <span class="edition">人教 A 版</span>
-      </div>
-      <h3>数学必修第一册 · 图示版</h3>
-      <p class="desc">通俗图示自学版：11 个专题、大量手绘图解、按上下学期编排，目标 80/100。</p>
-      <div class="meta">
-        <span>11 个专题</span>
-        <span>图示 + 例题 + 自测</span>
-        <span>目标 80/100</span>
-      </div>
-      <span class="go">进入课件</span>
-    </a>
+      <a class="card math" href="math-pep-a-course.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">教学课件</span><h3>数学必修第一册 · 教学课件</h3></div>
+          <p class="desc">五章全解，图解 → 推导 → 例题三步自学</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
 
-    <a class="card math" href="math-pep-a-course.html">
-      <div class="card-top">
-        <span class="subj-tag">数学 · 教学课件</span>
-        <span class="edition">人教 A 版</span>
-      </div>
-      <h3>数学必修第一册 · 教学课件</h3>
-      <p class="desc">五章全解，面向中等基础：每个知识点走「图解 → 推导 → 经典例题」三步，把公式的来路一步步讲清，配合大量图示与例题解析，适合系统自学。</p>
-      <div class="meta">
-        <span>五章全解</span>
-        <span>图解 + 推导 + 例题</span>
-        <span>通俗易懂</span>
-      </div>
-      <span class="go">进入课件</span>
-    </a>
+      <a class="card math" href="math-pep-a.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">知识梳理</span><h3>数学必修第一册</h3></div>
+          <p class="desc">集合、不等式、函数与三角函数，目标 100/150</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
 
-    <a class="card math" href="math-pep-a.html">
-      <div class="card-top">
-        <span class="subj-tag">数学</span>
-        <span class="edition">人教 A 版</span>
-      </div>
-      <h3>数学必修第一册</h3>
-      <p class="desc">菏泽一中高一上学期自学课件。集合、不等式、函数与三角函数等核心模块，目标 100/150。</p>
-      <div class="meta">
-        <span>集合 · 不等式</span>
-        <span>函数 · 三角</span>
-        <span>目标 100/150</span>
-      </div>
-      <span class="go">进入课件</span>
-    </a>
+      <a class="card math" href="math-pep-a-functions.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">函数图解</span><h3>数学必修第一册 · 上下学期进度</h3></div>
+          <p class="desc">第 1—5 章 + 4 组参数可调互动函数图</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
 
-    <a class="card math" href="math-pep-a-functions.html">
-      <div class="card-top">
-        <span class="subj-tag">数学 · 函数图解</span>
-        <span class="edition">人教 A 版</span>
-      </div>
-      <h3>数学必修第一册 · 上下学期进度</h3>
-      <p class="desc">同一册分两个学习阶段：上学期第 1—3 章，下学期第 4—5 章。知识梳理、例题解析与 D3 可交互函数曲线。</p>
-      <div class="meta">
-        <span>上下两部分</span>
-        <span>4 组互动函数图</span>
-        <span>参数可调</span>
-      </div>
-      <span class="go">进入函数图解</span>
-    </a>
+      <a class="card math" href="math-pep-a-midterm.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">期中自测</span><h3>高一上数学 · 期中自测卷</h3></div>
+          <p class="desc">第 1—3 章，22 题 150 分，配全解与考点表</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
 
-    <a class="card math" href="math-pep-a-midterm.html">
-      <div class="card-top">
-        <span class="subj-tag">数学 · 期中自测</span>
-        <span class="edition">人教 A 版</span>
-      </div>
-      <h3>高一上数学 · 期中自测卷</h3>
-      <p class="desc">紧扣必修第一册第 1—3 章，按菏泽一中高一上期中常见题型编排：22 题、150 分、120 分钟，配全解与考点表。</p>
-      <div class="meta">
-        <span>22 题</span>
-        <span>150 分 · 120 分钟</span>
-        <span>全解 + 考点表</span>
-      </div>
-      <span class="go">进入自测卷</span>
-    </a>
+      <div class="group-label physics">物理 · 人教版 2019</div>
 
-    <div class="group-label physics">物理</div>
+      <a class="card physics" href="physics-pep.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">物理</span><h3>物理必修第一册</h3></div>
+          <p class="desc">运动学、受力与牛顿定律，18 知识点 + 54 题，目标 80/100</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
 
-    <a class="card physics" href="physics-pep.html">
-      <div class="card-top">
-        <span class="subj-tag">物理</span>
-        <span class="edition">人教版 2019</span>
-      </div>
-      <h3>物理必修第一册</h3>
-      <p class="desc">运动的描述、匀变速直线运动、力与牛顿定律。18 个知识点 + 54 道经典题，目标 80/100。</p>
-      <div class="meta">
-        <span>运动学</span>
-        <span>受力 · 牛顿定律</span>
-        <span>目标 80/100</span>
-      </div>
-      <span class="go">进入课件</span>
-    </a>
+      <div class="group-label chem">化学 · 鲁科版 2019</div>
 
-    <div class="group-label chem">化学</div>
+      <a class="card chem" href="chemistry-luke.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">化学</span><h3>化学必修第一册</h3></div>
+          <p class="desc">12 节生活类比 + 必拿分清单 + 36 高频题（20→80）</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
 
-    <a class="card chem" href="chemistry-luke.html">
-      <div class="card-top">
-        <span class="subj-tag">化学</span>
-        <span class="edition">鲁科版 2019</span>
-      </div>
-      <h3>化学必修第一册</h3>
-      <p class="desc">从 20 分到 80 分：12 节生活类比 + 全书画人话，配必拿分清单、6 周路线与 36 道高频题。</p>
-      <div class="meta">
-        <span>生活类比</span>
-        <span>必拿分清单</span>
-        <span>20 → 80 路线</span>
-      </div>
-      <span class="go">进入课件</span>
-    </a>
+      <a class="card chem" href="chemistry-luke-concepts.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">易混辨析</span><h3>化学必修一 · 易混淆概念辨析</h3></div>
+          <p class="desc">5 大模块对比表 + 一句话辨析，基础补强</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
 
-    <a class="card chem" href="chemistry-luke-concepts.html">
-      <div class="card-top">
-        <span class="subj-tag">化学 · 易混辨析</span>
-        <span class="edition">鲁科版 2019</span>
-      </div>
-      <h3>化学必修一 · 易混淆概念辨析</h3>
-      <p class="desc">用生活化比喻 + 对比表，专攻物质的量、物质分类、离子反应、氧化还原、胶体五类易混点；每条配“一句话辨析”，适合基础补强与考前速记。</p>
-      <div class="meta">
-        <span>5 大模块</span>
-        <span>对比表 · 一句话辨析</span>
-        <span>基础补强</span>
-      </div>
-      <span class="go">进入辨析页</span>
-    </a>
+      <div class="group-label bio">生物 · 人教版必修 1</div>
 
-    <div class="group-label bio">生物</div>
+      <a class="card bio" href="biology-pep.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">自学</span><h3>生物必修 1 · 自学课件</h3></div>
+          <p class="desc">分子与细胞主线系统自学（34→80）</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
 
-    <a class="card bio" href="biology-pep.html">
-      <div class="card-top">
-        <span class="subj-tag">生物 · 自学</span>
-        <span class="edition">人教版必修 1</span>
-      </div>
-      <h3>生物必修 1 · 自学课件</h3>
-      <p class="desc">分子与细胞主线自学课件，从基础到提分（34→80），按章节推进，适合系统过一遍教材。</p>
-      <div class="meta">
-        <span>分子与细胞</span>
-        <span>34 → 80</span>
-        <span>系统自学</span>
-      </div>
-      <span class="go">进入课件</span>
-    </a>
-
-    <a class="card bio2" href="biology-pep-topics.html">
-      <div class="card-top">
-        <span class="subj-tag">生物 · 专题</span>
-        <span class="edition">人教版必修 1</span>
-      </div>
-      <h3>生物必修 1 · 专题突破</h3>
-      <p class="desc">把必修 1 拆成 13 个专题逐个突破，按题型与考点分类训练，适合阶段性强化。</p>
-      <div class="meta">
-        <span>13 个专题</span>
-        <span>分类突破</span>
-        <span>考点强化</span>
-      </div>
-      <span class="go">进入课件</span>
-    </a>
-
-  </div>
+      <a class="card bio2" href="biology-pep-topics.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">专题</span><h3>生物必修 1 · 专题突破</h3></div>
+          <p class="desc">13 个专题按题型与考点分类突破</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
   </section>
 
   <section id="term2" class="extra">
@@ -565,151 +444,85 @@
       <h2>高一下学期（必修二）</h2>
       <span class="sem-count t2">3 科 · 4 份课件</span>
     </div>
-    <p class="lead">面向菏泽一中高一下学期学生使用：按教材版本（数学人教 A 版、物理人教版 2019、化学鲁科版 2019）编排必修第二册核心考点、图示与分层练习；数学有两份：图示自学版面向普通班从头学，目标 80/100；音乐班版只抓送分题，目标 120/150。</p>
+
     <div class="grid">
-      <div class="group-label math">数学</div>
+      <div class="group-label math">数学 · 人教 A 版</div>
 
       <a class="card math" href="math-pep-a-b2.html">
-        <div class="card-top">
-          <span class="subj-tag">数学 · 高一下 · 音乐班</span>
-          <span class="edition">人教 A 版 必修二</span>
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">音乐班</span><h3>数学必修第二册 · 音乐班自学课件</h3></div>
+          <p class="desc">5 章必背公式 + 12 道分层例题，目标 120/150</p>
         </div>
-        <h3>数学必修第二册 · 音乐班自学课件</h3>
-        <p class="desc">专为音乐班设计：只抓「会做必对」的送分题与中档题，难题学会放弃。向量、复数、立体几何、统计、概率五章必背公式 + 12 道分层例题，目标 120/150。</p>
-        <div class="meta">
-          <span>5 章必背公式</span>
-          <span>12 道分层例题</span>
-          <span>目标 120/150</span>
-        </div>
-        <span class="go">进入课件</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
 
       <a class="card math2" href="math-pep-a-b2-diagram.html">
-        <div class="card-top">
-          <span class="subj-tag">数学 · 高一下 · 普通班</span>
-          <span class="edition">人教 A 版 必修二</span>
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">普通班</span><h3>数学必修第二册 · 图示自学版</h3></div>
+          <p class="desc">25 个知识点 + 38 幅图示，目标 80/100</p>
         </div>
-        <h3>数学必修第二册 · 图示自学版</h3>
-        <p class="desc">普通班从头自学：25 个知识点，每个知识点先讲大白话，再配图示、公式框、例题与易错提醒，目标 80/100。</p>
-        <div class="meta">
-          <span>25 个知识点</span>
-          <span>38 幅图示</span>
-          <span>目标 80/100</span>
-        </div>
-        <span class="go">进入课件</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
 
-      <div class="group-label physics">物理</div>
+      <div class="group-label physics">物理 · 人教版 2019</div>
 
       <a class="card physics" href="physics-pep-b2.html">
-        <div class="card-top">
-          <span class="subj-tag">物理 · 高一下</span>
-          <span class="edition">人教版 2019 必修二</span>
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">物理</span><h3>物理必修第二册 · 自学与加强</h3></div>
+          <p class="desc">抛体、圆周、引力、机械能 + 9 道典型题，目标 80–85/100</p>
         </div>
-        <h3>物理必修第二册 · 自学与加强</h3>
-        <p class="desc">抛体运动、圆周运动、万有引力与宇宙航行、机械能守恒定律四大板块；配平抛与霍曼变轨图示、解题模板与 9 道分层典型题。</p>
-        <div class="meta">
-          <span>4 大板块</span>
-          <span>2 幅图示</span>
-          <span>目标 80–85/100</span>
-        </div>
-        <span class="go">进入课件</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
 
-      <div class="group-label chem">化学</div>
+      <div class="group-label chem">化学 · 鲁科版 2019</div>
 
       <a class="card chem" href="chemistry-luke-b2.html">
-        <div class="card-top">
-          <span class="subj-tag">化学 · 高一下</span>
-          <span class="edition">鲁科版 2019 必修二</span>
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">化学</span><h3>化学必修第二册 · 自学与加强</h3></div>
+          <p class="desc">周期律、原电池、有机化合物 + 8 道例题，目标 80–85/100</p>
         </div>
-        <h3>化学必修第二册 · 自学与加强</h3>
-        <p class="desc">原子结构与元素周期律、化学键与原电池、重要的有机化合物三章全覆盖；配原电池原理图、有机物对比表与 8 道分层例题。</p>
-        <div class="meta">
-          <span>3 大章节</span>
-          <span>周期律 · 原电池 · 有机</span>
-          <span>目标 80–85/100</span>
-        </div>
-        <span class="go">进入课件</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
     </div>
   </section>
 
   <section id="methods" class="extra">
-    <h2>学习技巧</h2>
-    <p class="lead">同样的时间，为什么有人记得住、考得出？先看方法，再配工具：方法页讲「怎么学」——理解着记、白纸复现、四周回滚；工具页在卡住、抽象、掉队时给出能立刻上手的工具。方法定方向，工具解卡点。</p>
-    <div class="grid single">
-      <a class="card study" href="study-methods.html">
-        <div class="card-top">
-          <span class="subj-tag">学习方法</span>
-          <span class="edition">四科通用</span>
-        </div>
-        <h3>学习技巧 · 知识结构复现法</h3>
-        <p class="desc">理解着记：先弄懂为什么、怎么来，再压缩成关键词并合书复现；暂时不懂的先标记。每天一张白纸，每周回滚，连续四周。四科各配记忆清单、理解抓手和白纸任务。</p>
-        <div class="meta">
-          <span>理解着记</span>
-          <span>四周回滚</span>
-          <span>四科清单</span>
-          <span>可打印</span>
-        </div>
-        <span class="go">打开方法页</span>
-      </a>
-      <a class="card tool" href="study-tools.html">
-        <div class="card-top">
-          <span class="subj-tag">学习工具</span>
-          <span class="edition">数理化 · 先发</span>
-        </div>
-        <h3>数理化学习工具 · 断点诊断与每日最小任务</h3>
-        <p class="desc">不再讲一遍知识，只给四个上手就能用的工具：18 条断点自检、函数 / 矢量 / 物质的量三个互动图、5 分钟卡点急救与求助句、每天 20 分钟的最小任务与连续天数。</p>
-        <div class="meta">
-          <span>18 条断点</span>
-          <span>3 个互动图</span>
-          <span>5 分钟规则</span>
-          <span>每日 20 分钟</span>
-        </div>
-        <span class="go">打开工具页</span>
-      </a>
+    <div class="sem-head">
+      <h2>学习方法与参考</h2>
+      <span class="sem-count t3">通用 · 4 份</span>
     </div>
-  </section>
 
-  <section class="extra">
-    <h2>提分路线</h2>
-    <p class="lead">目标是 80%：不是把难题全做对，而是把会做的全拿到手。这一页讲清学习流程、睡眠精力、时间分配和考试策略四个维度，以数学为例，稳定逼近 120/150（或 80/100）。</p>
-    <div class="grid single">
-      <a class="card study" href="study-score80.html">
-        <div class="card-top">
-          <span class="subj-tag">学习方法</span>
-          <span class="edition">四科通用 · 以数学为例</span>
-        </div>
-        <h3>高效自学 · 考到 80% 的完整路线</h3>
-        <p class="desc">从目标拆解到落地动作：五步学习闭环、睡眠与精力管理、每天 40 分钟与一周节奏、考试答题策略，另附常见问题与思维误区解答。以数学为例，讲清怎样把「会做的全做对」。</p>
-        <div class="meta">
-          <span>学习流程</span>
-          <span>睡眠精力</span>
-          <span>考试策略</span>
-          <span>以数学为例</span>
-        </div>
-        <span class="go">打开路线页</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="extra">
-    <h2>其他</h2>
     <div class="grid">
+      <a class="card study" href="study-methods.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">学习方法</span><h3>知识结构复现法</h3></div>
+          <p class="desc">理解着记、白纸复现、四周回滚，四科通用清单</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="card tool" href="study-tools.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">学习工具</span><h3>数理化断点诊断与每日任务</h3></div>
+          <p class="desc">18 条断点自检、3 个互动图、5 分钟卡点急救</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="card study" href="study-score80.html">
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">提分路线</span><h3>高效自学 · 考到 80% 路线</h3></div>
+          <p class="desc">五步闭环、精力管理与考试策略（以数学为例）</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
       <a class="card univ" href="shandong-universities.html">
-        <div class="card-top">
-          <span class="subj-tag">升学参考</span>
-          <span class="edition">2026</span>
+        <div class="card-body">
+          <div class="card-head"><span class="subj-tag">升学参考</span><h3>山东省高校目录</h3></div>
+          <p class="desc">公办 51 所 + 民办 26 所，支持城市与专业搜索</p>
         </div>
-        <h3>山东省高校目录</h3>
-        <p class="desc">公办与民办分开，按办学层次从高到低排列。每所学校列出所在城市、办学特点和特长专业。</p>
-        <div class="meta">
-          <span>公办 51 所</span>
-          <span>民办及独立学院 26 所</span>
-          <span>可按城市、专业搜索</span>
-        </div>
-        <span class="go">打开目录</span>
+        <span class="arrow" aria-hidden="true">→</span>
       </a>
     </div>
   </section>
