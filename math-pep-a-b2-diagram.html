@@ -99,6 +99,13 @@ table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:440px;borde
 th,td{border-bottom:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 th{background:#f4eef8;font-weight:700;white-space:nowrap}
 tbody tr:nth-child(even) td{background:#fcfaf7}
+.plan-ch{font-weight:700;white-space:nowrap}
+.jump-links{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center}
+.jump-links a{display:inline-block;font-size:.78rem;line-height:1.3;padding:.18rem .46rem;border-radius:4px;background:var(--accent-soft);border:1px solid #d9c8e8;color:var(--accent);font-weight:700;text-decoration:none;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.jump-links a:hover{background:var(--accent);border-color:var(--accent);color:#fff;text-decoration:none}
+.jump-links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.jump-links .num{font-family:var(--font-mono);margin-right:.2rem}
+.plan-count{display:block;color:var(--muted);font-size:.76rem;margin-top:.2rem;font-weight:400}
 
 .diagram{margin:1rem 0;background:#fbf9f5;border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem .7rem}
 .diagram svg{display:block;width:100%;height:auto;max-width:560px;margin:0 auto}
@@ -173,6 +180,7 @@ footer{border-top:1px solid var(--line);padding-top:1rem;margin-top:2rem;text-al
   .topic{background:#fff!important;box-shadow:none!important;break-inside:auto;page-break-inside:auto;border:0.75pt solid #555;border-left:2.5pt solid #000}
   .diagram{border:0.5pt solid #999}
   a{color:#000!important;text-decoration:none!important}
+  .jump-links a{background:#fff!important;border-color:#999!important;color:#000!important}
   thead{display:table-header-group}
   tr,details,.steps{break-inside:avoid}
   details.qa{background:#fafafa!important;border:0.5pt solid #aaa}
@@ -266,16 +274,46 @@ footer{border-top:1px solid var(--line);padding-top:1rem;margin-top:2rem;text-al
   </section>
   <section id="plan" class="card">
     <h2>学习顺序与难度</h2>
-    <p class="lead">★ 越多越难。建议按章节顺序学；每学完一章，用末尾的自测题检查一遍。</p>
+    <p class="lead">★ 越多越难。点击章节或知识点标签可直接跳转到对应内容；每学完一章，用末尾的<a href="#quiz">自测题</a>检查一遍。</p>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>章节</th><th>知识点</th><th>先抓住什么</th><th>建议用时</th><th>难度</th></tr></thead>
+        <thead><tr><th>章节</th><th>知识点（点击跳转）</th><th>先抓住什么</th><th>建议用时</th><th>难度</th></tr></thead>
         <tbody>
-          <tr><td>第六章 平面向量及其应用</td><td>6-1 至 6-8（8 个）</td><td>向量的画法与运算，再学正弦、余弦定理</td><td>约 4 小时</td><td>★★★</td></tr>
-          <tr><td>第七章 复数</td><td>7-1 至 7-3（3 个）</td><td>把复数看成平面上的点，运算像多项式</td><td>约 2 小时</td><td>★★</td></tr>
-          <tr><td>第八章 立体几何初步</td><td>8-1 至 8-6（6 个）</td><td>会看直观图，再学平行与垂直的判定</td><td>约 4 小时</td><td>★★★</td></tr>
-          <tr><td>第九章 统计</td><td>9-1 至 9-3（3 个）</td><td>读直方图，算平均数和方差</td><td>约 2 小时</td><td>★★</td></tr>
-          <tr><td>第十章 概率</td><td>10-1 至 10-5（5 个）</td><td>先会数清所有结果，再算概率</td><td>约 3 小时</td><td>★★</td></tr>
+          <tr>
+            <td><a class="plan-ch" href="#ch6">第六章 平面向量及其应用</a><span class="plan-count">共 8 个知识点</span></td>
+            <td><div class="jump-links"><a href="#k6-1" title="6.1 向量是什么：有方向、有长度"><span class="num">6.1</span>向量概念</a><a href="#k6-2" title="6.2 加法与减法：首尾相接，共起点相减"><span class="num">6.2</span>加法与减法</a><a href="#k6-3" title="6.3 数乘向量：拉长、压短、调头"><span class="num">6.3</span>数乘向量</a><a href="#k6-4" title="6.4 基本定理与坐标：用两把尺子量平面"><span class="num">6.4</span>基本定理与坐标</a><a href="#k6-5" title="6.5 数量积：沿着方向“有效”的那一部分"><span class="num">6.5</span>数量积</a><a href="#k6-6" title="6.6 正弦定理：边与对角的比都相等"><span class="num">6.6</span>正弦定理</a><a href="#k6-7" title="6.7 余弦定理：勾股定理的升级版"><span class="num">6.7</span>余弦定理</a><a href="#k6-8" title="6.8 测量应用：仰角、俯角、方位角"><span class="num">6.8</span>测量应用</a></div></td>
+            <td>向量的画法与运算，再学正弦、余弦定理</td>
+            <td>约 4 小时</td>
+            <td>★★★</td>
+          </tr>
+          <tr>
+            <td><a class="plan-ch" href="#ch7">第七章 复数</a><span class="plan-count">共 3 个知识点</span></td>
+            <td><div class="jump-links"><a href="#k7-1" title="7.1 复数的概念：点在平面上的位置"><span class="num">7.1</span>复数概念</a><a href="#k7-2" title="7.2 四则运算：像多项式一样算，遇到 i² 换成 −1"><span class="num">7.2</span>四则运算</a><a href="#k7-3" title="7.3 三角形式：用长度和角度描述复数"><span class="num">7.3</span>三角形式</a></div></td>
+            <td>把复数看成平面上的点，运算像多项式</td>
+            <td>约 2 小时</td>
+            <td>★★</td>
+          </tr>
+          <tr>
+            <td><a class="plan-ch" href="#ch8">第八章 立体几何初步</a><span class="plan-count">共 6 个知识点</span></td>
+            <td><div class="jump-links"><a href="#k8-1" title="8.1 基本立体图形：认出它们的“骨架”"><span class="num">8.1</span>基本立体图形</a><a href="#k8-2" title="8.2 直观图：把立体感画在纸上"><span class="num">8.2</span>直观图</a><a href="#k8-3" title="8.3 表面积与体积：剥皮和装水"><span class="num">8.3</span>表面积与体积</a><a href="#k8-4" title="8.4 点、线、面的位置关系：三条“基本事实”"><span class="num">8.4</span>位置关系</a><a href="#k8-5" title="8.5 线面平行：找到一条“平行线”就够了"><span class="num">8.5</span>线面平行</a><a href="#k8-6" title="8.6 线面垂直：直直地立在平面上"><span class="num">8.6</span>线面垂直</a></div></td>
+            <td>会看直观图，再学平行与垂直的判定</td>
+            <td>约 4 小时</td>
+            <td>★★★</td>
+          </tr>
+          <tr>
+            <td><a class="plan-ch" href="#ch9">第九章 统计</a><span class="plan-count">共 3 个知识点</span></td>
+            <td><div class="jump-links"><a href="#k9-1" title="9.1 随机抽样：抽一部分，代表全部"><span class="num">9.1</span>随机抽样</a><a href="#k9-2" title="9.2 用样本估计总体：看图、算平均数和方差"><span class="num">9.2</span>样本估计总体</a><a href="#k9-3" title="9.3 变量的相关性：点的走势与回归直线"><span class="num">9.3</span>变量相关性</a></div></td>
+            <td>读直方图，算平均数和方差</td>
+            <td>约 2 小时</td>
+            <td>★★</td>
+          </tr>
+          <tr>
+            <td><a class="plan-ch" href="#ch10">第十章 概率</a><span class="plan-count">共 5 个知识点</span></td>
+            <td><div class="jump-links"><a href="#k10-1" title="10.1 随机事件：并、交、互斥、对立"><span class="num">10.1</span>随机事件</a><a href="#k10-2" title="10.2 古典概型：数清结果，再相除"><span class="num">10.2</span>古典概型</a><a href="#k10-3" title="10.3 概率的基本性质：把概率看成一根长 1 的棒"><span class="num">10.3</span>概率基本性质</a><a href="#k10-4" title="10.4 相互独立事件：互不影响，概率相乘"><span class="num">10.4</span>相互独立事件</a><a href="#k10-5" title="10.5 频率与概率：多做几次，结果会稳定"><span class="num">10.5</span>频率与概率</a></div></td>
+            <td>先会数清所有结果，再算概率</td>
+            <td>约 3 小时</td>
+            <td>★★</td>
+          </tr>
         </tbody>
       </table>
     </div>
